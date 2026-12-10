@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>중공업 브리핑</title>
+<meta name="claude:search" content="조선·방산·원전·전력기기·엔진 업체를 한눈에 모아 보는 모바일 앱 스타일 중공업 브리핑. 국내외 소식과 한화·국내 기업 기사, 업체별 분기 영업이익·이익률·전년 대비 증감 비교 막대, 수주잔고 비교, 방산·조선 전시회와 학회 일정을 강철색 히어로 카드와 하단 탭 바로 보여준다. 태양광·ESS 브리핑의 자매 앱.">
+<meta name="theme-color" content="#16324f">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="중공업 브리핑">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/pretendard.min.css">
+<style>
+/* VOICE: 동료와 함께 보는 중공업 모바일 앱 — 숫자는 또렷하게, 말은 짧게
+   IDEA: 조선소 야드 상황판 — 히어로 카드 + 섹션 카드 + 하단 탭 바 (태양광·ESS 브리핑 자매 앱)
+   PICTURE: 강철색 하늘 아래 골리앗 크레인, 건조 중인 선체, 용접 불꽃
+   COLOUR and TYPE: 흰 바탕·쿨그레이 면, 강철 남색 주색, 용접 주황 강조 / Pretendard
+   LAYOUT: 520px 앱 셸 가운데 정렬, 하단 고정 탭 */
+:root{color-scheme:light dark;--bg:light-dark(#f3f5f8,#0d1117);--card:light-dark(#fff,#171d26);--ink:light-dark(#121a26,#e8edf4);--sub:light-dark(#646e7b,#9aa5b3);--line:light-dark(#e4e8ee,#27303c);--pri:light-dark(#1d4f80,#79b4ee);--pri-bg:light-dark(#e6eef7,#16283d);--spark:light-dark(#c2560a,#ff9a4a);--spark-bg:light-dark(#fff0e4,#3a2410);--s-ship:light-dark(#257de0,#338ced);--s-def:light-dark(#f47230,#e76624);--s-pow:light-dark(#00b894,#00a888);--s-eng:light-dark(#f2a600,#d28e05);--up:#e5484d;--dn:#2f6fe4;--shadow:light-dark(0 1px 2px rgba(17,24,39,.04),0 0 0 transparent),light-dark(0 2px 10px rgba(17,24,39,.06),0 0 0 transparent)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0;-webkit-tap-highlight-color:transparent}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Pretendard,"Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;overflow-x:clip}
+a{color:inherit;text-decoration:none}button{font-family:inherit;color:inherit}
+.app{max-width:520px;margin:0 auto;min-height:100vh;padding-bottom:calc(84px + env(safe-area-inset-bottom))}
+:focus-visible{outline:2px solid var(--pri);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="app">
+<style>
+.top{position:sticky;top:0;z-index:10;display:flex;align-items:center;justify-content:space-between;padding:calc(12px + env(safe-area-inset-top)) 18px 12px;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(12px)}
+.logo{display:flex;align-items:center;gap:8px;font-weight:800;font-size:18px;letter-spacing:-.02em}
+.logo svg{width:28px;height:28px}.logo span{color:var(--pri)}
+.ib{width:44px;height:44px;border-radius:12px;border:0;background:var(--card);box-shadow:var(--shadow);display:grid;place-items:center;cursor:pointer}
+.ib svg{width:20px;height:20px}
+.sbox{display:none;padding:0 18px 8px}.sbox.on{display:block}
+.sbox input{width:100%;font-size:16px;font-family:inherit;padding:12px 14px;min-height:46px;border:1px solid var(--line);border-radius:14px;background:var(--card);color:var(--ink)}
+main{padding:4px 18px 0}
+.view{display:none}.view.on{display:block;animation:fade .25s ease}
+@keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+</style>
+<header class="top">
+ <div class="logo"><svg viewBox="0 0 28 28" aria-hidden="true"><rect width="28" height="28" rx="8" fill="#16324f"/><path d="M7 20V8h2l6 4V8h2l4 3v9z" fill="#c9d8e8"/><circle cx="21" cy="8" r="2.2" fill="#ff8a1f"/></svg>중공업 <span>브리핑</span></div>
+ <button class="ib" id="searchBtn" aria-label="검색"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg></button>
+</header>
+<div class="sbox" id="sbox"><input id="q" type="search" placeholder="한화오션, 수주잔고, K9…" aria-label="전체 검색"></div>
+<main>
+
+<style>
+.hero{position:relative;overflow:hidden;border-radius:22px;padding:22px 20px 18px;color:#fff;background:linear-gradient(160deg,#2b5a86 0%,#16324f 58%,#0c1f33 100%);box-shadow:0 10px 30px rgba(22,50,79,.3)}
+.hero svg.art{position:absolute;right:-4px;top:-2px;width:156px;height:150px;pointer-events:none}
+.hero h1,.hero p,.eye{padding-right:110px;position:relative}
+.eye{font-size:12px;font-weight:700;opacity:.8}
+.hero h1{font-size:24px;line-height:1.25;margin:6px 0 4px;letter-spacing:-.02em;text-wrap:balance}
+.hero p{margin:0;font-size:14px;opacity:.85}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:18px;position:relative}
+.stat{background:rgba(255,255,255,.14);backdrop-filter:blur(6px);border-radius:14px;padding:10px 12px;cursor:pointer;border:0;color:#fff;text-align:left;min-height:64px}
+.stat b{display:block;font-size:21px;font-variant-numeric:tabular-nums;line-height:1.2;white-space:nowrap}
+.stat span{font-size:12px;opacity:.88}
+</style>
+<section class="view on" id="v-home">
+ <div class="hero">
+  <svg class="art" viewBox="0 0 156 150" aria-hidden="true">
+   <circle cx="118" cy="34" r="22" fill="rgba(255,170,90,.16)"/>
+   <g stroke="#c9d8e8" stroke-width="3" fill="none"><path d="M40 112V22M100 112V22M34 22h72"/><path d="M40 40l60-18M40 22l60 18" stroke-width="1.4" opacity=".6"/></g>
+   <rect x="60" y="22" width="16" height="8" rx="1.5" fill="#ffb347"/>
+   <path d="M68 30v26" stroke="#c9d8e8" stroke-width="1.4"/>
+   <rect x="62" y="56" width="12" height="9" rx="1.5" fill="#e8eef5"/>
+   <path d="M14 112h138l-12 22H30z" fill="#e8eef5"/>
+   <path d="M30 134h110l-4 6H34z" fill="#9fb3c8"/>
+   <path d="M14 112h138v5H14z" fill="#ff8a1f"/>
+   <rect x="112" y="92" width="26" height="20" rx="2" fill="#c9d8e8"/>
+   <rect x="117" y="97" width="5" height="4" fill="#16324f"/><rect x="126" y="97" width="5" height="4" fill="#16324f"/>
+   <g fill="#ffd257"><circle cx="86" cy="108" r="2.4"/><circle cx="92" cy="102" r="1.4"/><circle cx="80" cy="101" r="1.2"/><circle cx="95" cy="109" r="1"/></g>
+  </svg>
+  <div class="eye">조선 · 방산 · 원전 · 전력기기 · 엔진</div>
+  <h1>오늘의 중공업 브리핑</h1>
+  <p id="upd"></p>
+  <div class="stats">
+   <button class="stat" data-go="news"><b id="st-new">0</b><span>최근 7일 소식</span></button>
+   <button class="stat" data-go="profit"><b id="st-op">–</b><span id="st-opl">3Q 영업익 1위</span></button>
+   <button class="stat" data-go="backlog"><b id="st-bl">–</b><span>13사 수주잔고</span></button>
+  </div>
+ </div>
+ <div id="home"></div>
+</section>
+
+<style>
+.sec{margin-top:22px}
+.sh{display:flex;align-items:center;justify-content:space-between;margin-bottom:10px;gap:8px}
+.sh h2{font-size:18px;margin:0;letter-spacing:-.02em}
+.more{border:0;background:none;color:var(--sub);font-size:14px;cursor:pointer;min-height:40px;padding:0 2px;white-space:nowrap}
+.card{background:var(--card);border-radius:18px;box-shadow:var(--shadow);overflow:hidden}
+.row{display:block;padding:14px 16px;border-top:1px solid var(--line)}.row:first-child{border-top:0}
+.meta{display:flex;align-items:center;gap:6px;font-size:13px;color:var(--sub);flex-wrap:wrap}
+.tag{display:inline-block;font-size:12px;font-weight:700;padding:2px 7px;border-radius:6px;background:var(--pri-bg);color:var(--pri);white-space:nowrap}
+.tag.int{background:light-dark(#eef7f1,#16302a);color:light-dark(#1d7a48,#6fd3a0)}
+.tag.hw{background:var(--spark-bg);color:var(--spark)}
+.tt{display:block;font-weight:650;font-size:16px;line-height:1.42;margin-top:4px;letter-spacing:-.01em}
+.org{margin:3px 0 0;font-size:13px;color:var(--sub);font-style:italic}
+.sm{margin:5px 0 0;font-size:14px;color:var(--sub)}
+.rel summary{list-style:none;cursor:pointer;font-size:13px;font-weight:600;color:var(--pri);min-height:32px;display:inline-flex;align-items:center;margin-top:4px}
+.rel summary::-webkit-details-marker{display:none}
+.rel ul{margin:2px 0 0;padding:0;list-style:none}.rel li{font-size:13.5px;padding:6px 0;border-top:1px dashed var(--line)}
+.rel li a{text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:3px}
+.empty{padding:26px 16px;text-align:center;color:var(--sub);font-size:14px}
+.chips{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;margin:0 -18px 12px;padding:0 18px}
+.chip{flex:none;border:1px solid var(--line);background:var(--card);color:var(--sub);font-size:14px;font-weight:600;padding:8px 14px;border-radius:999px;cursor:pointer;min-height:40px;white-space:nowrap}
+.chip[aria-pressed=true]{background:var(--pri);border-color:var(--pri);color:light-dark(#fff,#0d1117)}
+.chip .n{font-weight:500;opacity:.75;margin-left:3px}
+.dd{font-weight:800;font-size:12px;padding:2px 8px;border-radius:999px;background:var(--up);color:#fff;white-space:nowrap;font-variant-numeric:tabular-nums}
+.dd.past{background:var(--line);color:var(--sub)}.dd.wait{background:var(--spark-bg);color:var(--spark)}
+.kv{display:flex;flex-wrap:wrap;gap:2px 12px;font-size:13px;color:var(--sub);margin-top:5px}.kv b{color:var(--ink);font-weight:600}
+.rdesc{margin:-4px 0 12px;font-size:14px;color:var(--sub)}.rdesc b{color:var(--ink)}
+.mnote{margin:10px 4px 0;font-size:12.5px;color:var(--sub)}.mnote a{color:var(--pri);font-weight:600}
+.sums{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.sum{background:var(--card);border-radius:16px;box-shadow:var(--shadow);padding:12px;display:flex;flex-direction:column;gap:2px;border-top:4px solid var(--c)}
+.sum span{font-size:12px;color:var(--sub)}.sum b{font-size:18px;font-variant-numeric:tabular-nums;white-space:nowrap}.sum i{font-style:normal;font-size:12px;color:var(--sub)}
+@media(max-width:400px){.sums{grid-template-columns:minmax(0,1fr)}.sum{flex-direction:row;flex-wrap:wrap;align-items:baseline;gap:2px 10px}}
+</style>
+
+<section class="view" id="v-list">
+ <div class="sh" style="margin-top:6px"><h2 id="lt">소식</h2></div>
+ <div class="chips" id="chips"></div>
+ <div class="card" id="list"></div>
+</section>
+
+<style>
+.leg{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:13px;color:var(--sub);margin:0 2px 10px}
+.leg i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:5px;vertical-align:-1px}
+.br{display:grid;grid-template-columns:minmax(0,8.8em) minmax(0,1fr) auto;gap:4px 10px;align-items:center;padding:10px 14px;border-top:1px solid var(--line);cursor:pointer;width:100%;background:none;border-left:0;border-right:0;border-bottom:0;text-align:left;font-size:14px;min-height:48px}
+.br:first-child{border-top:0}
+.br .nm{font-weight:650;line-height:1.25;font-size:13.5px;letter-spacing:-.02em}.br .nm small{display:block;font-weight:500;font-size:11.5px;color:var(--spark)}
+.trk{position:relative;height:18px}
+.trk .gh{position:absolute;left:0;top:3px;height:12px;border-radius:0 4px 4px 0;border:1.5px dashed var(--sub);opacity:.55}
+.trk .fl{position:absolute;left:0;top:2px;height:14px;border-radius:0 4px 4px 0;background:var(--c)}
+.br .v{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap;font-weight:700}
+.br .v small{display:block;font-size:12px;font-weight:700}
+.up{color:var(--up)}.dn{color:var(--dn)}
+.br[aria-expanded=true]{background:var(--pri-bg)}
+.det{display:none;padding:4px 16px 14px 16px;background:var(--pri-bg);font-size:13.5px}
+.det.on{display:block}
+.det dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 14px;margin:0}
+.det dt{color:var(--sub)}.det dd{margin:0;font-weight:600;font-variant-numeric:tabular-nums;text-align:right}
+.det .lk{display:flex;gap:14px;flex-wrap:wrap;margin-top:8px}.det .lk a{color:var(--pri);font-weight:700;min-height:32px;display:inline-flex;align-items:center}
+.seg{display:flex;background:var(--card);border-radius:12px;box-shadow:var(--shadow);padding:4px;margin-bottom:12px}
+.seg button{flex:1;border:0;background:none;border-radius:9px;min-height:40px;font-size:14px;font-weight:650;color:var(--sub);cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--pri);color:light-dark(#fff,#0d1117)}
+.tip{font-size:12.5px;color:var(--sub);margin:8px 4px 0}
+</style>
+<section class="view" id="v-profit">
+ <div class="sh" style="margin-top:6px"><h2>영업이익 비교 · 3Q26</h2></div>
+ <p class="rdesc">각사 <b>2026년 3분기 연결 영업이익</b>입니다. 점선은 전년 동기(발표 증가율로 역산). 막대를 누르면 매출·이익률·누적과 원문이 열립니다.</p>
+ <div class="seg" id="pm"></div>
+ <div class="chips" id="pchips"></div>
+ <div class="leg" id="pleg"></div>
+ <div class="card" id="pbars"></div>
+ <p class="mnote" id="pnote"></p>
+</section>
+
+<section class="view" id="v-backlog">
+ <div class="sh" style="margin-top:6px"><h2>수주잔고 비교 · 3Q26 말</h2></div>
+ <p class="rdesc">회사마다 <b>잔고 집계 범위</b>(전사·사업부문)가 달라 각 줄에 기준을 적었습니다. 달러 잔고는 보도된 원화 환산액으로 비교합니다.</p>
+ <div class="chips" id="bchips"></div>
+ <div class="leg" id="bleg"></div>
+ <div class="card" id="bbars"></div>
+ <p class="mnote">한화에어로스페이스는 방산 부문 잔고, 현대로템은 철도 포함 전사 잔고입니다. HD현대마린엔진은 증권사 추정치.</p>
+</section>
+
+<style>
+.foot{margin:26px 4px 8px;font-size:13px;color:var(--sub);line-height:1.6}
+.tb{position:fixed;left:0;right:0;bottom:0;z-index:20;background:color-mix(in srgb,var(--card) 92%,transparent);backdrop-filter:blur(14px);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom)}
+.tb div{max-width:520px;margin:0 auto;display:grid;grid-template-columns:repeat(5,minmax(0,1fr))}
+.tb button{border:0;background:none;display:flex;flex-direction:column;align-items:center;gap:3px;padding:9px 0 8px;min-height:60px;font-size:11.5px;font-weight:600;color:var(--sub);cursor:pointer;white-space:nowrap}
+.tb svg{width:24px;height:24px}.tb button[aria-current=page]{color:var(--pri)}
+</style>
+<p class="foot">실적·수주잔고는 각사 잠정 공시와 보도를 옮긴 것으로 확정치와 다를 수 있습니다. 노란 '일정 공지 대기'는 날짜가 아직 나오지 않은 행사입니다. 기사 요약은 원문을 직접 요약했고 투자 판단용이 아닙니다.</p>
+</main>
+<nav class="tb" aria-label="메뉴"><div id="tb">
+ <button data-go="home" aria-current="page"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"><path d="M4 10.5L12 4l8 6.5V20a1 1 0 0 1-1 1h-4.5v-6h-5v6H5a1 1 0 0 1-1-1z"/></svg>홈</button>
+ <button data-go="news"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M8 9h8M8 13h8M8 17h5"/></svg>소식</button>
+ <button data-go="profit"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M4 6h10M4 12h15M4 18h7"/></svg>영업익</button>
+ <button data-go="backlog"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"><path d="M3 15h18l-2.5 5h-13z"/><path d="M7 15V9h6v6M13 11h4v4M10 9V5"/></svg>수주잔고</button>
+ <button data-go="sched"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M9 3v4M15 3v4"/></svg>일정</button>
+</div></nav>
+</div>
+
+<script>
+{
+const VIEWS={news:{t:'중공업 소식',chips:[['all','전체'],['kr','국내'],['intl','해외'],['hanwha','한화'],['krco','국내 기업']]},sched:{t:'전시회·학회 일정',chips:[['sched','전체'],['expo','전시회'],['conf','학회']]}};
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const safe=u=>/^https?:\/\//.test(String(u||''))?esc(u):'#';
+const $=id=>document.getElementById(id);
+let items=[],fin=null,updatedAt='',view='home',sub={news:'all',sched:'sched'},pm='op',psec='all',bsec='all',open=null;
+const WD='일월화수목금토';
+const today=()=>{const n=new Date();return new Date(n.getFullYear(),n.getMonth(),n.getDate())};
+function dday(s){const m=/^(\d{4})-(\d{2})-(\d{2})/.exec(s||'');if(!m)return null;return Math.round((new Date(+m[1],m[2]-1,+m[3])-today())/864e5)}
+function md(s){const m=/^(\d{4})-(\d{2})-(\d{2})/.exec(s||'');if(!m)return esc(s||'');const d=new Date(+m[1],m[2]-1,+m[3]);return `${+m[1]!==today().getFullYear()?m[1].slice(2)+'.':''}${+m[2]}/${+m[3]} (${WD[d.getDay()]})`}
+const span=(a,b)=>!b||b===a?md(a):md(a)+' ~ '+md(b);
+function fmtD(s){const m=/^(\d{4})-(\d{2})-(\d{2})/.exec(s||'');if(!m)return esc(s);const n=dday(s);return n===0?'오늘':n===-1?'어제':`${+m[2]}.${+m[3]}`}
+function ddTag(s,e){const n=dday(s);if(n===null)return '<span class="dd wait">일정 공지 대기</span>';const x=e?dday(e):n;if(n<=0&&x>=0)return '<span class="dd">진행 중</span>';if(x<0)return '<span class="dd past">종료</span>';return `<span class="dd">D-${n}</span>`}
+const sched=x=>x.cat==='event'||x.cat==='conf';
+const upcoming=x=>{if(!sched(x))return false;const n=dday(x.eventDate);if(n===null)return true;return (x.endDate?dday(x.endDate):n)>=0};
+const nf=(v,d=0)=>Number(v).toLocaleString('ko-KR',{minimumFractionDigits:d,maximumFractionDigits:d});
+const won=e=>e>=10000?`${Math.floor(e/10000)}조${e%10000?nf(e%10000)+'억':''}`:nf(e)+'억';
+const SEC=()=>Object.fromEntries(fin.sectors.map(s=>[s.k,s.t]));
+const rel=r=>!r||!r.length?'':`<details class="rel"><summary>관련 기사 ${r.length}건 ›</summary><ul>${r.map(x=>`<li><a href="${safe(x.url)}" target="_blank" rel="noopener">${esc(x.title)}</a> · ${esc(x.source)}</li>`).join('')}</ul></details>`;
+const lab=x=>x.cat==='corp'?(x.tag==='hanwha'?'<span class="tag hw">한화</span>':'<span class="tag">국내 기업</span>'):x.cat==='intl'?'<span class="tag int">해외</span>':'<span class="tag">국내</span>';
+function newsRow(x){return `<div class="row"><div class="meta">${lab(x)}<span>${esc(x.source)}</span><span>·</span><span>${fmtD(x.date)}</span></div><a class="tt" href="${safe(x.url)}" target="_blank" rel="noopener">${esc(x.title)}</a>${x.orig?`<p class="org">${esc(x.orig)}</p>`:''}${x.summary?`<p class="sm">${esc(x.summary)}</p>`:''}${rel(x.related)}</div>`}
+function eventRow(x){const when=x.eventDate?span(x.eventDate,x.endDate):'공지 대기';const t=x.cat==='conf'?x.org+' '+x.title:x.title;return `<div class="row"><div class="meta">${ddTag(x.eventDate,x.endDate)}<span class="tag${x.cat==='conf'?' hw':''}">${x.cat==='conf'?'학회':'전시회'}${x.field?' · '+esc(x.field):''}</span></div><a class="tt" href="${safe(x.url)}" target="_blank" rel="noopener">${esc(t)}</a><div class="kv"><span>일시 <b>${when}</b></span>${x.place?`<span>장소 <b>${esc(x.place)}</b></span>`:''}</div>${x.summary||x.note?`<p class="sm">${esc(x.summary||x.note)}</p>`:''}</div>`}
+const rowFor=x=>sched(x)?eventRow(x):newsRow(x);
+const byDate=a=>a.sort((x,y)=>String(y.date).localeCompare(String(x.date)));
+const dueKey=x=>{const n=dday(x.eventDate);return n===null?5000:n};
+const isNews=x=>['kr','intl','corp'].includes(x.cat);
+const of=c=>c==='all'?items.filter(isNews):c==='hanwha'||c==='krco'?items.filter(x=>x.cat==='corp'&&x.tag===c):c==='sched'?items.filter(upcoming):c==='expo'?items.filter(x=>x.cat==='event'&&upcoming(x)):c==='conf'?items.filter(x=>x.cat==='conf'&&upcoming(x)):items.filter(x=>x.cat===c);
+const match=(x,q)=>[x.title,x.orig,x.source,x.summary,x.org,x.note,x.place].join(' ').toLowerCase().includes(q);
+
+/* ── 막대 */
+const cos=()=>fin.cos.map(c=>({...c,opm:c.op/c.rev*100,prev:c.op/(1+c.yoy/100)}));
+function bars(list,mode){
+ const S=SEC();
+ const val=c=>mode==='op'?c.op:mode==='opm'?c.opm:mode==='yoy'?c.yoy:c.bl;
+ const a=[...list].sort((x,y)=>val(y)-val(x));
+ const mx=Math.max(...a.map(c=>mode==='op'?Math.max(c.op,c.prev):Math.abs(val(c))),1);
+ return a.map(c=>{
+  const v=val(c),w=Math.abs(v)/mx*100,key=mode+c.c,isO=open===key;
+  const right=mode==='op'?`${won(c.op)}<small class="${c.yoy>=0?'up':'dn'}">${c.yoy>=0?'▲':'▼'}${nf(Math.abs(c.yoy),1)}%</small>`:mode==='opm'?`${nf(v,1)}%<small style="color:var(--sub)">${won(c.op)}</small>`:mode==='yoy'?`<span class="${v>=0?'up':'dn'}">${v>=0?'+':'−'}${nf(Math.abs(v),1)}%</span><small style="color:var(--sub)">${won(c.op)}</small>`:`${nf(c.bl,1)}조<small style="color:var(--sub);font-weight:500">${esc(c.blv)}</small>`;
+  const ghost=mode==='op'?`<div class="gh" style="width:${(c.prev/mx*100).toFixed(1)}%"></div>`:'';
+  const fill=`<div class="fl" style="width:${Math.max(w,1.5).toFixed(1)}%;--c:var(--s-${c.s})${mode==='yoy'&&v<0?';opacity:.45':''}"></div>`;
+  const det=mode==='bl'
+   ?`<dl><dt>수주잔고</dt><dd>${esc(c.blv)}</dd><dt>집계 기준</dt><dd>${esc(c.blNote||'전사')}</dd><dt>3Q 매출</dt><dd>${won(c.rev)}</dd></dl><div class="lk"><a href="${safe(c.blUrl)}" target="_blank" rel="noopener">${esc(c.blSrc)} 원문 ›</a><a href="https://finance.naver.com/item/main.naver?code=${esc(c.c)}" target="_blank" rel="noopener">네이버 증권 ›</a></div>`
+   :`<dl><dt>3Q 매출</dt><dd>${won(c.rev)}</dd><dt>3Q 영업이익</dt><dd>${won(c.op)}</dd><dt>영업이익률</dt><dd>${nf(c.opm,1)}%</dd><dt>전년 동기 대비</dt><dd class="${c.yoy>=0?'up':'dn'}">${c.yoy>=0?'+':'−'}${nf(Math.abs(c.yoy),1)}%</dd><dt>전년 동기(역산)</dt><dd>약 ${won(Math.round(c.prev))}</dd>${c.cum?`<dt>1~3Q 누적 영업익</dt><dd>${won(c.cum)}</dd>`:''}<dt>업종</dt><dd>${esc(S[c.s])}</dd></dl><div class="lk"><a href="${safe(c.url)}" target="_blank" rel="noopener">${esc(c.src)} 원문 ›</a><a href="https://dart.fss.or.kr/" target="_blank" rel="noopener">DART ›</a><a href="https://finance.naver.com/item/main.naver?code=${esc(c.c)}" target="_blank" rel="noopener">네이버 증권 ›</a></div>`;
+  return `<button class="br" data-open="${key}" aria-expanded="${isO}" title="${esc(c.n)}"><span class="nm">${esc(c.n)}${c.hw?'<small>한화</small>':''}</span><span class="trk">${ghost}${fill}</span><span class="v">${right}</span></button><div class="det${isO?' on':''}">${det}</div>`;
+ }).join('');
+}
+const legend=list=>{const S=SEC(),ks=[...new Set(list.map(c=>c.s))];return ks.map(k=>`<span><i style="background:var(--s-${k})"></i>${esc(S[k])}</span>`).join('')};
+function secChips(id,cur,attr){const S=fin.sectors;const all=cos();$(id).innerHTML=[['all','전체'],...S.map(s=>[s.k,s.t]),['hw','한화 계열']].map(([k,n])=>`<button class="chip" ${attr}="${k}" aria-pressed="${k===cur}">${esc(n)}<span class="n">${k==='all'?all.length:k==='hw'?all.filter(c=>c.hw).length:all.filter(c=>c.s===k).length}</span></button>`).join('')}
+const pick=k=>cos().filter(c=>k==='all'||(k==='hw'?c.hw:c.s===k));
+function renderProfit(){
+ if(!fin){$('pbars').innerHTML='<div class="empty">실적 데이터를 불러오는 중입니다.</div>';return}
+ $('pm').innerHTML=[['op','영업이익'],['opm','이익률'],['yoy','전년 대비']].map(([k,n])=>`<button data-pm="${k}" aria-pressed="${k===pm}">${n}</button>`).join('');
+ secChips('pchips',psec,'data-ps');const l=pick(psec);
+ $('pleg').innerHTML=legend(l)+(pm==='op'?'<span><i style="background:none;border:1.5px dashed var(--sub)"></i>전년 동기</span>':'');
+ $('pbars').innerHTML=bars(l,pm);
+ $('pnote').innerHTML=`${esc(fin.period)} · ${esc(fin.src)}. 이익률은 영업이익÷매출로 계산. 효성중공업은 건설 포함 연결 기준.`;
+}
+function renderBacklog(){
+ if(!fin){$('bbars').innerHTML='<div class="empty">데이터를 불러오는 중입니다.</div>';return}
+ secChips('bchips',bsec,'data-bs');const l=pick(bsec);
+ $('bleg').innerHTML=legend(l);$('bbars').innerHTML=bars(l,'bl');
+}
+function renderHome(){
+ const q=$('q').value.trim().toLowerCase();
+ if(q){const a=byDate(items.filter(x=>match(x,q)));$('home').innerHTML=`<div class="sec"><div class="sh"><h2>검색 결과 ${a.length}건</h2></div><div class="card">${a.length?a.map(rowFor).join(''):'<div class="empty">검색 결과가 없습니다.</div>'}</div></div>`;return}
+ const sec=(t,go,inner)=>`<div class="sec"><div class="sh"><h2>${t}</h2><button class="more" data-go="${go}">더보기 ›</button></div>${inner}</div>`;
+ let h='';
+ if(fin){
+  h+=sec('3분기 업종 성적','profit',`<div class="sums">${fin.sums.map(s=>`<a class="sum" style="--c:var(--s-${s.s})" href="${safe(s.url)}" target="_blank" rel="noopener"><span>${esc(s.t)}</span><b>${esc(s.v)}</b><i>${esc(s.n)}</i></a>`).join('')}</div>`);
+  const top=cos().sort((a,b)=>b.op-a.op).slice(0,5);open=null;
+  h+=sec('영업이익 상위 5','profit',`<div class="leg">${legend(top)}</div><div class="card">${bars(top,'op')}</div>`);
+ }
+ h+=sec('주요 소식','news',`<div class="card">${byDate(items.filter(x=>x.cat==='kr'||x.cat==='intl')).slice(0,4).map(rowFor).join('')}</div>`);
+ h+=sec('한화 계열 소식','news',`<div class="card">${byDate(of('hanwha')).slice(0,3).map(rowFor).join('')}</div>`);
+ h+=sec('다가오는 전시회·학회','sched',`<div class="card">${items.filter(upcoming).sort((a,b)=>dueKey(a)-dueKey(b)).slice(0,3).map(rowFor).join('')}</div>`);
+ $('home').innerHTML=h;
+}
+function renderList(){
+ const V=VIEWS[view],c=sub[view],q=$('q').value.trim().toLowerCase();$('lt').textContent=V.t;
+ $('chips').innerHTML=V.chips.map(([k,n])=>`<button class="chip" data-sub="${k}" aria-pressed="${k===c}">${n}<span class="n">${of(k).length}</span></button>`).join('');
+ let a=of(c);if(q)a=a.filter(x=>match(x,q));a=view==='sched'?a.sort((x,y)=>dueKey(x)-dueKey(y)):byDate(a);
+ $('list').innerHTML=a.length?a.map(rowFor).join(''):`<div class="empty">${q?'검색 결과가 없습니다.':'아직 항목이 없습니다.'}</div>`;
+}
+function stats(){
+ $('st-new').textContent=items.filter(x=>isNews(x)&&dday(x.date)>=-7).length;
+ if(fin){const c=cos(),t=c.sort((a,b)=>b.op-a.op)[0];$('st-op').textContent=nf(t.op/10000,2)+'조';$('st-opl').textContent='3Q 영업익 1위 '+t.n.replace('HD한국조선해양','HD한국조선');$('st-bl').textContent=nf(Math.round(fin.cos.reduce((s,c)=>s+c.bl,0)))+'조'}
+ const m=/^(\d{4})-(\d{2})-(\d{2})T(\d{2}):(\d{2})/.exec(updatedAt);if(m)$('upd').textContent=`${+m[2]}월 ${+m[3]}일 ${m[4]}:${m[5]} 기준 · 실적 ${fin?fin.period:''}`;
+}
+const NAMES=['home','news','profit','backlog','sched'];
+function render(){stats();if(view==='home')renderHome();else if(view==='profit')renderProfit();else if(view==='backlog')renderBacklog();else renderList()}
+function go(v){
+ if(!NAMES.includes(v))return;view=v;open=null;
+ $('v-home').classList.toggle('on',v==='home');$('v-list').classList.toggle('on',!!VIEWS[v]);$('v-profit').classList.toggle('on',v==='profit');$('v-backlog').classList.toggle('on',v==='backlog');
+ for(const b of $('tb').children){if(b.dataset.go===v)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current')}
+ try{history.replaceState(null,'','#'+v)}catch(e){}
+ render();scrollTo({top:0});
+}
+document.addEventListener('click',e=>{
+ const g=e.target.closest('[data-go]');if(g){e.preventDefault();go(g.dataset.go);return}
+ const o=e.target.closest('[data-open]');if(o){const k=o.dataset.open,on=o.getAttribute('aria-expanded')!=='true';o.setAttribute('aria-expanded',on);o.nextElementSibling.classList.toggle('on',on);open=on?k:null;return}
+ const s=e.target.closest('[data-sub]');if(s){sub[view]=s.dataset.sub;renderList();return}
+ const p=e.target.closest('[data-pm]');if(p){pm=p.dataset.pm;open=null;renderProfit();return}
+ const ps=e.target.closest('[data-ps]');if(ps){psec=ps.dataset.ps;renderProfit();return}
+ const bs=e.target.closest('[data-bs]');if(bs){bsec=bs.dataset.bs;renderBacklog();return}
+});
+$('searchBtn').addEventListener('click',()=>{$('sbox').classList.toggle('on');if($('sbox').classList.contains('on'))$('q').focus();else{$('q').value='';render()}});
+$('q').addEventListener('input',()=>{if(view!=='home'&&!VIEWS[view])go('home');else render()});
+addEventListener('hashchange',()=>{const h=location.hash.slice(1);if(h!==view)go(h)});
+fetch('data.json',{cache:'no-store'}).then(r=>r.json()).then(j=>{items=j.items||[];fin=j.fin||null;updatedAt=j.updatedAt||'';render()}).catch(()=>{$('home').innerHTML='<div class="sec"><div class="card"><div class="empty">데이터를 불러오지 못했습니다. 잠시 후 다시 열어 주세요.</div></div></div>'});
+let start='home';try{const h=location.hash.slice(1);if(NAMES.includes(h))start=h}catch(e){}
+go(start);
+}
+</script>
+</body>
+</html>
