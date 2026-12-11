@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-11T17:45+09:00",
+ "updatedAt": "2026-12-12T06:50+09:00",
  "items": [
   {
    "id": "n01",
@@ -64,6 +64,11 @@
      "title": "K방산 5사 수주잔고 9월 말 103.6조…작년 말보다 약 7조 감소",
      "source": "블로터",
      "url": "https://www.bloter.net/news/articleView.html?idxno=680382"
+    },
+    {
+     "title": "한때 잘 나갔는데 어쩌다…\"100조 날아갔다\" K 방산에 무슨 일이",
+     "source": "서울경제",
+     "url": "https://www.sedaily.com/article/20123347"
     }
    ]
   },
@@ -160,17 +165,6 @@
    ]
   },
   {
-   "id": "c05",
-   "cat": "corp",
-   "tag": "hanwha",
-   "date": "2026-10-27",
-   "source": "코리아헤럴드",
-   "title": "한화오션 \"고선가 잔고로 내년에도 수익성 유지\"",
-   "orig": "Hanwha Ocean says high-priced backlog to sustain profitability next year",
-   "url": "https://mbiz.heraldcorp.com/article/10916522",
-   "summary": "3분기 상선 영업이익이 4,718억원으로 전사 이익 대부분을 차지했다. 상선 잔고는 약 3년치이며 수주를 위해 선가를 낮추지 않겠다고 밝혔다. 특수선은 적자가 커져 과제로 남았다."
-  },
-  {
    "id": "c06",
    "cat": "corp",
    "tag": "krco",
@@ -201,16 +195,6 @@
    "summary": "원전·가스터빈 수익성 개선과 두산밥캣 호실적으로 영업이익 2,612억원을 냈다. 에너빌리티 부문 잔고는 26조5,805억원으로 직전 분기보다 약 1조원 늘었다."
   },
   {
-   "id": "c09",
-   "cat": "corp",
-   "tag": "krco",
-   "date": "2026-10-27",
-   "source": "비즈니스포스트",
-   "title": "HD현대일렉트릭 3분기 영업익 2,845억…수주잔고 88억달러",
-   "url": "https://www.businesspost.co.kr/BP?command=article_view&num=450401",
-   "summary": "분기 최대 매출(1조1,799억원)을 냈지만 국내 비중이 늘며 이익률은 24.1%로 소폭 낮아졌다. 상반기 대규모 수주의 기저효과로 3분기 수주는 19% 줄었으나 잔고는 1년 새 26.6% 늘었다."
-  },
-  {
    "id": "c10",
    "cat": "corp",
    "tag": "krco",
@@ -219,20 +203,6 @@
    "title": "HD현대마린엔진 분기 최대 실적…이중연료 엔진 효과",
    "url": "https://www.sisajournal-e.com/news/articleView.html?idxno=424661",
    "summary": "매출 2,114억원, 영업이익 603억원으로 각각 93.7%, 197.2% 늘었다. 이중연료 엔진 비중 확대와 AI 발전용 엔진 수요가 성장 동력으로 꼽혔다."
-  },
-  {
-   "id": "e01",
-   "cat": "event",
-   "kind": "expo",
-   "field": "방산",
-   "date": "2026-12-08",
-   "eventDate": "2026-12-08",
-   "endDate": "2026-12-11",
-   "title": "K-DEX 2026 대한민국 국제지상군방위산업전",
-   "org": "킨텍스",
-   "place": "고양 킨텍스",
-   "url": "https://news.tf.co.kr/read/ogmeta/2397752.htm",
-   "summary": "KADEX와 DX KOREA를 통합한 첫 지상군 방산전시회. 568개사·1,857개 부스로 역대 최대 규모."
   },
   {
    "id": "e02",
@@ -380,27 +350,6 @@
    "summary": "천무와 사프란·MBDA가 프랑스용으로 개발 중인 다연장로켓 THUNDART를 축으로 유럽·글로벌 공동 사업을 찾기로 했다. EU 역내 조달 확대 흐름에 대응하는 성격이다."
   },
   {
-   "id": "772519e4ee5966d6",
-   "cat": "kr",
-   "date": "2026-12-08",
-   "source": "더팩트",
-   "title": "K-DEX 2026 개막…45개국 대표단·560여 개사 참가",
-   "url": "https://news.tf.co.kr/read/ogmeta/2398278.htm",
-   "summary": "KADEX와 DX KOREA를 합친 첫 지상군 방산전시회로 12월 8~11일 킨텍스에서 열린다. 현대로템은 수출형 K2와 궤도형 무인로봇, LIG D&A는 대드론 체계 L-BEAM⁺를 공개했고, 10일 KAI와 LIG D&A는 신호정보 분야 수출 협력 협약을 맺었다.",
-   "related": [
-    {
-     "title": "Hyundai Rotem unveils future ground combat systems",
-     "source": "헤럴드경제",
-     "url": "https://mbiz.heraldcorp.com/article/10962070"
-    },
-    {
-     "title": "KAI·LIG D&A 신호정보 공동 수출 추진 외",
-     "source": "시장경제신문",
-     "url": "https://www.meconomynews.com/news/articleView.html?idxno=204760"
-    }
-   ]
-  },
-  {
    "id": "f7491940042d5014",
    "cat": "corp",
    "tag": "krco",
@@ -520,6 +469,11 @@
      "title": "Korean Shipbuilders Near 2026 Targets After 4.75 Trillion Won in December Orders",
      "source": "Hellenic Shipping News",
      "url": "https://www.hellenicshippingnews.com/korean-shipbuilders-near-2026-targets-after-4-75-trillion-won-in-december-orders/"
+    },
+    {
+     "title": "Korean Shipbuilders Near 2026 Targets After 4.75 Trillion Won in December Orders",
+     "source": "BusinessKorea",
+     "url": "https://www.businesskorea.co.kr/news/articleView.html?idxno=283390"
     }
    ]
   },
@@ -586,6 +540,11 @@
      "title": "KAI·LIG D&A, 항공 정찰 분야 해외시장 개척 맞손",
      "source": "시대일보",
      "url": "https://www.sidae.com/article/2026121017095167287"
+    },
+    {
+     "title": "KAI·LIG D&A, 신호정보 분야 공동 수출 나선다",
+     "source": "뉴스1",
+     "url": "https://news1.kr/industry/general-industry/6382710"
     }
    ]
   },
@@ -797,6 +756,104 @@
    "cat": "conf",
    "id": "5f8f210aef8b5f85",
    "date": "2026-12-11"
+  },
+  {
+   "cat": "kr",
+   "date": "2026-12-11",
+   "source": "뉴스핌",
+   "title": "K-DEX 2026 폐막…방문객 3만7천명, 수출 상담 372건·6조원",
+   "url": "https://www.newspim.com/news/view/20261211001096",
+   "summary": "나흘간 킨텍스에서 열린 K-DEX 2026에 27개국 581개사가 참가했고 MOU 6건, 현장 계약 47억원이 집계됐다. 차기 행사는 2028년 9월 20~23일 킨텍스에서 열린다.",
+   "id": "c20419a5b726230e",
+   "related": [
+    {
+     "title": "K-DEX 2026 개막…45개국 대표단·560여 개사 참가",
+     "source": "더팩트",
+     "url": "https://news.tf.co.kr/read/ogmeta/2398278.htm"
+    }
+   ]
+  },
+  {
+   "cat": "kr",
+   "date": "2026-12-11",
+   "source": "시사저널e",
+   "title": "EU 육불화황 규제에 친환경 차단기 수요 확대…HD현대일렉트릭·효성중공업 유럽 공략",
+   "url": "https://www.sisajournal-e.com/news/articleView.html?idxno=425734",
+   "summary": "EU가 2028년부터 SF6 사용 전력설비를 단계적으로 규제하면서 유럽 송전망 운영사 27곳이 2035년까지 친환경 차단기 7,558대를 추가 설치할 계획이다. HD현대일렉트릭은 420kV급, 효성중공업은 145kV급 친환경 차단기를 개발했다.",
+   "id": "dfab29c27d2cf4fe"
+  },
+  {
+   "cat": "corp",
+   "tag": "krco",
+   "date": "2026-12-11",
+   "source": "파이낸셜뉴스",
+   "title": "삼성증권, 두산에너빌리티 목표가 7만4천원으로 13% 하향…원전 3기 발주 기대는 유지",
+   "url": "https://www.fnnews.com/news/202612110904195682",
+   "summary": "삼성증권은 할인율 상향을 이유로 목표주가를 낮추고 매수 의견을 유지했다. 11차 전기본의 대형 원전 2기·SMR 1기 발주가 임박했다고 봤으며, 두산에너빌리티는 3분기까지 가스터빈 13기(해외 7기)를 수주했다.",
+   "id": "f9a182d8948546a3"
+  },
+  {
+   "cat": "kr",
+   "date": "2026-12-11",
+   "source": "핀포인트뉴스",
+   "title": "동서울변환소 증설안 주민투표 부결…약 4GW 전력 공급 지연",
+   "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=513361",
+   "summary": "동서울변환소 증설사업이 주민투표에서 찬성 42.7%, 반대 57.3%로 부결돼 약 4GW 규모의 수도권 전력 공급이 늦어지고 있다. 7일 일별 SMP는 kWh당 160원을 넘어 연중 최고 수준을 기록했다.",
+   "id": "271763715d25749b"
+  },
+  {
+   "cat": "corp",
+   "tag": "krco",
+   "date": "2026-12-10",
+   "source": "뉴스핌",
+   "title": "럭스코, 국내 조선사 LNG선·대형 컨테이너선용 전력설비 2건 수주",
+   "url": "https://www.newspim.com/news/view/20261210000308",
+   "summary": "럭스코가 국내 전력기기 업체를 거쳐 국내 조선사의 LNG운반선·대형 컨테이너선용 전원 공급·분배 설비와 제어·감시 기자재 공급 2건을 수주했다. 계약 금액과 조선사명은 공개되지 않았다.",
+   "id": "87033cfb1a721172"
+  },
+  {
+   "cat": "intl",
+   "date": "2026-12-11",
+   "source": "Splash247",
+   "title": "대만 CMT, 中 CSSC 칭다오베이하이에 21만t 뉴캐슬막스 벌크선 4척 발주",
+   "orig": "Taiwan's CMT doubles down on newcastlemaxes",
+   "url": "https://splash247.com/taiwans-cmt-doubles-down-on-newcastlemaxes/",
+   "summary": "대만 선사 CMT가 척당 7,850만~8,150만달러, 합계 약 3.1억~3.3억달러에 벌크선 4척을 추가 발주했다. 이로써 베이하이조선에 걸린 CMT의 뉴캐슬막스 발주 잔량은 8척이 됐다.",
+   "id": "db46fc6b1d2d1d3f"
+  },
+  {
+   "cat": "intl",
+   "date": "2026-12-08",
+   "source": "World Nuclear News",
+   "title": "프랑스, EPR2 1단계 6기 이어 8기 추가 건설 결정",
+   "orig": "France set to expand new nuclear programme",
+   "url": "https://world-nuclear-news.org/articles/france-launches-second-phase-of-epr2-programme",
+   "summary": "프랑스 원자력정책위원회가 펜리·그라블린·뷔제의 EPR2 6기에 이어 시농 등 4개 부지에 8기를 추가하기로 했다. 1단계는 2026년 말 최종투자결정과 2027년 착공을, 2단계는 2030년 투자결정을 목표로 하며 EU 국가보조 승인은 2027년 초 공식화될 예정이다.",
+   "id": "ac74a18516262fe8"
+  },
+  {
+   "cat": "intl",
+   "date": "2026-12-09",
+   "source": "ad-hoc-news",
+   "title": "라인메탈, 리투아니아 독일군 주둔지 건설 2.5억유로 수주",
+   "orig": "Rheinmetall wins Lithuania camp contract",
+   "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/rheinmetall-stock-rheinmetall-wins-lithuania-camp-contract/70660702",
+   "summary": "라인메탈이 독일군 최대 2,000명이 머물 리투아니아 모듈형 주둔지 건설을 주계약자로 맡는다. 2027년 8월 중순 가동 예정이며 이후 시설관리 계약이 연 4,000만유로 규모다.",
+   "id": "a3e3e1dbe43e5af9"
+  },
+  {
+   "cat": "event",
+   "kind": "expo",
+   "field": "방산",
+   "org": "킨텍스·육군",
+   "title": "K-DEX 2028 대한민국 국제지상군방위산업전",
+   "place": "고양 킨텍스",
+   "eventDate": "2028-09-20",
+   "endDate": "2028-09-23",
+   "note": "K-DEX 2026 폐막 시 차기 일정 발표(뉴스핌)",
+   "date": "2026-12-12",
+   "url": "https://www.newspim.com/news/view/20261211001096",
+   "id": "08c81371219bcbef"
   }
  ],
  "fin": {
