@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-11T06:44+09:00",
+ "updatedAt": "2026-12-11T17:45+09:00",
  "items": [
   {
    "id": "n01",
@@ -245,8 +245,8 @@
    "title": "IDEX · NAVDEX 2027",
    "org": "ADNEC Group",
    "place": "아부다비 ADNEC",
-   "url": "https://aviationsouk.com/events/idex-2027/",
-   "note": "중동 최대 방산전시회(해군 NAVDEX 동시 개최). 주최 측 첫 발표(2025.2)는 1/21~25여서 공식 사이트로 재확인 필요."
+   "url": "https://idexuae.ae/",
+   "note": "중동 최대 방산전시회(해군 NAVDEX 동시 개최). 공식 사이트 기준 1/25~29."
   },
   {
    "id": "e03",
@@ -506,6 +506,297 @@
    "orig": "Rheinmetall unveils mock-up of Germany's future air defense missile vehicle",
    "url": "https://breakingdefense.com/2026/12/rheinmetall-unveils-mock-up-of-germanys-future-air-defense-missile-vehicle/",
    "summary": "복서 차체에 IRIS-T SLS 4발과 대드론 원격무장을 얹은 차량으로, 12억유로 규모 NNbS 사업의 일부다. 첫 시제는 2029년 5월 인도 예정이다."
+  },
+  {
+   "id": "3b27ee3028cce3b8",
+   "cat": "kr",
+   "date": "2026-12-11",
+   "source": "서울파이낸스",
+   "title": "조선 3사 올해 누적 수주 475.8억달러…지난해 연간의 125%",
+   "url": "https://www.seoulfn.com/news/articleView.html?idxno=645533",
+   "summary": "HD한국조선해양 231.3억달러(목표의 99.2%), 삼성중공업 131억달러(94%), 한화오션 113.5억달러. 12월 들어 3사가 LNG운반선 14척을 수주했다.",
+   "related": [
+    {
+     "title": "Korean Shipbuilders Near 2026 Targets After 4.75 Trillion Won in December Orders",
+     "source": "Hellenic Shipping News",
+     "url": "https://www.hellenicshippingnews.com/korean-shipbuilders-near-2026-targets-after-4-75-trillion-won-in-december-orders/"
+    }
+   ]
+  },
+  {
+   "id": "ff7db9e0be3fe399",
+   "cat": "corp",
+   "date": "2026-12-11",
+   "source": "한국경제",
+   "title": "한화오션·록히드마틴·그리스 오넥스, 그리스 차기 잠수함 사업 전략 협약",
+   "url": "https://www.hankyung.com/article/202612113890i",
+   "summary": "미 매내서스에서 3사가 협약을 맺었다. 록히드마틴은 전투체계 통합, 한화오션은 설계·건조, 오넥스는 현지 건조 기반을 맡는다. 사업 규모·척수는 공개되지 않았다.",
+   "tag": "hanwha",
+   "related": [
+    {
+     "title": "한화오션·록히드마틴, 그리스 해군 차기 잠수함 도입 사업 공동전선",
+     "source": "더구루",
+     "url": "https://www.theguru.co.kr/news/article.html?no=110944"
+    },
+    {
+     "title": "한화·록히드마틴 맞손...그리스 잠수함 잡는다",
+     "source": "서울경제",
+     "url": "https://m.sedaily.com/article/20125692"
+    }
+   ]
+  },
+  {
+   "id": "6d727aa54e2896af",
+   "cat": "corp",
+   "date": "2026-12-11",
+   "source": "데일리환경",
+   "title": "한화시스템, 해남 400MW 태양광 발전소 1,500억원 수주",
+   "url": "https://www.dailyt.co.kr/newsView/dlt202612110006",
+   "summary": "해남희망에너지와 전남 해남군 문내면 400MW 태양광 사업 계약을 맺었다. 남동발전 주도 사업으로 총사업비 약 4,817억원, 2028년 12월 준공 목표.",
+   "tag": "hanwha"
+  },
+  {
+   "id": "b05bd06822233af7",
+   "cat": "corp",
+   "date": "2026-12-10",
+   "source": "아시아경제",
+   "title": "한화에어로스페이스, 차륜형 K9 등 신형 지상무기 7종 창원서 시연",
+   "url": "https://view.asiae.co.kr/article/2026121015362605545",
+   "summary": "12월 9~10일 창원2사업장에서 차륜형 K9, K-CEV, 레드백-K, 8X8 타이곤 등 7종을 공개했다. 둘째 날엔 중동·남미·유럽·아시아 10여 개국 관계자가 참관했다.",
+   "tag": "hanwha",
+   "related": [
+    {
+     "title": "신형 무기 7종 꺼내든 한화에어로 … 세계 10여국서 러브콜",
+     "source": "뉴데일리",
+     "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/10/2026121050319.html"
+    }
+   ]
+  },
+  {
+   "id": "91610053b8302b0a",
+   "cat": "corp",
+   "date": "2026-12-10",
+   "source": "아시아경제",
+   "title": "KAI·LIG D&A, 신호정보(SIGINT) 공동 수출 MOU",
+   "url": "https://view.asiae.co.kr/article/2026121015031002855",
+   "summary": "K-DEX 2026에서 두 회사가 감시·정찰용 신호정보 분야 해외사업을 공동 추진하기로 협약했다. 대상 국가와 플랫폼은 밝히지 않았다.",
+   "tag": "krco",
+   "related": [
+    {
+     "title": "KAI·LIG D&A, 항공 정찰 분야 해외시장 개척 맞손",
+     "source": "시대일보",
+     "url": "https://www.sidae.com/article/2026121017095167287"
+    }
+   ]
+  },
+  {
+   "id": "17835d3c16733651",
+   "cat": "corp",
+   "date": "2026-12-09",
+   "source": "아시아경제",
+   "title": "대한항공·현대로템·HD현대중공업·NC AI, 다영역 무인체계 AI 동맹",
+   "url": "https://view.asiae.co.kr/article/2026120913515419844",
+   "summary": "육·해·공 무인전력을 하나의 임무체계로 묶는 국산 AI 플랫폼 개발 MOU. 대한항공은 공중, 현대로템은 지상, HD현대중공업은 해상, NC AI는 임무통제 AI를 맡는다.",
+   "tag": "krco"
+  },
+  {
+   "id": "38d75265da8630ca",
+   "cat": "corp",
+   "date": "2026-12-09",
+   "source": "디지털데일리",
+   "title": "현대로템, 성능개량형 K2·궤도형 무인로봇 K-DEX서 공개",
+   "url": "https://www.ddaily.co.kr/page/view/2026120911510382731",
+   "summary": "대드론 기능을 갖춘 K2 개량형 실차와 궤도형 무인로봇을 처음 공개했다. 내년 현대위아 방산사업 통합을 앞두고 현대위아·기아 장비도 함께 전시했다.",
+   "tag": "krco",
+   "related": [
+    {
+     "title": "현대로템, 성능개량형 K2 실차·궤도형 무인로봇 첫선",
+     "source": "한국금융신문",
+     "url": "https://www.fntimes.com/html/view.php?ud=202612081601427109fa6b69a559_18"
+    }
+   ]
+  },
+  {
+   "id": "07337170de8d77fb",
+   "cat": "corp",
+   "date": "2026-12-10",
+   "source": "글로벌이코노믹",
+   "title": "브라질 육군 K2 전차 도입 검토…50t 미만 중량 요건이 쟁점",
+   "url": "https://www.g-enews.com/article/World/2026/12/202612100926097706fbbec65dfb_1",
+   "summary": "브라질 육군이 7월 방사청에 K2 관련 요청서를 보냈고 현대로템이 개략 비용을 회신했다. 요구 중량 50t 미만과 K2 56t의 차이가 걸림돌이며 최종 선정 단계는 아니다.",
+   "tag": "krco"
+  },
+  {
+   "id": "4ed4f86ad46f34bf",
+   "cat": "kr",
+   "date": "2026-12-10",
+   "source": "한국신용신문",
+   "title": "방사청, 쿠웨이트군과 방산협력 MOU…군 현대화 사업 참여 추진",
+   "url": "https://www.creditnews.kr/news/articleView.html?idxno=33576",
+   "summary": "K-DEX 계기로 9일 방사청과 쿠웨이트군 총참모장이 기술교류·무기체계 개발 협력 MOU를 맺었다. 국방장관은 2030년까지의 쿠웨이트 군 현대화에 국내 기업 참여를 요청했다."
+  },
+  {
+   "id": "af512b65518b5167",
+   "cat": "kr",
+   "date": "2026-12-09",
+   "source": "The Defense Post",
+   "title": "국방부, AI·우주·유무인 복합체계 중심 군 재편안 제시",
+   "url": "https://thedefensepost.com/2026/12/09/south-korea-military-overhaul/",
+   "summary": "AI 기반 지휘통제, 우주 정찰, 드론 캐리어, 유무인 전투기 편대 등을 담았다. 신속획득 법 제정을 제안했고 2027년 군 AI·유무인 예산은 45.2% 늘었다.",
+   "orig": "South Korea Plans Military Overhaul Around AI, Space, Drones"
+  },
+  {
+   "id": "3aabc28c9da22faf",
+   "cat": "kr",
+   "date": "2026-12-10",
+   "source": "글로벌이코노믹",
+   "title": "한수원, 체코 두코바니 5·6호기 시공사 선정 첫 사전설명회",
+   "url": "https://www.g-enews.com/article/Economy/2026/12/2026121010511520791d2373fc0f_1",
+   "summary": "삼성물산·현대건설·두산에너빌리티 등 6개사가 참석했다. 제한경쟁입찰로 시공사를 뽑으며 설명회는 3회 열린다. 한수원은 한전KPS와 시운전·정비 협약도 맺었다."
+  },
+  {
+   "id": "73bea7adeac0ca82",
+   "cat": "intl",
+   "date": "2026-12-11",
+   "source": "Splash247",
+   "title": "OOCL, 후둥중화에 1만1,900TEU 컨테이너선 12척 16.8억달러 발주",
+   "url": "https://splash247.com/oocl-splashes-1-7bn-on-boxship-dozen/",
+   "summary": "COSCO가 10일 상하이거래소에 공시했다. 척당 약 1.4억달러, 2029년 3분기~2030년 4분기 인도. 연료 사양은 공개되지 않았다.",
+   "orig": "OOCL splashes $1.7bn on boxship dozen",
+   "related": [
+    {
+     "title": "OOCL, 中 후둥중화에 1만1,900TEU급 컨선 12척 발주",
+     "source": "해양통신",
+     "url": "https://www.oceanpress.co.kr/news/article.html?no=32059"
+    }
+   ]
+  },
+  {
+   "id": "b170840d4977d525",
+   "cat": "intl",
+   "date": "2026-12-10",
+   "source": "Splash247",
+   "title": "中 티탄윈드 자회사, 그리스 선주로부터 LR1 탱커 6척 수주",
+   "url": "https://splash247.com/titan-wind-bags-350m-tanker-order-days-after-chairmans-release/",
+   "summary": "풍력설비 업체 Titan Wind의 조선 자회사가 7.4만dwt LR1 탱커 6척을 3.2억~3.5억달러에 수주했다. 인도는 2028~2029년.",
+   "orig": "Titan Wind bags $350m tanker order days after chairman's release"
+  },
+  {
+   "id": "f12889c46d2688f4",
+   "cat": "intl",
+   "date": "2026-12-10",
+   "source": "Korea Herald",
+   "title": "美 2027 국방수권법안, 동맹국 지원함 건조 허용 조항 빠져",
+   "url": "https://www.koreaherald.com/article/10965758",
+   "summary": "하원·상원 NDAA 모두 대통령의 해외건조 금지 면제권은 유지했지만 동맹국 조선소의 보급·수송함 건조 허용안은 넣지 않았다. 세출법안은 구축함의 한국 건조를 계속 막고 있다.",
+   "orig": "US defense bills keep Korea in play for Navy shipbuilding"
+  },
+  {
+   "id": "c4222aa0f7d35f28",
+   "cat": "intl",
+   "date": "2026-12-10",
+   "source": "글로벌이코노믹",
+   "title": "SIPRI 100대 방산기업 2025년 매출 7,660억달러…한국 4사 18% 증가",
+   "url": "https://www.g-enews.com/article/World/2026/12/202612101402364950fbbec65dfb_1",
+   "summary": "실질 매출 7.7% 증가로 사상 최대. 한국 4사 합산 163억달러, 현대로템은 22.6억달러로 72위. 라인메탈은 28% 늘어난 112억달러."
+  },
+  {
+   "kind": "expo",
+   "field": "해양방산",
+   "title": "MADEX 2027 국제해양방위산업전",
+   "org": "해군·부산시",
+   "place": "부산 벡스코",
+   "eventDate": "2027-06-02",
+   "endDate": "2027-06-05",
+   "url": "https://www.madex.co.kr/main_en",
+   "note": "격년 개최 해양방산 전시회.",
+   "cat": "event",
+   "id": "c10d6afc02e2cb85",
+   "date": "2026-12-11"
+  },
+  {
+   "kind": "expo",
+   "field": "LNG·가스",
+   "title": "Gastech 2027",
+   "org": "dmg events",
+   "place": "미국 휴스턴",
+   "eventDate": "2027-09-14",
+   "endDate": "2027-09-17",
+   "url": "https://www.gastechevent.com/visit/plan-your-visit/",
+   "note": "LNG·가스 산업 전시회. LNG선·가스터빈 업체 참가.",
+   "cat": "event",
+   "id": "d50a99b4bace4624",
+   "date": "2026-12-11"
+  },
+  {
+   "kind": "expo",
+   "field": "방산",
+   "title": "DSEI 2027",
+   "org": "Clarion Defence & Security",
+   "place": "런던 ExCeL",
+   "eventDate": "",
+   "url": "https://www.nccuk.com/events/dsei-2027/",
+   "note": "참가사 공지상 2027년 9/7~10. 공식 사이트 확인 후 갱신.",
+   "cat": "event",
+   "id": "07e5f3ae51658e33",
+   "date": "2026-12-11"
+  },
+  {
+   "kind": "expo",
+   "field": "조선·해양",
+   "title": "Marintec China 2027",
+   "org": "Informa Markets",
+   "place": "상하이 SNIEC",
+   "eventDate": "",
+   "url": "https://www.marintecchina.com/visit-216/",
+   "note": "격년 12월 개최. 2027년 12월 개최 예정, 세부 일정 공지 대기.",
+   "cat": "event",
+   "id": "d746c967d5d93ca1",
+   "date": "2026-12-11"
+  },
+  {
+   "field": "추진",
+   "title": "2027 춘계학술대회",
+   "org": "한국추진공학회",
+   "eventDate": "",
+   "url": "https://www.ksp.or.kr/",
+   "note": "2027년 일정 공지 대기.",
+   "cat": "conf",
+   "id": "7693293d3f696ade",
+   "date": "2026-12-11"
+  },
+  {
+   "field": "기계",
+   "title": "2027 춘계학술대회",
+   "org": "대한기계학회",
+   "eventDate": "",
+   "url": "https://www.ksme.or.kr/",
+   "note": "2027년 일정 공지 대기.",
+   "cat": "conf",
+   "id": "131357957e008474",
+   "date": "2026-12-11"
+  },
+  {
+   "field": "방산",
+   "title": "2027 춘계학술대회",
+   "org": "한국방위산업학회",
+   "eventDate": "",
+   "url": "https://www.kodia.or.kr/",
+   "note": "2027년 일정 공지 대기.",
+   "cat": "conf",
+   "id": "1dba63b1db2d47c7",
+   "date": "2026-12-11"
+  },
+  {
+   "field": "전기",
+   "title": "2027 하계학술대회",
+   "org": "대한전기학회",
+   "eventDate": "",
+   "url": "https://www.kiee.or.kr/",
+   "note": "2027년 일정 공지 대기.",
+   "cat": "conf",
+   "id": "5f8f210aef8b5f85",
+   "date": "2026-12-11"
   }
  ],
  "fin": {
