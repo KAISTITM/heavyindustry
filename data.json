@@ -1,77 +1,859 @@
 {
-"updatedAt":"2026-12-11T06:44+09:00",
-"items":[
-{"id":"n01","cat":"intl","date":"2026-12-07","source":"SteelOrbis","title":"11월 세계 신조선 발주, 중국이 81% 가져가… 한국 14%","orig":"China claims 81% of new shipbuilding orders globally in November 2026","url":"https://www.steelorbis.com/steel-news/latest-news/china-claims-81-of-new-shipbuilding-orders-globally-in-november-2026-1495985.htm","summary":"11월 한 달 중국은 488만CGT(187척)를 수주해 20개월 연속 1위였고 한국은 83만CGT에 그쳤다. 1~11월 누적으로도 중국 78%, 한국 14%이며 수주잔량 역시 중국이 전 세계의 69%를 쥐고 있다."},
-{"id":"n02","cat":"kr","date":"2026-12-04","source":"코리아헤럴드","title":"한국 선박 수주 26% 늘었지만 중국 점유율은 80%에 육박","orig":"S. Korea's ship orders up 26%, but China nears 80% market share","url":"https://mbiz.heraldcorp.com/article/10959633","summary":"11월까지 누적 기준 한국 수주량은 전년보다 26% 늘었으나, 중국이 더 빠르게 물량을 늘리면서 점유율 격차는 오히려 벌어졌다.","related":[{"title":"K-Shipbuilding shaken by China even in High Value-Added Vessels","source":"Cyprus Shipping News","url":"https://cyprusshippingnews.com/2026/11/26/k-shipbuilding-shaken-by-china-even-in-high-value-added-vessels/"}]},
-{"id":"n03","cat":"kr","date":"2026-12-07","source":"해사신문","title":"조선 3사 3분기 가동률 100% 육박…수주잔량 139조원","url":"http://www.haesanews.com/news/articleView.html?idxno=153647","summary":"1~3분기 조선 부문 가동률은 HD한국조선해양 약 103%, 한화오션 약 100%, 삼성중공업 약 99%였다. 9월 말 잔량은 HD한국조선해양 72.4조, 삼성중공업 34.9조, 한화오션 31.7조원으로 일감이 2029년 이후까지 이어진다."},
-{"id":"n04","cat":"kr","date":"2026-11-26","source":"뉴스웨이","title":"조선 3사 올해 수주 433.7억달러…전년보다 약 20% 증가","url":"https://newsway.co.kr/news/view?ud=2026112615134005862","summary":"HD한국조선해양 221.3억달러(201척, 목표의 94.9%), 삼성중공업 127억달러(91%), 한화오션 85.4억달러(85%)를 기록했다. 내년에는 고선가 물량 인도가 실적을 끌어올릴 것으로 전망됐다."},
-{"id":"n05","cat":"kr","date":"2026-12-01","source":"서울경제TV","title":"방산 4사 수주잔고 95.3조원…100조원 아래로","url":"https://www.sentv.co.kr/article/view/sentv202612010245","summary":"3분기 말 방산 4사 잔고는 약 95.3조원으로 지난해 말 사상 최대치(약 101.3조원)보다 5.9% 줄었다. 대형 계약 물량이 정상적으로 납품되며 매출로 전환된 영향이 크고, 내년 중동 방공망 등 신규 수주가 반등의 관건으로 꼽힌다.","related":[{"title":"K-방산, 실적·주가 동반 부진…신규 수주·제재까지 첩첩산중","source":"디지털데일리","url":"https://www.ddaily.co.kr/page/view/2026110711405301779"},{"title":"K방산 5사 수주잔고 9월 말 103.6조…작년 말보다 약 7조 감소","source":"블로터","url":"https://www.bloter.net/news/articleView.html?idxno=680382"}]},
-{"id":"n06","cat":"kr","date":"2026-12-08","source":"딜사이트","title":"폴란드서 K9·천무 팔고 드론 매입…K방산의 다음 과제 '상호구매'","url":"https://dealsite.co.kr/articles/174099","summary":"폴란드 천무 미사일 공장이 2030년 양산을 목표로 하는 가운데, 수입국이 요구하는 상호구매를 제도화하려면 범정부 전략이 필요하다는 지적이다."},
-{"id":"n07","cat":"kr","date":"2026-12-02","source":"CEO스코어데일리","title":"전력기기 수출 5년 새 2배…美 변전·송전 시장 점유율 2위","url":"https://ceoscoredaily.com/page/view/2026120216514673945","summary":"AI 데이터센터 증설과 노후 전력망 교체가 겹친 미국에서 한국산 변전·송전기기가 나란히 수입 점유율 2위에 올랐다. HD현대일렉트릭·효성중공업·LS일렉트릭은 해외 생산·판매 거점을 넓히고 있다."},
-{"id":"n08","cat":"kr","date":"2026-12-01","source":"코리아헤럴드","title":"MASGA 타고 미국 조선 공급망 파고드는 K조선","orig":"Korean shipbuilders ride MASGA wave to crack US supply chain","url":"https://mbiz.heraldcorp.com/article/10954947","summary":"한미 조선협력(마스가)을 계기로 국내 조선·기자재 업체들이 미국 현지 공급망 진입을 넓히고 있다는 보도."},
-{"id":"n09","cat":"intl","date":"2026-11-26","source":"Cyprus Shipping News","title":"고부가 선종에서도 흔들리는 K조선…초대형 컨선 中 93척 vs 韓 6척","orig":"K-Shipbuilding shaken by China even in High Value-Added Vessels","url":"https://cyprusshippingnews.com/2026/11/26/k-shipbuilding-shaken-by-china-even-in-high-value-added-vessels/","summary":"초대형 컨테이너선 발주에서 중국이 한국을 크게 앞섰고, LNG선은 아직 한국 우위지만 격차가 좁혀지고 있다. CSSC 계열 후둥중화의 신규 도크 가동도 변수로 꼽혔다."},
-{"id":"c01","cat":"corp","tag":"hanwha","date":"2026-12-04","source":"인사이트","title":"한화에어로스페이스, 노르웨이 남모와 포병 시험시설 산업협력 계약","url":"https://www.insight.co.kr/news/584760","summary":"노르웨이 무기 수출 때 약속한 절충교역 이행의 일환으로, 남모 라우포스 시험장의 포병 시험·평가 시설 개선에 협력한다. 6월 유로사토리 2026에서 맺은 MOU의 후속이다."},
-{"id":"c02","cat":"corp","tag":"hanwha","date":"2026-11-18","source":"스페셜타임스","title":"한화오션, 오세아니아 선주와 3,642억원 공급계약 공시","url":"https://www.specialtimes.co.kr/news/articleView.html?idxno=487509","summary":"계약 기간은 2029년 9월까지로 최근 매출액 대비 2.8% 규모다. 9월에는 아프리카 선주와 6,800억원, 양밍해운과 1조5,527억원 계약도 공시했다.","related":[{"title":"한화오션, 양밍해운서 1.5조원 후속 발주 확보","source":"뉴시스","url":"https://newsis.com/view/NISX20260903_0003774125"}]},
-{"id":"c03","cat":"corp","tag":"hanwha","date":"2026-11-06","source":"토요경제","title":"한화엔진, 3분기 영업익 53.7% 증가…수주잔고 5조6,501억원","url":"https://sateconomy.co.kr/news/view/1065617438340575","summary":"고선가 선박엔진 공급이 늘며 매출 4,136억원을 냈고, 노르웨이 전기추진 자회사 SEAM 실적(매출 279억원)이 처음 연결 반영됐다. 환손실로 순이익은 61.7% 줄었다."},
-{"id":"c04","cat":"corp","tag":"hanwha","date":"2026-10-29","source":"비즈워치","title":"한화에어로스페이스 3분기 영업익 4,520억…지상방산 수출 반토막","url":"https://news.bizwatch.co.kr/article/industry/2026/10/29/0042","summary":"지상방산 수출 매출이 5,936억원으로 1년 전의 절반 수준에 그치며 연결 영업이익이 46% 줄었다. 한화오션(영업익 4,857억원)과 한화시스템이 실적을 방어했다.","related":[{"title":"한화·LIG 부진에 KAI 나홀로 성장···방산 4사 실적 희비","source":"뉴스웨이","url":"https://newsway.co.kr/news/view?ud=2026110913435054844"}]},
-{"id":"c05","cat":"corp","tag":"hanwha","date":"2026-10-27","source":"코리아헤럴드","title":"한화오션 \"고선가 잔고로 내년에도 수익성 유지\"","orig":"Hanwha Ocean says high-priced backlog to sustain profitability next year","url":"https://mbiz.heraldcorp.com/article/10916522","summary":"3분기 상선 영업이익이 4,718억원으로 전사 이익 대부분을 차지했다. 상선 잔고는 약 3년치이며 수주를 위해 선가를 낮추지 않겠다고 밝혔다. 특수선은 적자가 커져 과제로 남았다."},
-{"id":"c06","cat":"corp","tag":"krco","date":"2026-11-12","source":"CEO스코어데일리","title":"LIG D&A, 수출 잔고 14.6조…전체 잔고의 59%","url":"https://ceoscoredaily.com/page/view/2026111114112293108","summary":"1~3분기 수출 매출이 68.5% 늘어 매출 비중 27%가 됐다. 3분기 말 잔고 24.54조원 중 수출분이 14.56조원이며, 중동 3개국 천궁-II 잔고가 그중 약 69%다."},
-{"id":"c07","cat":"corp","tag":"krco","date":"2026-11-03","source":"비즈워치","title":"KAI, 3분기 매출 1조 돌파…완제기 수출 급증","url":"https://news.bizwatch.co.kr/article/industry/2026/11/03/0042","summary":"매출 1조643억원(+51.6%), 영업이익 794억원(+31.9%)으로 방산 4사 중 유일하게 이익이 늘었다. 3분기 수주 1조5,806억원은 완제기 수출 덕분이며 잔고는 26조2,855억원."},
-{"id":"c08","cat":"corp","tag":"krco","date":"2026-10-29","source":"디지털데일리","title":"두산에너빌리티 3분기 영업익 90%↑…올해 누적 수주 10조원","url":"https://www.ddaily.co.kr/page/view/2026102917240874959","summary":"원전·가스터빈 수익성 개선과 두산밥캣 호실적으로 영업이익 2,612억원을 냈다. 에너빌리티 부문 잔고는 26조5,805억원으로 직전 분기보다 약 1조원 늘었다."},
-{"id":"c09","cat":"corp","tag":"krco","date":"2026-10-27","source":"비즈니스포스트","title":"HD현대일렉트릭 3분기 영업익 2,845억…수주잔고 88억달러","url":"https://www.businesspost.co.kr/BP?command=article_view&num=450401","summary":"분기 최대 매출(1조1,799억원)을 냈지만 국내 비중이 늘며 이익률은 24.1%로 소폭 낮아졌다. 상반기 대규모 수주의 기저효과로 3분기 수주는 19% 줄었으나 잔고는 1년 새 26.6% 늘었다."},
-{"id":"c10","cat":"corp","tag":"krco","date":"2026-10-29","source":"시사저널e","title":"HD현대마린엔진 분기 최대 실적…이중연료 엔진 효과","url":"https://www.sisajournal-e.com/news/articleView.html?idxno=424661","summary":"매출 2,114억원, 영업이익 603억원으로 각각 93.7%, 197.2% 늘었다. 이중연료 엔진 비중 확대와 AI 발전용 엔진 수요가 성장 동력으로 꼽혔다."},
-{"id":"e01","cat":"event","kind":"expo","field":"방산","date":"2026-12-08","eventDate":"2026-12-08","endDate":"2026-12-11","title":"K-DEX 2026 대한민국 국제지상군방위산업전","org":"킨텍스","place":"고양 킨텍스","url":"https://news.tf.co.kr/read/ogmeta/2397752.htm","summary":"KADEX와 DX KOREA를 통합한 첫 지상군 방산전시회. 568개사·1,857개 부스로 역대 최대 규모."},
-{"id":"e02","cat":"event","kind":"expo","field":"방산·해양","date":"2026-12-10","eventDate":"2027-01-25","endDate":"2027-01-29","title":"IDEX · NAVDEX 2027","org":"ADNEC Group","place":"아부다비 ADNEC","url":"https://aviationsouk.com/events/idex-2027/","note":"중동 최대 방산전시회(해군 NAVDEX 동시 개최). 주최 측 첫 발표(2025.2)는 1/21~25여서 공식 사이트로 재확인 필요."},
-{"id":"e03","cat":"event","kind":"expo","field":"항공우주·방산","date":"2026-12-10","eventDate":"2027-10-19","endDate":"2027-10-24","title":"서울 ADEX 2027","org":"한국우주항공산업협회·한국방위산업진흥회","place":"서울공항","url":"https://seouladex.com/kr/public/seoul-adex/overview.php","note":"전문 관람 10/19~22, 일반 관람 10/23~24. 부스 신청 접수 중."},
-{"id":"e04","cat":"event","kind":"expo","field":"조선·해양","date":"2026-12-10","eventDate":"","title":"코마린(KORMARINE) 2027","org":"부산 벡스코","place":"부산","url":"https://www.kormarine.com/","note":"격년(홀수 해) 가을 개최 조선·해양 기자재 전시회. 일정 공지 후 갱신."},
-{"id":"e05","cat":"conf","field":"원자력","date":"2026-12-10","eventDate":"","title":"2027 춘계학술발표회","org":"한국원자력학회","url":"https://www.kns.org/","note":"2026년은 5/6~8 제주 ICC. 2027년 일정 공지 후 갱신."},
-{"id":"e06","cat":"conf","field":"조선","date":"2026-12-10","eventDate":"","title":"2027 춘계학술대회","org":"대한조선학회","url":"https://www.ksna.or.kr/","note":"2026년은 5/27~29 제주. 2027년 일정 공지 후 갱신."},
-{"id":"e07","cat":"conf","field":"항공우주","date":"2026-12-10","eventDate":"","title":"2027 춘계학술대회","org":"한국항공우주학회","url":"https://www.ksas.or.kr/","note":"2027년 일정 공지 후 갱신."},
-{"id":"0d1af0702bd94b66","cat":"corp","tag":"hanwha","date":"2026-12-09","source":"디지털투데이","title":"한화오션, 미주 선주와 LNG운반선 10척 3조2,222억원 계약","url":"https://www.digitaltoday.co.kr/disclosure/articleView.html?idxno=721614","summary":"공시 기준 척당 약 2억4,500만달러, 인도는 2031년 5월까지로 회사 단일 상선 계약 중 최대 규모다. 선주는 비공개이며 해외 매체는 미국 LNG 수출업체 벤처글로벌을 거론했고, 일정 조건에서 일부 해지가 가능하다.","related":[{"title":"Hanwha Ocean bags record $2.45bn LNG carrier deal","source":"Splash247","url":"https://splash247.com/hanwha-ocean-bags-record-2-45bn-lng-carrier-deal/"},{"title":"Hanwha Ocean wins largest single merchant ship contract in its history","source":"코리아중앙데일리","url":"https://www.koreajoongangdaily.com/business/hanwha-ocean-wins-largest-single-merchant-ship-contract-in-its-history/13014449"}]},
-{"id":"566a803f3bc15100","cat":"corp","tag":"hanwha","date":"2026-12-10","source":"파이낸셜뉴스","title":"한화오션, 아시아 선주와 FSRU 1척 4,724억원 계약…올해 수주 15조원 넘어","url":"https://www.fnnews.com/news/202612101321473174","summary":"17만4천㎥급 LNG 저장·재기화 설비로 2029년 하반기 인도 예정이다. 전날 LNG선 10척을 더해 이틀간 3조7천억원을 수주했고, 올해 누적은 58건·15조원을 넘어 지난해 연간 실적을 넘어섰다.","related":[{"title":"한화오션, 이틀간 3조7천억 원 규모 선박 수주","source":"뉴스핌","url":"https://www.newspim.com/news/view/20261210000749"},{"title":"한화오션, 이틀 새 3.7조 수주…LNG-FSRU 1척 추가","source":"글로벌이코노믹","url":"https://www.g-enews.com/article/Economy/2026/12/20261210113937463824debea800_1"}]},
-{"id":"e5cd44ff8b379a21","cat":"corp","tag":"hanwha","date":"2026-12-09","source":"시장경제신문","title":"한화에어로스페이스, 노르웨이 국방물자청과 K9 포탑 시뮬레이터 727억원 계약","url":"https://www.meconomynews.com/news/articleView.html?idxno=204760","summary":"K-DEX 현장에서 고정형 K9 포탑 시뮬레이터 공급 계약을 맺고, 2027년 초를 목표로 교육·정비 지원도 추진한다. 같은 기간 노르웨이 KSAT와 발사체 지상국 활용을 검토하는 우주 협력 의향서도 체결했다.","related":[{"title":"한화에어로, 프랑스·노르웨이 방산·우주 기업과 연쇄 협약","source":"위키리크스한국","url":"https://www.wikileaks-kr.org/news/articleView.html?idxno=196098"}]},
-{"id":"ddc4f9983e10da31","cat":"corp","tag":"hanwha","date":"2026-12-08","source":"연합뉴스","title":"한화에어로스페이스, 佛 사프란·MBDA와 장거리 정밀타격 협력 MOU","url":"https://www.koreancenter.or.kr/news/articleView.html?idxno=1451183","summary":"천무와 사프란·MBDA가 프랑스용으로 개발 중인 다연장로켓 THUNDART를 축으로 유럽·글로벌 공동 사업을 찾기로 했다. EU 역내 조달 확대 흐름에 대응하는 성격이다."},
-{"id":"772519e4ee5966d6","cat":"kr","date":"2026-12-08","source":"더팩트","title":"K-DEX 2026 개막…45개국 대표단·560여 개사 참가","url":"https://news.tf.co.kr/read/ogmeta/2398278.htm","summary":"KADEX와 DX KOREA를 합친 첫 지상군 방산전시회로 12월 8~11일 킨텍스에서 열린다. 현대로템은 수출형 K2와 궤도형 무인로봇, LIG D&A는 대드론 체계 L-BEAM⁺를 공개했고, 10일 KAI와 LIG D&A는 신호정보 분야 수출 협력 협약을 맺었다.","related":[{"title":"Hyundai Rotem unveils future ground combat systems","source":"헤럴드경제","url":"https://mbiz.heraldcorp.com/article/10962070"},{"title":"KAI·LIG D&A 신호정보 공동 수출 추진 외","source":"시장경제신문","url":"https://www.meconomynews.com/news/articleView.html?idxno=204760"}]},
-{"id":"f7491940042d5014","cat":"corp","tag":"krco","date":"2026-12-03","source":"스페셜타임스","title":"HD현대삼호, 아시아 선주와 LNG운반선 3척 9,892억원 계약","url":"https://www.specialtimes.co.kr/news/articleView.html?idxno=493650","summary":"HD한국조선해양이 자회사 계약으로 공시했다. 계약 기간은 2026년 12월 2일부터 2030년 1월 3일까지이며, 금액은 HD현대삼호 최근 매출의 12.3% 수준이다."},
-{"id":"a1970a93f3022c99","cat":"corp","tag":"krco","date":"2026-12-10","source":"뉴스웨이","title":"HD현대중공업, 미포 합병 1년…1~3분기 영업익 2조8,445억원","url":"https://www.newsway.co.kr/news/view?ud=2026121014431694530","summary":"합병 전 합산 대비 매출은 11.8%, 영업이익은 56.2% 늘어 영업이익률이 15.8%로 올랐다. 함정 신규 수주는 11월 기준 4억달러로 연간 목표의 13.3%에 그쳤다."},
-{"id":"84f22df8aa786bbc","cat":"kr","date":"2026-12-01","source":"블로터","title":"현대차증권 \"방산 5사 2027년 수출 수주 후보 27.7조원\"","url":"https://www.bloter.net/news/articleView.html?idxno=680152","summary":"한화에어로스페이스 7.87조, 현대로템 7.75조, KAI 7.2조원 등 16개 사업을 추산했고 폴란드 K9·K2 후속분이 약 41%를 차지한다. 사업이 6개월 지연되면 2027년 수주는 12.7조원으로 줄어든다고 봤다."},
-{"id":"86e4a236929e6665","cat":"kr","date":"2026-12-03","source":"시사저널e","title":"서해안 HVDC 해저케이블 1.2조원 사업, 한전 내년 1분기 입찰","url":"https://www.sisajournal-e.com/news/articleView.html?idxno=425502","summary":"새만금~서화성 약 220km, 525kV HVDC 해저케이블 사업으로 2030년 준공이 목표다. LS전선과 대한전선이 입찰을 준비 중이며 2028년 6월까지 형식·사전자격시험을 통과해야 한다."},
-{"id":"832117f8d563f9ae","cat":"corp","tag":"krco","date":"2026-12-10","source":"한국경제","title":"HD현대일렉트릭 주가 4%대 반등…전력기기주 동반 상승","url":"https://www.hankyung.com/article/2026121011956","summary":"10일 오전 53만원대로 올랐고 LS ELECTRIC·효성중공업도 상승했다. 5월 고점보다는 63% 낮으며, 11일 ETF 정기변경에 따른 매수 수요는 약 946억원으로 추산됐다."},
-{"id":"b04b465f1d0ab2bb","cat":"corp","tag":"krco","date":"2026-12-03","source":"스페셜타임스","title":"산일전기, 美 BESS·신재생용 변압기 253.8억원 공급계약","url":"https://www.specialtimes.co.kr/news/articleView.html?idxno=493464","summary":"1,916만달러 규모로 공급지는 미국, 기간은 2030년 7월까지다. 상대방은 비밀유지 계약에 따라 공개하지 않았다."},
-{"id":"b65ee2102ff59aa3","cat":"kr","date":"2026-11-29","source":"한국경제","title":"항공·선박 엔진사, AI 데이터센터 발전설비 시장 진출","url":"https://www.hankyung.com/article/2026112972711","summary":"가스터빈 공급 부족으로 GE에어로스페이스 등 엔진 파생형 발전기 주문이 늘고 있다. HD현대중공업은 힘센 엔진 기반 발전설비를 올해 미국에서 1,684MW 수주했고 울산에 연 3GW 육상 발전엔진 공장을 짓는다."},
-{"id":"c498a44524f54f11","cat":"intl","date":"2026-12-09","source":"World Nuclear News","title":"웨스팅하우스, 사우디 원전에 AP1000 2기 제안 추진","orig":"Westinghouse ready to make reactor offer to Saudi Arabia","url":"https://www.world-nuclear-news.org/articles/westinghouse-ready-to-make-reactor-offer-to-saudi-arabia","summary":"이사회가 두와이힌 원전(1.4GWe급 2기) 입찰 참여를 승인했다. 기존 승인 입찰자는 한전·CNNC·EDF·로사톰이며, 미·사우디 123협정은 미 의회 검토 중이다."},
-{"id":"862c1711d5d69b25","cat":"intl","date":"2026-12-10","source":"World Nuclear News","title":"루마니아 도이체슈티 SMR, 뉴스케일과 협력 종료 후 노형 재선정","orig":"NuScale 'remains committed to finding path forward' for Romania SMR project","url":"https://www.world-nuclear-news.org/articles/nuscale-remains-committed-to-finding-path-forward-for-romania-smr-project","summary":"뉴클리어일렉트리카가 462MWe(77MWe 6모듈) 사업에서 뉴스케일의 6개월 연장 요청을 거절하고 협력을 끝냈다. 미국 기술로 노형 선정을 다시 하며, 뉴스케일은 계약 의무를 이행했다는 입장이다."},
-{"id":"ca150d5bfe53350d","cat":"intl","date":"2026-12-09","source":"Benzinga","title":"GE버노바, 규슈전력 신오이타 발전소에 7F.04 가스터빈 3기 수주","orig":"GE Vernova Inks Gas Turbine Deals in Japan, Canada","url":"https://www.benzinga.com/markets/large-cap/26/12/64000216/ge-vernova-reveals-new-gas-turbine-deals-japan-canada-expanding-global-power-footprint","summary":"도시바를 통해 최대 735MW 교체 물량을 받아 2030~2032년 한 기씩 공급한다. 캐나다 뉴펀들랜드 래브라도 하이드로에도 약 150MW 비상용 터빈 3기를 수주했다."},
-{"id":"2266f52a44724daa","cat":"intl","date":"2026-12-10","source":"Breaking Defense","title":"라인메탈, 독일 차기 단거리 방공차량 FlaRakPz 모형 공개","orig":"Rheinmetall unveils mock-up of Germany's future air defense missile vehicle","url":"https://breakingdefense.com/2026/12/rheinmetall-unveils-mock-up-of-germanys-future-air-defense-missile-vehicle/","summary":"복서 차체에 IRIS-T SLS 4발과 대드론 원격무장을 얹은 차량으로, 12억유로 규모 NNbS 사업의 일부다. 첫 시제는 2029년 5월 인도 예정이다."}
-],
-"fin":{
-"period":"2026년 3분기",
-"src":"각사 3Q26 잠정실적 공시·보도",
-"sectors":[
-{"k":"ship","t":"조선"},
-{"k":"def","t":"방산·항공"},
-{"k":"pow","t":"원전·전력기기"},
-{"k":"eng","t":"엔진"}
-],
-"sums":[
-{"s":"ship","t":"조선 3사 영업익","v":"2조2,713억","n":"전년比 +43.6% · 1~3Q 누적 7조477억","url":"https://www.g-enews.com/article/Industry/2026/10/20261030172247175724debea800_1"},
-{"s":"def","t":"방산 4사 영업익","v":"8,461억","n":"전년比 약 −33% · KAI만 증가","url":"https://www.econovill.com/news/articleView.html?idxno=757590"},
-{"s":"pow","t":"전력기기 3사 영업익","v":"7,615억","n":"HD현대일렉·효성중공업·LS일렉 합산","url":"https://sateconomy.co.kr/news/view/1065577086302724"}
-],
-"cos":[
-{"n":"HD한국조선해양","c":"009540","s":"ship","rev":82862,"op":14472,"yoy":37.3,"cum":44483,"src":"마이데일리","url":"https://www.mydaily.co.kr/page/view/2026103009384428123","bl":72.36,"blv":"72조3,617억원","blNote":"9월 말 조선 계열 연결","blSrc":"해사신문","blUrl":"http://www.haesanews.com/news/articleView.html?idxno=153647"},
-{"n":"한화오션","c":"042660","s":"ship","hw":1,"rev":34139,"op":4857,"yoy":67.6,"cum":16629,"src":"마이데일리","url":"https://www.mydaily.co.kr/page/view/2026103009384428123","bl":31.71,"blv":"31조7,066억원","blNote":"9월 말","blSrc":"해사신문","blUrl":"http://www.haesanews.com/news/articleView.html?idxno=153647"},
-{"n":"삼성중공업","c":"010140","s":"ship","rev":31504,"op":3384,"yoy":42.1,"cum":9365,"src":"마이데일리","url":"https://www.mydaily.co.kr/page/view/2026103009384428123","bl":34.9,"blv":"34조9,024억원","blNote":"9월 말","blSrc":"해사신문","blUrl":"http://www.haesanews.com/news/articleView.html?idxno=153647"},
-{"n":"한화에어로스페이스","c":"012450","s":"def","hw":1,"rev":60943,"op":4520,"yoy":-46.2,"src":"뉴스웨이","url":"https://newsway.co.kr/news/view?ud=2026110913435054844","bl":34.9,"blv":"약 34.9조원","blNote":"방산 부문 · 연결 실적에 한화오션 포함","blSrc":"서울경제TV","blUrl":"https://www.sentv.co.kr/article/view/sentv202612010245"},
-{"n":"현대로템","c":"064350","s":"def","rev":16207,"op":2471,"yoy":-11.0,"src":"아시아타임즈","url":"https://www.asiatime.co.kr/article/20261112500386","bl":29.14,"blv":"29조1,420억원","blNote":"전사 · 방산 9조5,228억원","blSrc":"디지털데일리","blUrl":"https://www.ddaily.co.kr/page/view/2026110711405301779"},
-{"n":"KAI","c":"047810","s":"def","rev":10643,"op":794,"yoy":31.9,"src":"비즈워치","url":"https://news.bizwatch.co.kr/article/industry/2026/11/03/0042","bl":26.29,"blv":"26조2,855억원","blNote":"전사","blSrc":"비즈워치","blUrl":"https://news.bizwatch.co.kr/article/industry/2026/11/03/0042"},
-{"n":"LIG D&A","c":"079550","s":"def","rev":10713,"op":676,"yoy":-24.6,"src":"CEO스코어데일리","url":"https://ceoscoredaily.com/page/view/2026111114112293108","bl":24.54,"blv":"24조5,400억원","blNote":"전사 · 수출 14.56조","blSrc":"CEO스코어데일리","blUrl":"https://ceoscoredaily.com/page/view/2026111114112293108"},
-{"n":"두산에너빌리티","c":"034020","s":"pow","rev":44495,"op":2612,"yoy":90.6,"cum":8090,"src":"디지털데일리","url":"https://www.ddaily.co.kr/page/view/2026102917240874959","bl":26.58,"blv":"26조5,805억원","blNote":"에너빌리티 부문 · 전년比 +70.9%","blSrc":"디지털데일리","blUrl":"https://www.ddaily.co.kr/page/view/2026102917240874959"},
-{"n":"HD현대일렉트릭","c":"267260","s":"pow","rev":11799,"op":2845,"yoy":15.1,"cum":8298,"src":"파이낸셜투데이","url":"https://www.ftoday.co.kr/news/articleView.html?idxno=368275","bl":12.2,"blv":"88억4,300만달러","blNote":"원화 약 12.2조 · 전년比 +26.6%","blSrc":"토요경제","blUrl":"https://sateconomy.co.kr/news/view/1065577086302724"},
-{"n":"효성중공업","c":"298040","s":"pow","rev":17406,"op":2435,"yoy":10.8,"src":"토요경제","url":"https://sateconomy.co.kr/news/view/1065616131338714","bl":18.9,"blv":"18조8,988억원","blNote":"중공업 부문 · 전년比 +71%","blSrc":"토요경제","blUrl":"https://sateconomy.co.kr/news/view/1065577086302724"},
-{"n":"LS ELECTRIC","c":"010120","s":"pow","rev":18778,"op":2335,"yoy":131.7,"src":"미디어펜","url":"https://www.mediapen.com/news/view/1132273","bl":7.04,"blv":"7조430억원","blNote":"전년比 +73%","blSrc":"토요경제","blUrl":"https://sateconomy.co.kr/news/view/1065577086302724"},
-{"n":"한화엔진","c":"082740","s":"eng","hw":1,"rev":4136,"op":409,"yoy":53.7,"src":"토요경제","url":"https://sateconomy.co.kr/news/view/1065617438340575","bl":5.65,"blv":"5조6,501억원","blNote":"","blSrc":"토요경제","blUrl":"https://sateconomy.co.kr/news/view/1065617438340575"},
-{"n":"HD현대마린엔진","c":"071970","s":"eng","rev":2114,"op":603,"yoy":197.2,"cum":1241,"src":"이투데이","url":"https://www.etoday.co.kr/news/view/2643279","bl":1.7,"blv":"약 1.7조원","blNote":"엔진 부문 · 증권사 추정","blSrc":"이투데이","blUrl":"https://www.etoday.co.kr/news/view/2643279"}
-]
-}
+ "updatedAt": "2026-12-11T06:44+09:00",
+ "items": [
+  {
+   "id": "n01",
+   "cat": "intl",
+   "date": "2026-12-07",
+   "source": "SteelOrbis",
+   "title": "11월 세계 신조선 발주, 중국이 81% 가져가… 한국 14%",
+   "orig": "China claims 81% of new shipbuilding orders globally in November 2026",
+   "url": "https://www.steelorbis.com/steel-news/latest-news/china-claims-81-of-new-shipbuilding-orders-globally-in-november-2026-1495985.htm",
+   "summary": "11월 한 달 중국은 488만CGT(187척)를 수주해 20개월 연속 1위였고 한국은 83만CGT에 그쳤다. 1~11월 누적으로도 중국 78%, 한국 14%이며 수주잔량 역시 중국이 전 세계의 69%를 쥐고 있다."
+  },
+  {
+   "id": "n02",
+   "cat": "kr",
+   "date": "2026-12-04",
+   "source": "코리아헤럴드",
+   "title": "한국 선박 수주 26% 늘었지만 중국 점유율은 80%에 육박",
+   "orig": "S. Korea's ship orders up 26%, but China nears 80% market share",
+   "url": "https://mbiz.heraldcorp.com/article/10959633",
+   "summary": "11월까지 누적 기준 한국 수주량은 전년보다 26% 늘었으나, 중국이 더 빠르게 물량을 늘리면서 점유율 격차는 오히려 벌어졌다.",
+   "related": [
+    {
+     "title": "K-Shipbuilding shaken by China even in High Value-Added Vessels",
+     "source": "Cyprus Shipping News",
+     "url": "https://cyprusshippingnews.com/2026/11/26/k-shipbuilding-shaken-by-china-even-in-high-value-added-vessels/"
+    }
+   ]
+  },
+  {
+   "id": "n03",
+   "cat": "kr",
+   "date": "2026-12-07",
+   "source": "해사신문",
+   "title": "조선 3사 3분기 가동률 100% 육박…수주잔량 139조원",
+   "url": "http://www.haesanews.com/news/articleView.html?idxno=153647",
+   "summary": "1~3분기 조선 부문 가동률은 HD한국조선해양 약 103%, 한화오션 약 100%, 삼성중공업 약 99%였다. 9월 말 잔량은 HD한국조선해양 72.4조, 삼성중공업 34.9조, 한화오션 31.7조원으로 일감이 2029년 이후까지 이어진다."
+  },
+  {
+   "id": "n04",
+   "cat": "kr",
+   "date": "2026-11-26",
+   "source": "뉴스웨이",
+   "title": "조선 3사 올해 수주 433.7억달러…전년보다 약 20% 증가",
+   "url": "https://newsway.co.kr/news/view?ud=2026112615134005862",
+   "summary": "HD한국조선해양 221.3억달러(201척, 목표의 94.9%), 삼성중공업 127억달러(91%), 한화오션 85.4억달러(85%)를 기록했다. 내년에는 고선가 물량 인도가 실적을 끌어올릴 것으로 전망됐다."
+  },
+  {
+   "id": "n05",
+   "cat": "kr",
+   "date": "2026-12-01",
+   "source": "서울경제TV",
+   "title": "방산 4사 수주잔고 95.3조원…100조원 아래로",
+   "url": "https://www.sentv.co.kr/article/view/sentv202612010245",
+   "summary": "3분기 말 방산 4사 잔고는 약 95.3조원으로 지난해 말 사상 최대치(약 101.3조원)보다 5.9% 줄었다. 대형 계약 물량이 정상적으로 납품되며 매출로 전환된 영향이 크고, 내년 중동 방공망 등 신규 수주가 반등의 관건으로 꼽힌다.",
+   "related": [
+    {
+     "title": "K-방산, 실적·주가 동반 부진…신규 수주·제재까지 첩첩산중",
+     "source": "디지털데일리",
+     "url": "https://www.ddaily.co.kr/page/view/2026110711405301779"
+    },
+    {
+     "title": "K방산 5사 수주잔고 9월 말 103.6조…작년 말보다 약 7조 감소",
+     "source": "블로터",
+     "url": "https://www.bloter.net/news/articleView.html?idxno=680382"
+    }
+   ]
+  },
+  {
+   "id": "n06",
+   "cat": "kr",
+   "date": "2026-12-08",
+   "source": "딜사이트",
+   "title": "폴란드서 K9·천무 팔고 드론 매입…K방산의 다음 과제 '상호구매'",
+   "url": "https://dealsite.co.kr/articles/174099",
+   "summary": "폴란드 천무 미사일 공장이 2030년 양산을 목표로 하는 가운데, 수입국이 요구하는 상호구매를 제도화하려면 범정부 전략이 필요하다는 지적이다."
+  },
+  {
+   "id": "n07",
+   "cat": "kr",
+   "date": "2026-12-02",
+   "source": "CEO스코어데일리",
+   "title": "전력기기 수출 5년 새 2배…美 변전·송전 시장 점유율 2위",
+   "url": "https://ceoscoredaily.com/page/view/2026120216514673945",
+   "summary": "AI 데이터센터 증설과 노후 전력망 교체가 겹친 미국에서 한국산 변전·송전기기가 나란히 수입 점유율 2위에 올랐다. HD현대일렉트릭·효성중공업·LS일렉트릭은 해외 생산·판매 거점을 넓히고 있다."
+  },
+  {
+   "id": "n08",
+   "cat": "kr",
+   "date": "2026-12-01",
+   "source": "코리아헤럴드",
+   "title": "MASGA 타고 미국 조선 공급망 파고드는 K조선",
+   "orig": "Korean shipbuilders ride MASGA wave to crack US supply chain",
+   "url": "https://mbiz.heraldcorp.com/article/10954947",
+   "summary": "한미 조선협력(마스가)을 계기로 국내 조선·기자재 업체들이 미국 현지 공급망 진입을 넓히고 있다는 보도."
+  },
+  {
+   "id": "n09",
+   "cat": "intl",
+   "date": "2026-11-26",
+   "source": "Cyprus Shipping News",
+   "title": "고부가 선종에서도 흔들리는 K조선…초대형 컨선 中 93척 vs 韓 6척",
+   "orig": "K-Shipbuilding shaken by China even in High Value-Added Vessels",
+   "url": "https://cyprusshippingnews.com/2026/11/26/k-shipbuilding-shaken-by-china-even-in-high-value-added-vessels/",
+   "summary": "초대형 컨테이너선 발주에서 중국이 한국을 크게 앞섰고, LNG선은 아직 한국 우위지만 격차가 좁혀지고 있다. CSSC 계열 후둥중화의 신규 도크 가동도 변수로 꼽혔다."
+  },
+  {
+   "id": "c01",
+   "cat": "corp",
+   "tag": "hanwha",
+   "date": "2026-12-04",
+   "source": "인사이트",
+   "title": "한화에어로스페이스, 노르웨이 남모와 포병 시험시설 산업협력 계약",
+   "url": "https://www.insight.co.kr/news/584760",
+   "summary": "노르웨이 무기 수출 때 약속한 절충교역 이행의 일환으로, 남모 라우포스 시험장의 포병 시험·평가 시설 개선에 협력한다. 6월 유로사토리 2026에서 맺은 MOU의 후속이다."
+  },
+  {
+   "id": "c02",
+   "cat": "corp",
+   "tag": "hanwha",
+   "date": "2026-11-18",
+   "source": "스페셜타임스",
+   "title": "한화오션, 오세아니아 선주와 3,642억원 공급계약 공시",
+   "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=487509",
+   "summary": "계약 기간은 2029년 9월까지로 최근 매출액 대비 2.8% 규모다. 9월에는 아프리카 선주와 6,800억원, 양밍해운과 1조5,527억원 계약도 공시했다.",
+   "related": [
+    {
+     "title": "한화오션, 양밍해운서 1.5조원 후속 발주 확보",
+     "source": "뉴시스",
+     "url": "https://newsis.com/view/NISX20260903_0003774125"
+    }
+   ]
+  },
+  {
+   "id": "c03",
+   "cat": "corp",
+   "tag": "hanwha",
+   "date": "2026-11-06",
+   "source": "토요경제",
+   "title": "한화엔진, 3분기 영업익 53.7% 증가…수주잔고 5조6,501억원",
+   "url": "https://sateconomy.co.kr/news/view/1065617438340575",
+   "summary": "고선가 선박엔진 공급이 늘며 매출 4,136억원을 냈고, 노르웨이 전기추진 자회사 SEAM 실적(매출 279억원)이 처음 연결 반영됐다. 환손실로 순이익은 61.7% 줄었다."
+  },
+  {
+   "id": "c04",
+   "cat": "corp",
+   "tag": "hanwha",
+   "date": "2026-10-29",
+   "source": "비즈워치",
+   "title": "한화에어로스페이스 3분기 영업익 4,520억…지상방산 수출 반토막",
+   "url": "https://news.bizwatch.co.kr/article/industry/2026/10/29/0042",
+   "summary": "지상방산 수출 매출이 5,936억원으로 1년 전의 절반 수준에 그치며 연결 영업이익이 46% 줄었다. 한화오션(영업익 4,857억원)과 한화시스템이 실적을 방어했다.",
+   "related": [
+    {
+     "title": "한화·LIG 부진에 KAI 나홀로 성장···방산 4사 실적 희비",
+     "source": "뉴스웨이",
+     "url": "https://newsway.co.kr/news/view?ud=2026110913435054844"
+    }
+   ]
+  },
+  {
+   "id": "c05",
+   "cat": "corp",
+   "tag": "hanwha",
+   "date": "2026-10-27",
+   "source": "코리아헤럴드",
+   "title": "한화오션 \"고선가 잔고로 내년에도 수익성 유지\"",
+   "orig": "Hanwha Ocean says high-priced backlog to sustain profitability next year",
+   "url": "https://mbiz.heraldcorp.com/article/10916522",
+   "summary": "3분기 상선 영업이익이 4,718억원으로 전사 이익 대부분을 차지했다. 상선 잔고는 약 3년치이며 수주를 위해 선가를 낮추지 않겠다고 밝혔다. 특수선은 적자가 커져 과제로 남았다."
+  },
+  {
+   "id": "c06",
+   "cat": "corp",
+   "tag": "krco",
+   "date": "2026-11-12",
+   "source": "CEO스코어데일리",
+   "title": "LIG D&A, 수출 잔고 14.6조…전체 잔고의 59%",
+   "url": "https://ceoscoredaily.com/page/view/2026111114112293108",
+   "summary": "1~3분기 수출 매출이 68.5% 늘어 매출 비중 27%가 됐다. 3분기 말 잔고 24.54조원 중 수출분이 14.56조원이며, 중동 3개국 천궁-II 잔고가 그중 약 69%다."
+  },
+  {
+   "id": "c07",
+   "cat": "corp",
+   "tag": "krco",
+   "date": "2026-11-03",
+   "source": "비즈워치",
+   "title": "KAI, 3분기 매출 1조 돌파…완제기 수출 급증",
+   "url": "https://news.bizwatch.co.kr/article/industry/2026/11/03/0042",
+   "summary": "매출 1조643억원(+51.6%), 영업이익 794억원(+31.9%)으로 방산 4사 중 유일하게 이익이 늘었다. 3분기 수주 1조5,806억원은 완제기 수출 덕분이며 잔고는 26조2,855억원."
+  },
+  {
+   "id": "c08",
+   "cat": "corp",
+   "tag": "krco",
+   "date": "2026-10-29",
+   "source": "디지털데일리",
+   "title": "두산에너빌리티 3분기 영업익 90%↑…올해 누적 수주 10조원",
+   "url": "https://www.ddaily.co.kr/page/view/2026102917240874959",
+   "summary": "원전·가스터빈 수익성 개선과 두산밥캣 호실적으로 영업이익 2,612억원을 냈다. 에너빌리티 부문 잔고는 26조5,805억원으로 직전 분기보다 약 1조원 늘었다."
+  },
+  {
+   "id": "c09",
+   "cat": "corp",
+   "tag": "krco",
+   "date": "2026-10-27",
+   "source": "비즈니스포스트",
+   "title": "HD현대일렉트릭 3분기 영업익 2,845억…수주잔고 88억달러",
+   "url": "https://www.businesspost.co.kr/BP?command=article_view&num=450401",
+   "summary": "분기 최대 매출(1조1,799억원)을 냈지만 국내 비중이 늘며 이익률은 24.1%로 소폭 낮아졌다. 상반기 대규모 수주의 기저효과로 3분기 수주는 19% 줄었으나 잔고는 1년 새 26.6% 늘었다."
+  },
+  {
+   "id": "c10",
+   "cat": "corp",
+   "tag": "krco",
+   "date": "2026-10-29",
+   "source": "시사저널e",
+   "title": "HD현대마린엔진 분기 최대 실적…이중연료 엔진 효과",
+   "url": "https://www.sisajournal-e.com/news/articleView.html?idxno=424661",
+   "summary": "매출 2,114억원, 영업이익 603억원으로 각각 93.7%, 197.2% 늘었다. 이중연료 엔진 비중 확대와 AI 발전용 엔진 수요가 성장 동력으로 꼽혔다."
+  },
+  {
+   "id": "e01",
+   "cat": "event",
+   "kind": "expo",
+   "field": "방산",
+   "date": "2026-12-08",
+   "eventDate": "2026-12-08",
+   "endDate": "2026-12-11",
+   "title": "K-DEX 2026 대한민국 국제지상군방위산업전",
+   "org": "킨텍스",
+   "place": "고양 킨텍스",
+   "url": "https://news.tf.co.kr/read/ogmeta/2397752.htm",
+   "summary": "KADEX와 DX KOREA를 통합한 첫 지상군 방산전시회. 568개사·1,857개 부스로 역대 최대 규모."
+  },
+  {
+   "id": "e02",
+   "cat": "event",
+   "kind": "expo",
+   "field": "방산·해양",
+   "date": "2026-12-10",
+   "eventDate": "2027-01-25",
+   "endDate": "2027-01-29",
+   "title": "IDEX · NAVDEX 2027",
+   "org": "ADNEC Group",
+   "place": "아부다비 ADNEC",
+   "url": "https://aviationsouk.com/events/idex-2027/",
+   "note": "중동 최대 방산전시회(해군 NAVDEX 동시 개최). 주최 측 첫 발표(2025.2)는 1/21~25여서 공식 사이트로 재확인 필요."
+  },
+  {
+   "id": "e03",
+   "cat": "event",
+   "kind": "expo",
+   "field": "항공우주·방산",
+   "date": "2026-12-10",
+   "eventDate": "2027-10-19",
+   "endDate": "2027-10-24",
+   "title": "서울 ADEX 2027",
+   "org": "한국우주항공산업협회·한국방위산업진흥회",
+   "place": "서울공항",
+   "url": "https://seouladex.com/kr/public/seoul-adex/overview.php",
+   "note": "전문 관람 10/19~22, 일반 관람 10/23~24. 부스 신청 접수 중."
+  },
+  {
+   "id": "e04",
+   "cat": "event",
+   "kind": "expo",
+   "field": "조선·해양",
+   "date": "2026-12-10",
+   "eventDate": "",
+   "title": "코마린(KORMARINE) 2027",
+   "org": "부산 벡스코",
+   "place": "부산",
+   "url": "https://www.kormarine.com/",
+   "note": "격년(홀수 해) 가을 개최 조선·해양 기자재 전시회. 일정 공지 후 갱신."
+  },
+  {
+   "id": "e05",
+   "cat": "conf",
+   "field": "원자력",
+   "date": "2026-12-10",
+   "eventDate": "",
+   "title": "2027 춘계학술발표회",
+   "org": "한국원자력학회",
+   "url": "https://www.kns.org/",
+   "note": "2026년은 5/6~8 제주 ICC. 2027년 일정 공지 후 갱신."
+  },
+  {
+   "id": "e06",
+   "cat": "conf",
+   "field": "조선",
+   "date": "2026-12-10",
+   "eventDate": "",
+   "title": "2027 춘계학술대회",
+   "org": "대한조선학회",
+   "url": "https://www.ksna.or.kr/",
+   "note": "2026년은 5/27~29 제주. 2027년 일정 공지 후 갱신."
+  },
+  {
+   "id": "e07",
+   "cat": "conf",
+   "field": "항공우주",
+   "date": "2026-12-10",
+   "eventDate": "",
+   "title": "2027 춘계학술대회",
+   "org": "한국항공우주학회",
+   "url": "https://www.ksas.or.kr/",
+   "note": "2027년 일정 공지 후 갱신."
+  },
+  {
+   "id": "0d1af0702bd94b66",
+   "cat": "corp",
+   "tag": "hanwha",
+   "date": "2026-12-09",
+   "source": "디지털투데이",
+   "title": "한화오션, 미주 선주와 LNG운반선 10척 3조2,222억원 계약",
+   "url": "https://www.digitaltoday.co.kr/disclosure/articleView.html?idxno=721614",
+   "summary": "공시 기준 척당 약 2억4,500만달러, 인도는 2031년 5월까지로 회사 단일 상선 계약 중 최대 규모다. 선주는 비공개이며 해외 매체는 미국 LNG 수출업체 벤처글로벌을 거론했고, 일정 조건에서 일부 해지가 가능하다.",
+   "related": [
+    {
+     "title": "Hanwha Ocean bags record $2.45bn LNG carrier deal",
+     "source": "Splash247",
+     "url": "https://splash247.com/hanwha-ocean-bags-record-2-45bn-lng-carrier-deal/"
+    },
+    {
+     "title": "Hanwha Ocean wins largest single merchant ship contract in its history",
+     "source": "코리아중앙데일리",
+     "url": "https://www.koreajoongangdaily.com/business/hanwha-ocean-wins-largest-single-merchant-ship-contract-in-its-history/13014449"
+    }
+   ]
+  },
+  {
+   "id": "566a803f3bc15100",
+   "cat": "corp",
+   "tag": "hanwha",
+   "date": "2026-12-10",
+   "source": "파이낸셜뉴스",
+   "title": "한화오션, 아시아 선주와 FSRU 1척 4,724억원 계약…올해 수주 15조원 넘어",
+   "url": "https://www.fnnews.com/news/202612101321473174",
+   "summary": "17만4천㎥급 LNG 저장·재기화 설비로 2029년 하반기 인도 예정이다. 전날 LNG선 10척을 더해 이틀간 3조7천억원을 수주했고, 올해 누적은 58건·15조원을 넘어 지난해 연간 실적을 넘어섰다.",
+   "related": [
+    {
+     "title": "한화오션, 이틀간 3조7천억 원 규모 선박 수주",
+     "source": "뉴스핌",
+     "url": "https://www.newspim.com/news/view/20261210000749"
+    },
+    {
+     "title": "한화오션, 이틀 새 3.7조 수주…LNG-FSRU 1척 추가",
+     "source": "글로벌이코노믹",
+     "url": "https://www.g-enews.com/article/Economy/2026/12/20261210113937463824debea800_1"
+    }
+   ]
+  },
+  {
+   "id": "e5cd44ff8b379a21",
+   "cat": "corp",
+   "tag": "hanwha",
+   "date": "2026-12-09",
+   "source": "시장경제신문",
+   "title": "한화에어로스페이스, 노르웨이 국방물자청과 K9 포탑 시뮬레이터 727억원 계약",
+   "url": "https://www.meconomynews.com/news/articleView.html?idxno=204760",
+   "summary": "K-DEX 현장에서 고정형 K9 포탑 시뮬레이터 공급 계약을 맺고, 2027년 초를 목표로 교육·정비 지원도 추진한다. 같은 기간 노르웨이 KSAT와 발사체 지상국 활용을 검토하는 우주 협력 의향서도 체결했다.",
+   "related": [
+    {
+     "title": "한화에어로, 프랑스·노르웨이 방산·우주 기업과 연쇄 협약",
+     "source": "위키리크스한국",
+     "url": "https://www.wikileaks-kr.org/news/articleView.html?idxno=196098"
+    }
+   ]
+  },
+  {
+   "id": "ddc4f9983e10da31",
+   "cat": "corp",
+   "tag": "hanwha",
+   "date": "2026-12-08",
+   "source": "연합뉴스",
+   "title": "한화에어로스페이스, 佛 사프란·MBDA와 장거리 정밀타격 협력 MOU",
+   "url": "https://www.koreancenter.or.kr/news/articleView.html?idxno=1451183",
+   "summary": "천무와 사프란·MBDA가 프랑스용으로 개발 중인 다연장로켓 THUNDART를 축으로 유럽·글로벌 공동 사업을 찾기로 했다. EU 역내 조달 확대 흐름에 대응하는 성격이다."
+  },
+  {
+   "id": "772519e4ee5966d6",
+   "cat": "kr",
+   "date": "2026-12-08",
+   "source": "더팩트",
+   "title": "K-DEX 2026 개막…45개국 대표단·560여 개사 참가",
+   "url": "https://news.tf.co.kr/read/ogmeta/2398278.htm",
+   "summary": "KADEX와 DX KOREA를 합친 첫 지상군 방산전시회로 12월 8~11일 킨텍스에서 열린다. 현대로템은 수출형 K2와 궤도형 무인로봇, LIG D&A는 대드론 체계 L-BEAM⁺를 공개했고, 10일 KAI와 LIG D&A는 신호정보 분야 수출 협력 협약을 맺었다.",
+   "related": [
+    {
+     "title": "Hyundai Rotem unveils future ground combat systems",
+     "source": "헤럴드경제",
+     "url": "https://mbiz.heraldcorp.com/article/10962070"
+    },
+    {
+     "title": "KAI·LIG D&A 신호정보 공동 수출 추진 외",
+     "source": "시장경제신문",
+     "url": "https://www.meconomynews.com/news/articleView.html?idxno=204760"
+    }
+   ]
+  },
+  {
+   "id": "f7491940042d5014",
+   "cat": "corp",
+   "tag": "krco",
+   "date": "2026-12-03",
+   "source": "스페셜타임스",
+   "title": "HD현대삼호, 아시아 선주와 LNG운반선 3척 9,892억원 계약",
+   "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=493650",
+   "summary": "HD한국조선해양이 자회사 계약으로 공시했다. 계약 기간은 2026년 12월 2일부터 2030년 1월 3일까지이며, 금액은 HD현대삼호 최근 매출의 12.3% 수준이다."
+  },
+  {
+   "id": "a1970a93f3022c99",
+   "cat": "corp",
+   "tag": "krco",
+   "date": "2026-12-10",
+   "source": "뉴스웨이",
+   "title": "HD현대중공업, 미포 합병 1년…1~3분기 영업익 2조8,445억원",
+   "url": "https://www.newsway.co.kr/news/view?ud=2026121014431694530",
+   "summary": "합병 전 합산 대비 매출은 11.8%, 영업이익은 56.2% 늘어 영업이익률이 15.8%로 올랐다. 함정 신규 수주는 11월 기준 4억달러로 연간 목표의 13.3%에 그쳤다."
+  },
+  {
+   "id": "84f22df8aa786bbc",
+   "cat": "kr",
+   "date": "2026-12-01",
+   "source": "블로터",
+   "title": "현대차증권 \"방산 5사 2027년 수출 수주 후보 27.7조원\"",
+   "url": "https://www.bloter.net/news/articleView.html?idxno=680152",
+   "summary": "한화에어로스페이스 7.87조, 현대로템 7.75조, KAI 7.2조원 등 16개 사업을 추산했고 폴란드 K9·K2 후속분이 약 41%를 차지한다. 사업이 6개월 지연되면 2027년 수주는 12.7조원으로 줄어든다고 봤다."
+  },
+  {
+   "id": "86e4a236929e6665",
+   "cat": "kr",
+   "date": "2026-12-03",
+   "source": "시사저널e",
+   "title": "서해안 HVDC 해저케이블 1.2조원 사업, 한전 내년 1분기 입찰",
+   "url": "https://www.sisajournal-e.com/news/articleView.html?idxno=425502",
+   "summary": "새만금~서화성 약 220km, 525kV HVDC 해저케이블 사업으로 2030년 준공이 목표다. LS전선과 대한전선이 입찰을 준비 중이며 2028년 6월까지 형식·사전자격시험을 통과해야 한다."
+  },
+  {
+   "id": "832117f8d563f9ae",
+   "cat": "corp",
+   "tag": "krco",
+   "date": "2026-12-10",
+   "source": "한국경제",
+   "title": "HD현대일렉트릭 주가 4%대 반등…전력기기주 동반 상승",
+   "url": "https://www.hankyung.com/article/2026121011956",
+   "summary": "10일 오전 53만원대로 올랐고 LS ELECTRIC·효성중공업도 상승했다. 5월 고점보다는 63% 낮으며, 11일 ETF 정기변경에 따른 매수 수요는 약 946억원으로 추산됐다."
+  },
+  {
+   "id": "b04b465f1d0ab2bb",
+   "cat": "corp",
+   "tag": "krco",
+   "date": "2026-12-03",
+   "source": "스페셜타임스",
+   "title": "산일전기, 美 BESS·신재생용 변압기 253.8억원 공급계약",
+   "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=493464",
+   "summary": "1,916만달러 규모로 공급지는 미국, 기간은 2030년 7월까지다. 상대방은 비밀유지 계약에 따라 공개하지 않았다."
+  },
+  {
+   "id": "b65ee2102ff59aa3",
+   "cat": "kr",
+   "date": "2026-11-29",
+   "source": "한국경제",
+   "title": "항공·선박 엔진사, AI 데이터센터 발전설비 시장 진출",
+   "url": "https://www.hankyung.com/article/2026112972711",
+   "summary": "가스터빈 공급 부족으로 GE에어로스페이스 등 엔진 파생형 발전기 주문이 늘고 있다. HD현대중공업은 힘센 엔진 기반 발전설비를 올해 미국에서 1,684MW 수주했고 울산에 연 3GW 육상 발전엔진 공장을 짓는다."
+  },
+  {
+   "id": "c498a44524f54f11",
+   "cat": "intl",
+   "date": "2026-12-09",
+   "source": "World Nuclear News",
+   "title": "웨스팅하우스, 사우디 원전에 AP1000 2기 제안 추진",
+   "orig": "Westinghouse ready to make reactor offer to Saudi Arabia",
+   "url": "https://www.world-nuclear-news.org/articles/westinghouse-ready-to-make-reactor-offer-to-saudi-arabia",
+   "summary": "이사회가 두와이힌 원전(1.4GWe급 2기) 입찰 참여를 승인했다. 기존 승인 입찰자는 한전·CNNC·EDF·로사톰이며, 미·사우디 123협정은 미 의회 검토 중이다."
+  },
+  {
+   "id": "862c1711d5d69b25",
+   "cat": "intl",
+   "date": "2026-12-10",
+   "source": "World Nuclear News",
+   "title": "루마니아 도이체슈티 SMR, 뉴스케일과 협력 종료 후 노형 재선정",
+   "orig": "NuScale 'remains committed to finding path forward' for Romania SMR project",
+   "url": "https://www.world-nuclear-news.org/articles/nuscale-remains-committed-to-finding-path-forward-for-romania-smr-project",
+   "summary": "뉴클리어일렉트리카가 462MWe(77MWe 6모듈) 사업에서 뉴스케일의 6개월 연장 요청을 거절하고 협력을 끝냈다. 미국 기술로 노형 선정을 다시 하며, 뉴스케일은 계약 의무를 이행했다는 입장이다."
+  },
+  {
+   "id": "ca150d5bfe53350d",
+   "cat": "intl",
+   "date": "2026-12-09",
+   "source": "Benzinga",
+   "title": "GE버노바, 규슈전력 신오이타 발전소에 7F.04 가스터빈 3기 수주",
+   "orig": "GE Vernova Inks Gas Turbine Deals in Japan, Canada",
+   "url": "https://www.benzinga.com/markets/large-cap/26/12/64000216/ge-vernova-reveals-new-gas-turbine-deals-japan-canada-expanding-global-power-footprint",
+   "summary": "도시바를 통해 최대 735MW 교체 물량을 받아 2030~2032년 한 기씩 공급한다. 캐나다 뉴펀들랜드 래브라도 하이드로에도 약 150MW 비상용 터빈 3기를 수주했다."
+  },
+  {
+   "id": "2266f52a44724daa",
+   "cat": "intl",
+   "date": "2026-12-10",
+   "source": "Breaking Defense",
+   "title": "라인메탈, 독일 차기 단거리 방공차량 FlaRakPz 모형 공개",
+   "orig": "Rheinmetall unveils mock-up of Germany's future air defense missile vehicle",
+   "url": "https://breakingdefense.com/2026/12/rheinmetall-unveils-mock-up-of-germanys-future-air-defense-missile-vehicle/",
+   "summary": "복서 차체에 IRIS-T SLS 4발과 대드론 원격무장을 얹은 차량으로, 12억유로 규모 NNbS 사업의 일부다. 첫 시제는 2029년 5월 인도 예정이다."
+  }
+ ],
+ "fin": {
+  "period": "2026년 3분기",
+  "src": "각사 3Q26 잠정실적 공시·보도",
+  "sectors": [
+   {
+    "k": "ship",
+    "t": "조선"
+   },
+   {
+    "k": "def",
+    "t": "방산·항공"
+   },
+   {
+    "k": "pow",
+    "t": "원전·전력기기"
+   },
+   {
+    "k": "eng",
+    "t": "엔진"
+   }
+  ],
+  "sums": [
+   {
+    "s": "ship",
+    "t": "조선 3사 영업익",
+    "v": "2조2,713억",
+    "n": "전년比 +43.6% · 1~3Q 누적 7조477억",
+    "url": "https://www.g-enews.com/article/Industry/2026/10/20261030172247175724debea800_1"
+   },
+   {
+    "s": "def",
+    "t": "방산 4사 영업익",
+    "v": "8,461억",
+    "n": "전년比 약 −33% · KAI만 증가",
+    "url": "https://www.econovill.com/news/articleView.html?idxno=757590"
+   },
+   {
+    "s": "pow",
+    "t": "전력기기 3사 영업익",
+    "v": "7,615억",
+    "n": "HD현대일렉·효성중공업·LS일렉 합산",
+    "url": "https://sateconomy.co.kr/news/view/1065577086302724"
+   }
+  ],
+  "cos": [
+   {
+    "n": "HD한국조선해양",
+    "c": "009540",
+    "s": "ship",
+    "rev": 82862,
+    "op": 14472,
+    "yoy": 37.3,
+    "cum": 44483,
+    "src": "마이데일리",
+    "url": "https://www.mydaily.co.kr/page/view/2026103009384428123",
+    "bl": 72.36,
+    "blv": "72조3,617억원",
+    "blNote": "9월 말 조선 계열 연결",
+    "blSrc": "해사신문",
+    "blUrl": "http://www.haesanews.com/news/articleView.html?idxno=153647"
+   },
+   {
+    "n": "한화오션",
+    "c": "042660",
+    "s": "ship",
+    "hw": 1,
+    "rev": 34139,
+    "op": 4857,
+    "yoy": 67.6,
+    "cum": 16629,
+    "src": "마이데일리",
+    "url": "https://www.mydaily.co.kr/page/view/2026103009384428123",
+    "bl": 31.71,
+    "blv": "31조7,066억원",
+    "blNote": "9월 말",
+    "blSrc": "해사신문",
+    "blUrl": "http://www.haesanews.com/news/articleView.html?idxno=153647"
+   },
+   {
+    "n": "삼성중공업",
+    "c": "010140",
+    "s": "ship",
+    "rev": 31504,
+    "op": 3384,
+    "yoy": 42.1,
+    "cum": 9365,
+    "src": "마이데일리",
+    "url": "https://www.mydaily.co.kr/page/view/2026103009384428123",
+    "bl": 34.9,
+    "blv": "34조9,024억원",
+    "blNote": "9월 말",
+    "blSrc": "해사신문",
+    "blUrl": "http://www.haesanews.com/news/articleView.html?idxno=153647"
+   },
+   {
+    "n": "한화에어로스페이스",
+    "c": "012450",
+    "s": "def",
+    "hw": 1,
+    "rev": 60943,
+    "op": 4520,
+    "yoy": -46.2,
+    "src": "뉴스웨이",
+    "url": "https://newsway.co.kr/news/view?ud=2026110913435054844",
+    "bl": 34.9,
+    "blv": "약 34.9조원",
+    "blNote": "방산 부문 · 연결 실적에 한화오션 포함",
+    "blSrc": "서울경제TV",
+    "blUrl": "https://www.sentv.co.kr/article/view/sentv202612010245"
+   },
+   {
+    "n": "현대로템",
+    "c": "064350",
+    "s": "def",
+    "rev": 16207,
+    "op": 2471,
+    "yoy": -11.0,
+    "src": "아시아타임즈",
+    "url": "https://www.asiatime.co.kr/article/20261112500386",
+    "bl": 29.14,
+    "blv": "29조1,420억원",
+    "blNote": "전사 · 방산 9조5,228억원",
+    "blSrc": "디지털데일리",
+    "blUrl": "https://www.ddaily.co.kr/page/view/2026110711405301779"
+   },
+   {
+    "n": "KAI",
+    "c": "047810",
+    "s": "def",
+    "rev": 10643,
+    "op": 794,
+    "yoy": 31.9,
+    "src": "비즈워치",
+    "url": "https://news.bizwatch.co.kr/article/industry/2026/11/03/0042",
+    "bl": 26.29,
+    "blv": "26조2,855억원",
+    "blNote": "전사",
+    "blSrc": "비즈워치",
+    "blUrl": "https://news.bizwatch.co.kr/article/industry/2026/11/03/0042"
+   },
+   {
+    "n": "LIG D&A",
+    "c": "079550",
+    "s": "def",
+    "rev": 10713,
+    "op": 676,
+    "yoy": -24.6,
+    "src": "CEO스코어데일리",
+    "url": "https://ceoscoredaily.com/page/view/2026111114112293108",
+    "bl": 24.54,
+    "blv": "24조5,400억원",
+    "blNote": "전사 · 수출 14.56조",
+    "blSrc": "CEO스코어데일리",
+    "blUrl": "https://ceoscoredaily.com/page/view/2026111114112293108"
+   },
+   {
+    "n": "두산에너빌리티",
+    "c": "034020",
+    "s": "pow",
+    "rev": 44495,
+    "op": 2612,
+    "yoy": 90.6,
+    "cum": 8090,
+    "src": "디지털데일리",
+    "url": "https://www.ddaily.co.kr/page/view/2026102917240874959",
+    "bl": 26.58,
+    "blv": "26조5,805억원",
+    "blNote": "에너빌리티 부문 · 전년比 +70.9%",
+    "blSrc": "디지털데일리",
+    "blUrl": "https://www.ddaily.co.kr/page/view/2026102917240874959"
+   },
+   {
+    "n": "HD현대일렉트릭",
+    "c": "267260",
+    "s": "pow",
+    "rev": 11799,
+    "op": 2845,
+    "yoy": 15.1,
+    "cum": 8298,
+    "src": "파이낸셜투데이",
+    "url": "https://www.ftoday.co.kr/news/articleView.html?idxno=368275",
+    "bl": 12.2,
+    "blv": "88억4,300만달러",
+    "blNote": "원화 약 12.2조 · 전년比 +26.6%",
+    "blSrc": "토요경제",
+    "blUrl": "https://sateconomy.co.kr/news/view/1065577086302724"
+   },
+   {
+    "n": "효성중공업",
+    "c": "298040",
+    "s": "pow",
+    "rev": 17406,
+    "op": 2435,
+    "yoy": 10.8,
+    "src": "토요경제",
+    "url": "https://sateconomy.co.kr/news/view/1065616131338714",
+    "bl": 18.9,
+    "blv": "18조8,988억원",
+    "blNote": "중공업 부문 · 전년比 +71%",
+    "blSrc": "토요경제",
+    "blUrl": "https://sateconomy.co.kr/news/view/1065577086302724"
+   },
+   {
+    "n": "LS ELECTRIC",
+    "c": "010120",
+    "s": "pow",
+    "rev": 18778,
+    "op": 2335,
+    "yoy": 131.7,
+    "src": "미디어펜",
+    "url": "https://www.mediapen.com/news/view/1132273",
+    "bl": 7.04,
+    "blv": "7조430억원",
+    "blNote": "전년比 +73%",
+    "blSrc": "토요경제",
+    "blUrl": "https://sateconomy.co.kr/news/view/1065577086302724"
+   },
+   {
+    "n": "한화엔진",
+    "c": "082740",
+    "s": "eng",
+    "hw": 1,
+    "rev": 4136,
+    "op": 409,
+    "yoy": 53.7,
+    "src": "토요경제",
+    "url": "https://sateconomy.co.kr/news/view/1065617438340575",
+    "bl": 5.65,
+    "blv": "5조6,501억원",
+    "blNote": "",
+    "blSrc": "토요경제",
+    "blUrl": "https://sateconomy.co.kr/news/view/1065617438340575"
+   },
+   {
+    "n": "HD현대마린엔진",
+    "c": "071970",
+    "s": "eng",
+    "rev": 2114,
+    "op": 603,
+    "yoy": 197.2,
+    "cum": 1241,
+    "src": "이투데이",
+    "url": "https://www.etoday.co.kr/news/view/2643279",
+    "bl": 1.7,
+    "blv": "약 1.7조원",
+    "blNote": "엔진 부문 · 증권사 추정",
+    "blSrc": "이투데이",
+    "blUrl": "https://www.etoday.co.kr/news/view/2643279"
+   }
+  ]
+ },
+ "market": {
+  "asOf": "2026-12-11T11:55+09:00",
+  "src": "Yahoo Finance(장중 지연 시세)",
+  "q": {
+   "009540": {
+    "p": 255000.0,
+    "chg": 0.59,
+    "mcap": 17.997,
+    "lo": 212000.0,
+    "hi": 488000.0
+   },
+   "042660": {
+    "p": 51000.0,
+    "chg": -3.04,
+    "mcap": 15.602,
+    "lo": 39500.0,
+    "hi": 154800.0
+   },
+   "010140": {
+    "p": 15670.0,
+    "chg": -1.07,
+    "mcap": 13.376,
+    "lo": 13530.0,
+    "hi": 35350.0
+   },
+   "012450": {
+    "p": 698000.0,
+    "chg": -3.32,
+    "mcap": 35.751,
+    "lo": 567000.0,
+    "hi": 1655000.0
+   },
+   "064350": {
+    "p": 68000.0,
+    "chg": -0.44,
+    "mcap": 7.408,
+    "lo": 56700.0,
+    "hi": 282000.0
+   },
+   "047810": {
+    "p": 102700.0,
+    "chg": -3.12,
+    "mcap": 10.001,
+    "lo": 93100.0,
+    "hi": 215500.0
+   },
+   "079550": {
+    "p": 417500.0,
+    "chg": -2.11,
+    "mcap": 9.109,
+    "lo": 280000.0,
+    "hi": 1118000.0
+   },
+   "034020": {
+    "p": 48250.0,
+    "chg": -3.41,
+    "mcap": 30.806,
+    "lo": 38400.0,
+    "hi": 139200.0
+   },
+   "267260": {
+    "p": 524000.0,
+    "chg": -1.69,
+    "mcap": 18.86,
+    "lo": 346000.0,
+    "hi": 1430000.0
+   },
+   "298040": {
+    "p": 2112000.0,
+    "chg": -4.83,
+    "mcap": 19.666,
+    "lo": 1489000.0,
+    "hi": 4742000.0
+   },
+   "010120": {
+    "p": 144300.0,
+    "chg": -5.99,
+    "mcap": 21.489,
+    "lo": 90000.0,
+    "hi": 335000.0
+   },
+   "082740": {
+    "p": 26900.0,
+    "chg": -0.37,
+    "mcap": 2.229,
+    "lo": 19700.0,
+    "hi": 94400.0
+   },
+   "071970": {
+    "p": 38300.0,
+    "chg": -0.65,
+    "mcap": 1.299,
+    "lo": 29450.0,
+    "hi": 118200.0
+   }
+  }
+ }
 }

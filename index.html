@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>중공업 브리핑</title>
-<meta name="claude:search" content="조선·방산·원전·전력기기·엔진 업체를 한눈에 모아 보는 모바일 앱 스타일 중공업 브리핑. 국내외 소식과 한화·국내 기업 기사, 업체별 분기 영업이익·이익률·전년 대비 증감 비교 막대, 수주잔고 비교, 방산·조선 전시회와 학회 일정을 강철색 히어로 카드와 하단 탭 바로 보여준다. 태양광·ESS 브리핑의 자매 앱.">
+<meta name="claude:search" content="조선·방산·원전·전력기기·엔진 업체를 한눈에 모아 보는 모바일 앱 스타일 중공업 브리핑. 국내외 소식과 한화·국내 기업 기사, 업체별 분기 영업이익·이익률·전년 대비 증감 비교 막대, 수주잔고 비교, 시가총액·등락률·52주 고점 대비·이익 대비 배수 주가 비교, 방산·조선 전시회와 학회 일정을 강철색 히어로 카드와 하단 탭 바로 보여준다. 태양광·ESS 브리핑의 자매 앱.">
 <meta name="theme-color" content="#16324f">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="중공업 브리핑">
@@ -170,11 +170,21 @@ main{padding:4px 18px 0}
  <p class="mnote">한화에어로스페이스는 방산 부문 잔고, 현대로템은 철도 포함 전사 잔고입니다. HD현대마린엔진은 증권사 추정치.</p>
 </section>
 
+<section class="view" id="v-stock">
+ <div class="sh" style="margin-top:6px"><h2>주가 비교</h2></div>
+ <p class="rdesc" id="sdesc"></p>
+ <div class="seg" id="sm"></div>
+ <div class="chips" id="schips"></div>
+ <div class="leg" id="sleg"></div>
+ <div class="card" id="sbars"></div>
+ <p class="mnote" id="snote"></p>
+</section>
+
 <style>
 .foot{margin:26px 4px 8px;font-size:13px;color:var(--sub);line-height:1.6}
 .tb{position:fixed;left:0;right:0;bottom:0;z-index:20;background:color-mix(in srgb,var(--card) 92%,transparent);backdrop-filter:blur(14px);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom)}
-.tb div{max-width:520px;margin:0 auto;display:grid;grid-template-columns:repeat(5,minmax(0,1fr))}
-.tb button{border:0;background:none;display:flex;flex-direction:column;align-items:center;gap:3px;padding:9px 0 8px;min-height:60px;font-size:11.5px;font-weight:600;color:var(--sub);cursor:pointer;white-space:nowrap}
+.tb div{max-width:520px;margin:0 auto;display:grid;grid-template-columns:repeat(6,minmax(0,1fr))}
+.tb button{border:0;background:none;display:flex;flex-direction:column;align-items:center;gap:3px;padding:9px 0 8px;min-height:60px;font-size:11px;font-weight:600;color:var(--sub);cursor:pointer;white-space:nowrap}
 .tb svg{width:24px;height:24px}.tb button[aria-current=page]{color:var(--pri)}
 </style>
 <p class="foot">실적·수주잔고는 각사 잠정 공시와 보도를 옮긴 것으로 확정치와 다를 수 있습니다. 노란 '일정 공지 대기'는 날짜가 아직 나오지 않은 행사입니다. 기사 요약은 원문을 직접 요약했고 투자 판단용이 아닙니다.</p>
@@ -184,6 +194,7 @@ main{padding:4px 18px 0}
  <button data-go="news"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M8 9h8M8 13h8M8 17h5"/></svg>소식</button>
  <button data-go="profit"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M4 6h10M4 12h15M4 18h7"/></svg>영업익</button>
  <button data-go="backlog"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"><path d="M3 15h18l-2.5 5h-13z"/><path d="M7 15V9h6v6M13 11h4v4M10 9V5"/></svg>수주잔고</button>
+ <button data-go="stock"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19h16"/><path d="M5 15l4-4 3 3 6-7"/><path d="M14 7h4v4"/></svg>주가</button>
  <button data-go="sched"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M9 3v4M15 3v4"/></svg>일정</button>
 </div></nav>
 </div>
@@ -194,7 +205,7 @@ const VIEWS={news:{t:'중공업 소식',chips:[['all','전체'],['kr','국내'],
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const safe=u=>/^https?:\/\//.test(String(u||''))?esc(u):'#';
 const $=id=>document.getElementById(id);
-let items=[],fin=null,updatedAt='',view='home',sub={news:'all',sched:'sched'},pm='op',psec='all',bsec='all',open=null;
+let items=[],fin=null,mkt=null,sm='mcap',ssec='all',updatedAt='',view='home',sub={news:'all',sched:'sched'},pm='op',psec='all',bsec='all',open=null;
 const WD='일월화수목금토';
 const today=()=>{const n=new Date();return new Date(n.getFullYear(),n.getMonth(),n.getDate())};
 function dday(s){const m=/^(\d{4})-(\d{2})-(\d{2})/.exec(s||'');if(!m)return null;return Math.round((new Date(+m[1],m[2]-1,+m[3])-today())/864e5)}
@@ -219,7 +230,7 @@ const of=c=>c==='all'?items.filter(isNews):c==='hanwha'||c==='krco'?items.filter
 const match=(x,q)=>[x.title,x.orig,x.source,x.summary,x.org,x.note,x.place].join(' ').toLowerCase().includes(q);
 
 /* ── 막대 */
-const cos=()=>fin.cos.map(c=>({...c,opm:c.op/c.rev*100,prev:c.op/(1+c.yoy/100)}));
+const cos=()=>fin.cos.map(c=>({...c,opm:c.op/c.rev*100,prev:c.op/(1+c.yoy/100),q:mkt&&mkt.q?mkt.q[c.c]:null}));
 function bars(list,mode){
  const S=SEC();
  const val=c=>mode==='op'?c.op:mode==='opm'?c.opm:mode==='yoy'?c.yoy:c.bl;
@@ -252,6 +263,23 @@ function renderBacklog(){
  secChips('bchips',bsec,'data-bs');const l=pick(bsec);
  $('bleg').innerHTML=legend(l);$('bbars').innerHTML=bars(l,'bl');
 }
+const SM={mcap:['시가총액',c=>c.q.mcap],chg:['오늘 등락',c=>c.q.chg],dd:['52주 고점比',c=>(c.q.p/c.q.hi-1)*100],mult:['시총÷영업익',c=>c.q.mcap*1e4/(c.op*4)]};
+function renderStock(){
+ if(!fin||!mkt){$('sbars').innerHTML='<div class="empty">시세 데이터가 아직 없습니다.</div>';return}
+ $('sm').innerHTML=Object.entries(SM).map(([k,v])=>`<button data-sm="${k}" aria-pressed="${k===sm}">${v[0]}</button>`).join('');
+ secChips('schips',ssec,'data-ss');
+ const l=pick(ssec).filter(c=>c.q),S=SEC(),f=SM[sm][1];
+ $('sleg').innerHTML=legend(l);
+ const a=[...l].sort((x,y)=>sm==='mult'?f(x)-f(y):f(y)-f(x)),mx=Math.max(...a.map(c=>Math.abs(f(c))),1);
+ const desc={mcap:'시가총액 순입니다.',chg:'오늘 장중 등락률입니다.',dd:'52주 최고가에서 얼마나 내려와 있는지 보여 줍니다.',mult:'시가총액을 <b>3분기 영업이익×4</b>(연환산)로 나눈 배수로, 낮을수록 이익 대비 싸게 거래된다는 뜻입니다.'};
+ $('sdesc').innerHTML=desc[sm]+' 막대를 누르면 현재가·52주 범위가 열립니다.';
+ $('sbars').innerHTML=a.map(c=>{const v=f(c),key='s'+sm+c.c,isO=open===key,w=Math.abs(v)/mx*100,neg=v<0;
+  const right=sm==='mcap'?`${nf(v,1)}조<small class="${c.q.chg>=0?'up':'dn'}">${c.q.chg>=0?'▲':'▼'}${nf(Math.abs(c.q.chg),2)}%</small>`:sm==='chg'?`<span class="${v>=0?'up':'dn'}">${v>=0?'+':'−'}${nf(Math.abs(v),2)}%</span><small style="color:var(--sub)">${nf(c.q.p)}원</small>`:sm==='dd'?`<span class="dn">−${nf(Math.abs(v),1)}%</span><small style="color:var(--sub)">${nf(c.q.p)}원</small>`:`${nf(v,1)}배<small style="color:var(--sub)">${nf(c.q.mcap,1)}조</small>`;
+  const pos=(c.q.p-c.q.lo)/(c.q.hi-c.q.lo)*100;
+  return `<button class="br" data-open="${key}" aria-expanded="${isO}" title="${esc(c.n)}"><span class="nm">${esc(c.n)}${c.hw?'<small>한화</small>':''}</span><span class="trk"><div class="fl" style="width:${Math.max(w,1.5).toFixed(1)}%;--c:var(--s-${c.s})${(sm==='chg'||sm==='dd')&&neg?';opacity:.55':''}"></div></span><span class="v">${right}</span></button><div class="det${isO?' on':''}"><dl><dt>현재가</dt><dd>${nf(c.q.p)}원</dd><dt>오늘 등락</dt><dd class="${c.q.chg>=0?'up':'dn'}">${c.q.chg>=0?'+':'−'}${nf(Math.abs(c.q.chg),2)}%</dd><dt>시가총액</dt><dd>${nf(c.q.mcap,2)}조원</dd><dt>52주 범위</dt><dd>${nf(c.q.lo)} ~ ${nf(c.q.hi)}원</dd><dt>52주 범위 내 위치</dt><dd>${nf(pos,0)}%</dd><dt>시총÷연환산 영업익</dt><dd>${nf(c.q.mcap*1e4/(c.op*4),1)}배</dd><dt>업종</dt><dd>${esc(S[c.s])}</dd></dl><div class="lk"><a href="https://finance.naver.com/item/main.naver?code=${esc(c.c)}" target="_blank" rel="noopener">네이버 증권 ›</a><a href="https://finance.yahoo.com/quote/${esc(c.c)}.KS/" target="_blank" rel="noopener">Yahoo ›</a></div></div>`}).join('');
+ const m=/^(\d{4})-(\d{2})-(\d{2})T(\d{2}):(\d{2})/.exec(mkt.asOf||'');
+ $('snote').textContent=`${m?`${+m[2]}/${+m[3]} ${m[4]}:${m[5]} 기준`:''} · ${mkt.src||''}. 시총÷영업익은 실적 ${fin.period} 기준 단순 배수이며 투자 판단용이 아닙니다.`;
+}
 function renderHome(){
  const q=$('q').value.trim().toLowerCase();
  if(q){const a=byDate(items.filter(x=>match(x,q)));$('home').innerHTML=`<div class="sec"><div class="sh"><h2>검색 결과 ${a.length}건</h2></div><div class="card">${a.length?a.map(rowFor).join(''):'<div class="empty">검색 결과가 없습니다.</div>'}</div></div>`;return}
@@ -261,6 +289,7 @@ function renderHome(){
   h+=sec('3분기 업종 성적','profit',`<div class="sums">${fin.sums.map(s=>`<a class="sum" style="--c:var(--s-${s.s})" href="${safe(s.url)}" target="_blank" rel="noopener"><span>${esc(s.t)}</span><b>${esc(s.v)}</b><i>${esc(s.n)}</i></a>`).join('')}</div>`);
   const top=cos().sort((a,b)=>b.op-a.op).slice(0,5);open=null;
   h+=sec('영업이익 상위 5','profit',`<div class="leg">${legend(top)}</div><div class="card">${bars(top,'op')}</div>`);
+  if(mkt){const t=cos().filter(c=>c.q).sort((a,b)=>b.q.mcap-a.q.mcap).slice(0,5);h+=sec('시가총액 상위 5','stock',`<div class="card">${t.map(c=>`<a class="row" href="https://finance.naver.com/item/main.naver?code=${esc(c.c)}" target="_blank" rel="noopener" style="display:flex;justify-content:space-between;gap:10px;align-items:center"><span style="font-weight:650">${esc(c.n)}</span><span style="text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap"><b>${nf(c.q.mcap,1)}조</b> <span class="${c.q.chg>=0?'up':'dn'}" style="font-size:13px;font-weight:700">${c.q.chg>=0?'▲':'▼'}${nf(Math.abs(c.q.chg),2)}%</span></span></a>`).join('')}</div>`)}
  }
  h+=sec('주요 소식','news',`<div class="card">${byDate(items.filter(x=>x.cat==='kr'||x.cat==='intl')).slice(0,4).map(rowFor).join('')}</div>`);
  h+=sec('한화 계열 소식','news',`<div class="card">${byDate(of('hanwha')).slice(0,3).map(rowFor).join('')}</div>`);
@@ -278,11 +307,11 @@ function stats(){
  if(fin){const c=cos(),t=c.sort((a,b)=>b.op-a.op)[0];$('st-op').textContent=nf(t.op/10000,2)+'조';$('st-opl').textContent='3Q 영업익 1위 '+t.n.replace('HD한국조선해양','HD한국조선');$('st-bl').textContent=nf(Math.round(fin.cos.reduce((s,c)=>s+c.bl,0)))+'조'}
  const m=/^(\d{4})-(\d{2})-(\d{2})T(\d{2}):(\d{2})/.exec(updatedAt);if(m)$('upd').textContent=`${+m[2]}월 ${+m[3]}일 ${m[4]}:${m[5]} 기준 · 실적 ${fin?fin.period:''}`;
 }
-const NAMES=['home','news','profit','backlog','sched'];
-function render(){stats();if(view==='home')renderHome();else if(view==='profit')renderProfit();else if(view==='backlog')renderBacklog();else renderList()}
+const NAMES=['home','news','profit','backlog','stock','sched'];
+function render(){stats();if(view==='home')renderHome();else if(view==='profit')renderProfit();else if(view==='backlog')renderBacklog();else if(view==='stock')renderStock();else renderList()}
 function go(v){
  if(!NAMES.includes(v))return;view=v;open=null;
- $('v-home').classList.toggle('on',v==='home');$('v-list').classList.toggle('on',!!VIEWS[v]);$('v-profit').classList.toggle('on',v==='profit');$('v-backlog').classList.toggle('on',v==='backlog');
+ $('v-home').classList.toggle('on',v==='home');$('v-list').classList.toggle('on',!!VIEWS[v]);$('v-profit').classList.toggle('on',v==='profit');$('v-backlog').classList.toggle('on',v==='backlog');$('v-stock').classList.toggle('on',v==='stock');
  for(const b of $('tb').children){if(b.dataset.go===v)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current')}
  try{history.replaceState(null,'','#'+v)}catch(e){}
  render();scrollTo({top:0});
@@ -293,12 +322,14 @@ document.addEventListener('click',e=>{
  const s=e.target.closest('[data-sub]');if(s){sub[view]=s.dataset.sub;renderList();return}
  const p=e.target.closest('[data-pm]');if(p){pm=p.dataset.pm;open=null;renderProfit();return}
  const ps=e.target.closest('[data-ps]');if(ps){psec=ps.dataset.ps;renderProfit();return}
+ const sq=e.target.closest('[data-sm]');if(sq){sm=sq.dataset.sm;open=null;renderStock();return}
+ const ss=e.target.closest('[data-ss]');if(ss){ssec=ss.dataset.ss;renderStock();return}
  const bs=e.target.closest('[data-bs]');if(bs){bsec=bs.dataset.bs;renderBacklog();return}
 });
 $('searchBtn').addEventListener('click',()=>{$('sbox').classList.toggle('on');if($('sbox').classList.contains('on'))$('q').focus();else{$('q').value='';render()}});
 $('q').addEventListener('input',()=>{if(view!=='home'&&!VIEWS[view])go('home');else render()});
 addEventListener('hashchange',()=>{const h=location.hash.slice(1);if(h!==view)go(h)});
-fetch('data.json',{cache:'no-store'}).then(r=>r.json()).then(j=>{items=j.items||[];fin=j.fin||null;updatedAt=j.updatedAt||'';render()}).catch(()=>{$('home').innerHTML='<div class="sec"><div class="card"><div class="empty">데이터를 불러오지 못했습니다. 잠시 후 다시 열어 주세요.</div></div></div>'});
+fetch('data.json',{cache:'no-store'}).then(r=>r.json()).then(j=>{items=j.items||[];fin=j.fin||null;mkt=j.market||null;updatedAt=j.updatedAt||'';render()}).catch(()=>{$('home').innerHTML='<div class="sec"><div class="card"><div class="empty">데이터를 불러오지 못했습니다. 잠시 후 다시 열어 주세요.</div></div></div>'});
 let start='home';try{const h=location.hash.slice(1);if(NAMES.includes(h))start=h}catch(e){}
 go(start);
 }
