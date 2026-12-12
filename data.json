@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-12T06:50+09:00",
+ "updatedAt": "2026-12-12T16:30+09:00",
  "items": [
   {
    "id": "n01",
@@ -69,6 +69,11 @@
      "title": "한때 잘 나갔는데 어쩌다…\"100조 날아갔다\" K 방산에 무슨 일이",
      "source": "서울경제",
      "url": "https://www.sedaily.com/article/20123347"
+    },
+    {
+     "title": "[2026 결산-방산] '100조 일감' 주춤 K-방산···현지 공장·MRO'로 돌파",
+     "source": "포인트데일리",
+     "url": "https://www.pointdaily.co.kr/news/articleView.html?idxno=329658"
     }
    ]
   },
@@ -474,6 +479,11 @@
      "title": "Korean Shipbuilders Near 2026 Targets After 4.75 Trillion Won in December Orders",
      "source": "BusinessKorea",
      "url": "https://www.businesskorea.co.kr/news/articleView.html?idxno=283390"
+    },
+    {
+     "title": "중동發 LNG선 특수에 연말 수주 스퍼트 나선 K조선",
+     "source": "중앙이코노미뉴스",
+     "url": "https://www.joongangenews.com/news/articleView.html?idxno=570537"
     }
    ]
   },
@@ -627,6 +637,11 @@
      "title": "OOCL, 中 후둥중화에 1만1,900TEU급 컨선 12척 발주",
      "source": "해양통신",
      "url": "https://www.oceanpress.co.kr/news/article.html?no=32059"
+    },
+    {
+     "title": "OOCL commits over $4bn to 27 container ships",
+     "source": "Seatrade Maritime",
+     "url": "https://www.seatrade-maritime.com/containers/oocl-commits-over-4bn-to-27-container-ships"
     }
    ]
   },
@@ -854,6 +869,119 @@
    "date": "2026-12-12",
    "url": "https://www.newspim.com/news/view/20261211001096",
    "id": "08c81371219bcbef"
+  },
+  {
+   "id": "ebfc1c408de51199",
+   "cat": "kr",
+   "date": "2026-12-11",
+   "source": "The Defense Post",
+   "title": "방추위, 함대지 해룡 사업비 7,410억원으로 증액",
+   "url": "https://thedefensepost.com/2026/12/11/south-korea-haeryong-naval-missiles/",
+   "summary": "제180회 방위사업추진위원회가 국산 함대지미사일 해룡 양산 사업비를 약 4,659억원에서 7,410억원으로 2,750억원가량 늘렸다. 사업 기간은 2011~2033년이다."
+  },
+  {
+   "id": "94696d7d36848703",
+   "cat": "corp",
+   "date": "2026-12-11",
+   "source": "이투데이",
+   "title": "HD현대중공업, 페루 1,500t급 잠수함 2척 수주 추진…본계약은 내년 가능성",
+   "url": "https://www.etoday.co.kr/news/view/2659682",
+   "summary": "HD현대중공업이 HDS-1500 기반 잠수함 2척(최대 3척), 약 2조원 규모의 페루 해군 사업을 추진 중이다. 정기선 회장의 대통령 페루 방문(16~17일) 동행이 거론되나 회사는 미정이라 밝혔고, 페루 예산 사정으로 본계약은 내년으로 밀릴 수 있다.",
+   "tag": "krco",
+   "related": [
+    {
+     "title": "South Korea's HD Hyundai targets first submarine export with $1.5 billion deal with Peru",
+     "source": "Army Recognition",
+     "url": "https://www.armyrecognition.com/news/navy-news/2026/south-koreas-hd-hyundai-targets-first-submarine-export-with-1-5-billion-deal-with-peru"
+    }
+   ]
+  },
+  {
+   "id": "76d3d51b563aebcb",
+   "cat": "kr",
+   "date": "2026-12-11",
+   "source": "Korea Herald",
+   "title": "한미, 핵잠수함·우라늄 농축·재처리 협의 재개 합의",
+   "url": "https://www.koreaherald.com/article/10966433",
+   "summary": "위성락 국가안보실장이 워싱턴에서 양국이 핵추진잠수함과 농축·재처리 협의를 조속히 재개하기로 했다고 밝혔다. 1차 협의는 6월 서울에서 열렸고 2차 워싱턴 협의 날짜는 정해지지 않았다."
+  },
+  {
+   "id": "d345810003294721",
+   "cat": "kr",
+   "date": "2026-12-11",
+   "source": "파이낸셜뉴스",
+   "title": "전력 3사, 엔비디아 800V 직류 전환 대비 데이터센터용 직류 기술 확보",
+   "url": "https://www.fnnews.com/news/202612110949310265",
+   "summary": "LS ELECTRIC·효성중공업·HD현대일렉트릭이 엔비디아의 2027년 800V 직류 배전 전환에 맞춰 데이터센터용 직류 설비 기술을 준비하고 있다. 경쟁 범위는 서버 랙 내부 전력변환 부품까지 넓어지고 있다."
+  },
+  {
+   "id": "cfa9e92521cb6a24",
+   "cat": "kr",
+   "date": "2026-12-11",
+   "source": "핀포인트뉴스",
+   "title": "전기연구원, 방산기업·군과 국방 전기기술 공동 R&D 과제 발굴",
+   "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=513293",
+   "summary": "한국전기연구원이 10~11일 부산에서 제3회 국방기술 발전 세미나를 열었다. 국방부·방사청·ADD와 HD한국조선해양·한화시스템·한화에어로스페이스·KAI·LIG D&A 등 150여 명이 참석했다."
+  },
+  {
+   "id": "59eb1723edcff0fc",
+   "cat": "intl",
+   "date": "2026-12-11",
+   "source": "World Nuclear News",
+   "title": "체코·한국 장관 \"두코바니 원전 일정대로\"…한수원, 내년 7월까지 새 시공사 선정",
+   "url": "https://world-nuclear-news.org/articles/dukovany-project-remains-on-schedule-say-ministers",
+   "summary": "체코 산업통상부 장관과 김정관 산업부 장관이 서울에서 만나 건설허가 신청 2027년 4월, 1호기 착공 2029년·완공 2037년 일정을 재확인했다. 대우건설·두산 컨소시엄과 협상이 결렬돼 한수원은 2027년 7월까지 새 시공사와 계약할 계획이다.",
+   "orig": "Dukovany project remains on schedule, say ministers"
+  },
+  {
+   "id": "1bf9e6edb35353ff",
+   "cat": "intl",
+   "date": "2026-12-11",
+   "source": "World Nuclear News",
+   "title": "웨스팅하우스·현대건설, 불가리아 코즐로두이 7·8호기 엔지니어링 계약 연장",
+   "url": "https://world-nuclear-news.org/articles/westinghouse-hyundai-ec-sign-kozloduy-contract-extension",
+   "summary": "AP1000 2기 엔지니어링 계약 추가 합의로 터빈발전기 공급사 선정과 현장 조사 등을 진행한다. 가동 목표는 2038·2039년 말로 늦춰졌고, 설계·시공 계약은 내년, 착공은 2031년 예정이다.",
+   "orig": "Westinghouse, Hyundai E&C sign Kozloduy contract extension"
+  },
+  {
+   "id": "622f84381aaf8ef6",
+   "cat": "intl",
+   "date": "2026-12-11",
+   "source": "World Nuclear News",
+   "title": "EDF, EPR2 6기 최종투자결정…건설비 728억유로로 상향",
+   "url": "https://world-nuclear-news.org/articles/edf-takes-epr2-programme-final-investment-decision",
+   "summary": "EDF 이사회가 팡리·그라블린·뷔제의 EPR2 6기 투자를 승인했다. 예상 건설비는 517억유로에서 728억유로(2020년 가치)로 올랐고, 2029년 착공·2038년 팡리 1호기 가동이 목표이며 EU 국가보조 승인이 남아 있다.",
+   "orig": "EDF takes EPR2 programme final investment decision"
+  },
+  {
+   "id": "f50e264f1882e3f5",
+   "cat": "intl",
+   "date": "2026-12-11",
+   "source": "World Nuclear News",
+   "title": "네덜란드, 신규 원전 2기 선호 부지로 테르뇌전 지정",
+   "url": "https://world-nuclear-news.org/articles/preferred-location-for-new-dutch-nuclear-power-plants-named",
+   "summary": "네덜란드 정부가 젤란트주 테르뇌전을 신규 원전 2기 부지로 정하고 에임스하븐은 제외했다. 예비 결정안은 2027년 하반기에 나오며, 사업 주체 NEO NL은 EDF·웨스팅하우스와 설계 연구 계약을 맺었다.",
+   "orig": "Preferred location for new Dutch nuclear power plants named"
+  },
+  {
+   "id": "da583c590f13ae01",
+   "cat": "intl",
+   "date": "2026-12-11",
+   "source": "Trefis",
+   "title": "캐터필러 주가 7.8% 하락…AI 데이터센터 전력주 동반 약세",
+   "url": "https://trefis.com/stock/cat/articles/633765/caterpillar-stock-falls-6-on-an-ai-pause-its-power-line-is-17-of-sales/2026-12-11",
+   "summary": "캐터필러가 10일(현지) 530.20달러로 7.8% 떨어졌다. Nscale의 데이터센터 건설 중단 보도 뒤 전력장비주가 함께 밀렸으며, 캐터필러 발전 부문은 3분기 매출 34.2억달러로 전체의 16.5%다.",
+   "orig": "Caterpillar Stock Falls Nearly 8% On An AI Pause. Its Power Line Is Nearly 17% Of Sales."
+  },
+  {
+   "id": "8a4f12a9c7ca9f40",
+   "cat": "intl",
+   "date": "2026-12-11",
+   "source": "Breaking Defense",
+   "title": "미 육군, 카네기로보틱스에 자율수송차량 6.06억달러 생산 계약",
+   "url": "https://breakingdefense.com/2026/12/army-awards-carnegie-robotics-606m-to-develop-autonomous-logistics-vehicles/",
+   "summary": "미 육군이 PLS A2 물류트럭 등에 장착하는 자율주행 키트(ATV-S) 생산 계약을 약 6억570만달러에 맺었다. 계약 기간은 2036년 말까지다.",
+   "orig": "Army awards Carnegie Robotics $606M to develop autonomous logistics vehicles"
   }
  ],
  "fin": {
@@ -1324,6 +1452,66 @@
      "tag": "연결·자회사 몫 포함",
      "src": "stockanalysis.com TTM(4Q25~3Q26)",
      "url": "https://stockanalysis.com/quote/krx/009540/financials/?p=trailing"
+    },
+    "042660": {
+     "cur": "KRW",
+     "rev_ttm": 15389933000000,
+     "opm_ttm": 12.41,
+     "sr_ratio": 0,
+     "sr_note": null,
+     "tag": null,
+     "src": "stockanalysis.com TTM(4Q25~3Q26)",
+     "url": "https://stockanalysis.com/quote/krx/042660/financials/income-statement/?p=trailing"
+    },
+    "064350": {
+     "cur": "KRW",
+     "rev_ttm": 6309825000000,
+     "opm_ttm": 15.39,
+     "sr_ratio": 8,
+     "sr_note": null,
+     "tag": null,
+     "src": "stockanalysis.com TTM(4Q25~3Q26)",
+     "url": "https://stockanalysis.com/quote/krx/064350/financials/income-statement/?p=trailing"
+    },
+    "047810": {
+     "cur": "KRW",
+     "rev_ttm": 4791589000000,
+     "opm_ttm": 5.68,
+     "sr_ratio": 31,
+     "sr_note": null,
+     "tag": null,
+     "src": "stockanalysis.com TTM(4Q25~3Q26)",
+     "url": "https://stockanalysis.com/quote/krx/047810/financials/income-statement/?p=trailing"
+    },
+    "079550": {
+     "cur": "KRW",
+     "rev_ttm": 4753979000000,
+     "opm_ttm": 8.07,
+     "sr_ratio": 29,
+     "sr_note": null,
+     "tag": null,
+     "src": "stockanalysis.com TTM(4Q25~3Q26)",
+     "url": "https://stockanalysis.com/quote/krx/079550/financials/income-statement/?p=trailing"
+    },
+    "267270": {
+     "cur": "KRW",
+     "rev_ttm": 7777765000000,
+     "opm_ttm": 8.12,
+     "sr_ratio": 27,
+     "sr_note": null,
+     "tag": null,
+     "src": "stockanalysis.com TTM(4Q25~3Q26)",
+     "url": "https://stockanalysis.com/quote/krx/267270/financials/income-statement/?p=trailing"
+    },
+    "241560": {
+     "cur": "USD",
+     "rev_ttm": 6534000000,
+     "opm_ttm": 8.52,
+     "sr_ratio": 32,
+     "sr_note": null,
+     "tag": "USD 기준(stockanalysis 표기)",
+     "src": "stockanalysis.com TTM(4Q25~3Q26)",
+     "url": "https://stockanalysis.com/quote/krx/241560/financials/income-statement/?p=trailing"
     }
    }
   }
