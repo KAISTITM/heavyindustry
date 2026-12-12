@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-12T16:32+09:00",
+ "updatedAt": "2026-12-13T06:45+09:00",
  "items": [
   {
    "id": "n01",
@@ -74,6 +74,16 @@
      "title": "[2026 결산-방산] '100조 일감' 주춤 K-방산···현지 공장·MRO'로 돌파",
      "source": "포인트데일리",
      "url": "https://www.pointdaily.co.kr/news/articleView.html?idxno=329658"
+    },
+    {
+     "title": "방산 4사 수주 6조 5000억 원…현대로템 K2·한화 대드론이 돌파구를 연다",
+     "source": "글로벌이코노믹",
+     "url": "https://www.g-enews.com/article/World/2026/12/202612121023384555fbbec65dfb_1"
+    },
+    {
+     "title": "Defense industry hit by order drought, focuses on AI to interest buyers",
+     "source": "Korea JoongAng Daily",
+     "url": "https://www.koreajoongangdaily.com/business/defense-industry-hit-by-order-drought-focuses-on-ai-to-interest-buyers/13011737"
     }
    ]
   },
@@ -668,7 +678,14 @@
    "title": "美 2027 국방수권법안, 동맹국 지원함 건조 허용 조항 빠져",
    "url": "https://www.koreaherald.com/article/10965758",
    "summary": "하원·상원 NDAA 모두 대통령의 해외건조 금지 면제권은 유지했지만 동맹국 조선소의 보급·수송함 건조 허용안은 넣지 않았다. 세출법안은 구축함의 한국 건조를 계속 막고 있다.",
-   "orig": "US defense bills keep Korea in play for Navy shipbuilding"
+   "orig": "US defense bills keep Korea in play for Navy shipbuilding",
+   "related": [
+    {
+     "title": "美, 대통령 해외 군함 발주권 유지…K조선 ‘마스가’ 업고 수주 청신호",
+     "source": "서울신문",
+     "url": "https://seoul.co.kr/news/international/2026/12/11/20261211008006"
+    }
+   ]
   },
   {
    "id": "c4222aa0f7d35f28",
@@ -926,7 +943,14 @@
    "source": "핀포인트뉴스",
    "title": "전기연구원, 방산기업·군과 국방 전기기술 공동 R&D 과제 발굴",
    "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=513293",
-   "summary": "한국전기연구원이 10~11일 부산에서 제3회 국방기술 발전 세미나를 열었다. 국방부·방사청·ADD와 HD한국조선해양·한화시스템·한화에어로스페이스·KAI·LIG D&A 등 150여 명이 참석했다."
+   "summary": "한국전기연구원이 10~11일 부산에서 제3회 국방기술 발전 세미나를 열었다. 국방부·방사청·ADD와 HD한국조선해양·한화시스템·한화에어로스페이스·KAI·LIG D&A 등 150여 명이 참석했다.",
+   "related": [
+    {
+     "title": "한국전기연구원, 국방기술 발전 세미나 개최…K-방산 전기화 협력 모색",
+     "source": "네이트 뉴스",
+     "url": "https://m.news.nate.com/view/20261212n03084"
+    }
+   ]
   },
   {
    "id": "59eb1723edcff0fc",
@@ -1045,6 +1069,83 @@
    "url": "https://splash247.com/drydel-breaks-into-boxships-with-hengli-newbuild-deal/",
    "summary": "벌커 선사 DryDel이 헝리조선에 3,200TEU 피더 컨테이너선 2척(옵션 2척)을 발주했다. 인도는 2029년이고 금액은 공개되지 않았다.",
    "orig": "DryDel breaks into boxships with Hengli newbuild deal"
+  },
+  {
+   "cat": "kr",
+   "date": "2026-12-11",
+   "source": "글로벌이코노믹",
+   "title": "아제르바이잔 방산장관 방한…KAI·현대로템·한화에어로 등 11개사와 공동생산 논의",
+   "url": "https://www.g-enews.com/article/World/2026/12/202612110941508601fbbec65dfb_1",
+   "summary": "무스타파예프 방위산업부 장관 대표단이 K-DEX 2026 참석차 방한해 국내 방산·무역 기업 11곳 경영진을 만났다. 계약이나 MOU, 금액은 공개되지 않았다.",
+   "id": "8151c3521c76095a"
+  },
+  {
+   "cat": "kr",
+   "date": "2026-12-10",
+   "source": "Korea JoongAng Daily",
+   "title": "EU, 한국의 SAFE 방산 대출 프로그램 참여 협상 아직 개시 안 해",
+   "url": "https://www.koreajoongangdaily.com/business/are-eu-procurement-rules-and-seouls-spat-with-kyiv-frustrating-koreas-european-arms-push/13015408",
+   "orig": "Are EU procurement rules and Seoul's spat with Kyiv frustrating Korea's European arms push?",
+   "summary": "한국은 2025년 9월 1,500억유로 규모 SAFE 참여를 신청했지만 EU는 협상을 열지 않았다. 10월 주우크라이나 대사 소환도 변수로 거론되나 영향에 대한 시각은 엇갈린다.",
+   "id": "1b44350826290938"
+  },
+  {
+   "cat": "corp",
+   "tag": "hanwha",
+   "date": "2026-12-10",
+   "source": "IBTimes Australia",
+   "title": "오스탈 주가 3% 하락…한화의 오스탈USA 구속력 있는 인수 제안 대기",
+   "url": "https://www.ibtimes.com.au/austal-shares-fall-hanwha-us-business-bid-1880227",
+   "orig": "Austal Shares Fall 3% as Shipbuilder Awaits Hanwha's Formal Offer for US Business After Extended Due Diligence",
+   "summary": "오스탈 주가가 10일 A$4.43로 3.28% 내렸다. 한화가 8월 낸 예비 제안은 10.5억~12억달러의 비구속적 조건이며, 실사 연장 후 확정 제안을 기다리는 상황이다.",
+   "id": "a99d2bf2eaadad8d"
+  },
+  {
+   "cat": "intl",
+   "date": "2026-12-11",
+   "source": "APA",
+   "title": "영국, BAE와 타이푼 전투기 10년 정비 38.5억파운드 계약",
+   "url": "https://en.apa.az/europe/uk-signs-ps385-billion-contract-with-bae-to-maintain-typhoons-541553",
+   "orig": "UK signs £3.85 billion contract with BAE to maintain Typhoons",
+   "summary": "영국 공군이 기존 10년 계약을 대체하는 타이푼 정비 계약을 BAE와 맺었다. 약 50억달러 규모이며 영국 내 숙련 일자리 1,200개 유지 효과를 내세웠다.",
+   "related": [
+    {
+     "title": "BAE Lands $5 Billion Contract to Support UK Typhoon Fighters",
+     "source": "Bloomberg",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-11/bae-lands-3-85-billion-contract-to-support-uk-typhoon-fighters"
+    }
+   ],
+   "id": "ac6576dacd3798e6"
+  },
+  {
+   "cat": "intl",
+   "date": "2026-12-11",
+   "source": "Investing.com",
+   "title": "지멘스에너지 주가 하락…연차보고서에 가스터빈 생산 슬롯 예약 만료 기재",
+   "url": "https://de.investing.com/news/stock-market-news/siemensenergyaktie-ein-freier-turbinenslot-schickt-die-aktie-ins-minus-3808272",
+   "orig": "Siemens-Energy-Aktie: Ein freier Turbinen-Slot schickt die Aktie ins Minus",
+   "summary": "연차보고서에 만료된 가스터빈 생산 슬롯 예약이 드러나 10일 종가 125.34유로(-2.61%), 11일 오전 120.87유로까지 밀렸다. JP모건은 슬롯이 재배정될 것이라며 반응이 과하다고 봤다.",
+   "id": "0b1dcfd20b85fffe"
+  },
+  {
+   "cat": "intl",
+   "date": "2026-12-10",
+   "source": "Maritime Executive",
+   "title": "미 의회, 2027회계연도 해군 함정 조달에 약 600억달러 배정 추진",
+   "url": "https://maritime-executive.com/article/congress-set-to-make-60b-investment-in-navy-shipbuilding",
+   "orig": "Congress On Track for $60 Billion Investment in Navy Shipbuilding",
+   "summary": "평년의 약 두 배 규모로, 콜롬비아급 SSBN 102억달러, 버지니아급 2척 84억달러, 구축함 2척 48억달러가 포함됐다. 무인함 사업은 예산을 받지 못했다.",
+   "id": "79f0a3189137d937"
+  },
+  {
+   "cat": "corp",
+   "tag": "krco",
+   "date": "2026-12-11",
+   "source": "잡포스트",
+   "title": "HD현대일렉트릭 주가 3% 하락…51만7천원",
+   "url": "https://www.job-post.co.kr/news/articleView.html?idxno=244722",
+   "summary": "11일 오후 2시26분 기준 전일보다 1만6천원 내렸다. 3분기 영업이익은 2,845억원, 배전기기·신사업 매출은 전년 동기 대비 85.8% 늘었다.",
+   "id": "c7770208ba922447"
   }
  ],
  "fin": {
