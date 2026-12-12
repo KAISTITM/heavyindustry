@@ -18,7 +18,7 @@
    PICTURE: 강철색 하늘 아래 골리앗 크레인, 건조 중인 선체, 용접 불꽃
    COLOUR and TYPE: 흰 바탕·쿨그레이 면, 강철 남색 주색, 용접 주황 강조 / Pretendard
    LAYOUT: 520px 앱 셸 가운데 정렬, 하단 고정 탭 */
-:root{color-scheme:light dark;--bg:light-dark(#f3f5f8,#0d1117);--card:light-dark(#fff,#171d26);--ink:light-dark(#121a26,#e8edf4);--sub:light-dark(#646e7b,#9aa5b3);--line:light-dark(#e4e8ee,#27303c);--pri:light-dark(#1d4f80,#79b4ee);--pri-bg:light-dark(#e6eef7,#16283d);--spark:light-dark(#c2560a,#ff9a4a);--spark-bg:light-dark(#fff0e4,#3a2410);--s-ship:light-dark(#257de0,#338ced);--s-def:light-dark(#f47230,#e76624);--s-pow:light-dark(#00b894,#00a888);--s-eng:light-dark(#f2a600,#d28e05);--up:#e5484d;--dn:#2f6fe4;--shadow:light-dark(0 1px 2px rgba(17,24,39,.04),0 0 0 transparent),light-dark(0 2px 10px rgba(17,24,39,.06),0 0 0 transparent)}
+:root{color-scheme:light dark;--bg:light-dark(#f3f5f8,#0d1117);--card:light-dark(#fff,#171d26);--ink:light-dark(#121a26,#e8edf4);--sub:light-dark(#646e7b,#9aa5b3);--line:light-dark(#e4e8ee,#27303c);--pri:light-dark(#1d4f80,#79b4ee);--pri-bg:light-dark(#e6eef7,#16283d);--spark:light-dark(#c2560a,#ff9a4a);--spark-bg:light-dark(#fff0e4,#3a2410);--s-ship:light-dark(#257de0,#338ced);--s-def:light-dark(#f47230,#e76624);--s-pow:light-dark(#00b894,#00a888);--s-eng:light-dark(#f2a600,#d28e05);--s-cme:light-dark(#8b5cf6,#a284f5);--up:#e5484d;--dn:#2f6fe4;--shadow:light-dark(0 1px 2px rgba(17,24,39,.04),0 0 0 transparent),light-dark(0 2px 10px rgba(17,24,39,.06),0 0 0 transparent)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0;-webkit-tap-highlight-color:transparent}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Pretendard,"Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;overflow-x:clip}
@@ -82,7 +82,7 @@ main{padding:4px 18px 0}
   <div class="stats">
    <button class="stat" data-go="news"><b id="st-new">0</b><span>최근 7일 소식</span></button>
    <button class="stat" data-go="profit"><b id="st-op">–</b><span id="st-opl">3Q 영업익 1위</span></button>
-   <button class="stat" data-go="backlog"><b id="st-bl">–</b><span>13사 수주잔고</span></button>
+   <button class="stat" data-go="backlog"><b id="st-bl">–</b><span id="st-bll">수주잔고 합계</span></button>
   </div>
  </div>
  <div id="home"></div>
@@ -150,6 +150,12 @@ main{padding:4px 18px 0}
 .seg button{flex:1;border:0;background:none;border-radius:9px;min-height:40px;font-size:14px;font-weight:650;color:var(--sub);cursor:pointer}
 .seg button[aria-pressed=true]{background:var(--pri);color:light-dark(#fff,#0d1117)}
 .tip{font-size:12.5px;color:var(--sub);margin:8px 4px 0}
+.gh{display:flex;align-items:center;gap:7px;padding:14px 16px 6px;font-weight:750;font-size:15px;border-top:1px solid var(--line)}.gh:first-child{border-top:0}.gh i{width:10px;height:10px;border-radius:3px}.gh small{font-weight:500;color:var(--sub);font-size:12px}
+.qrow{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;align-items:center;padding:10px 16px}
+.qrow b{font-weight:650;font-size:15px}.hwt{font-size:11.5px;font-weight:700;color:var(--spark)}
+.qrow div>span{display:block;font-size:12.5px;line-height:1.45}
+.qrow .inst{color:var(--pri)}.qrow .fin{color:var(--ink)}.qrow .fin i,.qrow .blx i{font-style:normal;color:var(--sub)}.qrow .blx{font-weight:600}
+.qv{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}.qv b{display:block;font-size:15px}.qv span{font-size:13px;font-weight:700}
 </style>
 <section class="view" id="v-profit">
  <div class="sh" style="margin-top:6px"><h2>영업이익 비교 · 3Q26</h2></div>
@@ -205,7 +211,7 @@ const VIEWS={news:{t:'중공업 소식',chips:[['all','전체'],['kr','국내'],
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const safe=u=>/^https?:\/\//.test(String(u||''))?esc(u):'#';
 const $=id=>document.getElementById(id);
-let items=[],fin=null,mkt=null,sm='mcap',ssec='all',updatedAt='',view='home',sub={news:'all',sched:'sched'},pm='op',psec='all',bsec='all',open=null;
+let items=[],fin=null,mkt=null,sm='info',ssec='all',updatedAt='',view='home',sub={news:'all',sched:'sched'},pm='op',psec='all',bsec='all',open=null;
 const WD='일월화수목금토';
 const today=()=>{const n=new Date();return new Date(n.getFullYear(),n.getMonth(),n.getDate())};
 function dday(s){const m=/^(\d{4})-(\d{2})-(\d{2})/.exec(s||'');if(!m)return null;return Math.round((new Date(+m[1],m[2]-1,+m[3])-today())/864e5)}
@@ -260,15 +266,29 @@ function renderProfit(){
 }
 function renderBacklog(){
  if(!fin){$('bbars').innerHTML='<div class="empty">데이터를 불러오는 중입니다.</div>';return}
- secChips('bchips',bsec,'data-bs');const l=pick(bsec);
+ secChips('bchips',bsec,'data-bs');const l=pick(bsec).filter(c=>c.bl!=null);
  $('bleg').innerHTML=legend(l);$('bbars').innerHTML=bars(l,'bl');
 }
-const SM={mcap:['시가총액',c=>c.q.mcap],chg:['오늘 등락',c=>c.q.chg],dd:['52주 고점比',c=>(c.q.p/c.q.hi-1)*100],mult:['시총÷영업익',c=>c.q.mcap*1e4/(c.op*4)]};
+const SM={info:['기업',c=>c.q?c.q.mcap:0],mcap:['시총',c=>c.q.mcap],chg:['등락',c=>c.q.chg],dd:['고점 대비',c=>(c.q.p/c.q.hi-1)*100],mult:['이익 배수',c=>c.q.mcap*1e4/(c.op*4)]};
 function renderStock(){
  if(!fin||!mkt){$('sbars').innerHTML='<div class="empty">시세 데이터가 아직 없습니다.</div>';return}
  $('sm').innerHTML=Object.entries(SM).map(([k,v])=>`<button data-sm="${k}" aria-pressed="${k===sm}">${v[0]}</button>`).join('');
  secChips('schips',ssec,'data-ss');
- const l=pick(ssec).filter(c=>c.q),S=SEC(),f=SM[sm][1];
+ const S=SEC(),f=SM[sm][1];
+ if(sm==='info'){const all=pick(ssec);$('sleg').innerHTML='';
+  $('sdesc').innerHTML='업종별로 시가총액 순입니다. 회사마다 <b>최근 4분기 매출·영업이익률·주주환원율</b>과 <b>기관·대주주 지분</b>, 수주잔고를 함께 보여 줍니다.';
+  const H=mkt.holders&&mkt.holders.map||{},F=mkt.fin&&mkt.fin.map||{};
+  const won2=v=>v>=1e12?nf(v/1e12,1)+'조원':nf(Math.round(v/1e8))+'억원';
+  $('sbars').innerHTML=fin.sectors.filter(s=>all.some(c=>c.s===s.k)).map(sec=>{const rs=all.filter(c=>c.s===sec.k).sort((a,b)=>(b.q?b.q.mcap:0)-(a.q?a.q.mcap:0));
+   return `<div class="gh"><i style="background:var(--s-${sec.k})"></i>${esc(sec.t)}<small>${rs.length}개사</small></div>`+rs.map(c=>{const h=H[c.c],fm=F[c.c];
+    const ft=fm?`<span class="fin">매출 ${won2(fm.rev_ttm)} · 영업이익률 ${fm.opm_ttm!=null?nf(fm.opm_ttm,1)+'%':'–'} · 주주환원율 ${fm.sr_ratio!=null?nf(fm.sr_ratio,0)+'%':esc(fm.sr_note||'–')}${fm.tag?` <i>(${esc(fm.tag)})</i>`:''}</span>`:`<span class="fin"><i>3Q 매출 ${won(c.rev)} · 영업이익률 ${nf(c.opm,1)}% (최근 4분기 집계 준비 중)</i></span>`;
+    const it=h?`<span class="inst">기관 ${nf(h.inst,1)}% · 유통주식 중 ${nf(h.flt,0)}% · 대주주 ${nf(h.ins,0)}%</span>`:'';
+    const bt=c.bl!=null?`<span class="blx">수주잔고 ${esc(c.blv)} <i>${esc(c.blNote||'')}</i></span>`:'';
+    const qv=c.q?`<b>${nf(c.q.mcap,1)}조</b><span class="${c.q.chg>=0?'up':'dn'}">${c.q.chg>=0?'▲':'▼'}${nf(Math.abs(c.q.chg),2)}%</span>`:'<span style="color:var(--sub)">시세 대기</span>';
+    return `<a class="qrow" href="https://finance.naver.com/item/main.naver?code=${esc(c.c)}" target="_blank" rel="noopener"><div><b>${esc(c.n)}</b>${c.hw?' <small class="hwt">한화</small>':''}${it}${ft}${bt}</div><div class="qv">${qv}</div></a>`}).join('')}).join('');
+  $('snote').textContent=`매출·영업이익률은 ${mkt.fin?mkt.fin.basis:'최근 4분기'} 합산. 주주환원율 = (배당 + 자사주 매입) ÷ 순이익. 기관·대주주 지분은 ${mkt.holders?mkt.holders.src+' ('+mkt.holders.asOf+' 확인)':'Yahoo Finance'} 기준으로 국내 공시와 다를 수 있어요. '유통주식 중'은 대주주 지분을 뺀 주식 가운데 기관 몫이에요.`;
+  return}
+ const l=pick(ssec).filter(c=>c.q);
  $('sleg').innerHTML=legend(l);
  const a=[...l].sort((x,y)=>sm==='mult'?f(x)-f(y):f(y)-f(x)),mx=Math.max(...a.map(c=>Math.abs(f(c))),1);
  const desc={mcap:'시가총액 순입니다.',chg:'오늘 장중 등락률입니다.',dd:'52주 최고가에서 얼마나 내려와 있는지 보여 줍니다.',mult:'시가총액을 <b>3분기 영업이익×4</b>(연환산)로 나눈 배수로, 낮을수록 이익 대비 싸게 거래된다는 뜻입니다.'};
@@ -304,7 +324,7 @@ function renderList(){
 }
 function stats(){
  $('st-new').textContent=items.filter(x=>isNews(x)&&dday(x.date)>=-7).length;
- if(fin){const c=cos(),t=c.sort((a,b)=>b.op-a.op)[0];$('st-op').textContent=nf(t.op/10000,2)+'조';$('st-opl').textContent='3Q 영업익 1위 '+t.n.replace('HD한국조선해양','HD한국조선');$('st-bl').textContent=nf(Math.round(fin.cos.reduce((s,c)=>s+c.bl,0)))+'조'}
+ if(fin){const c=cos(),t=c.sort((a,b)=>b.op-a.op)[0];$('st-op').textContent=nf(t.op/10000,2)+'조';$('st-opl').textContent='3Q 영업익 1위 '+t.n.replace('HD한국조선해양','HD한국조선');{const b=fin.cos.filter(c=>c.bl!=null);$('st-bl').textContent=nf(Math.round(b.reduce((s,c)=>s+c.bl,0)))+'조';$('st-bll').textContent=b.length+'사 수주잔고'}}
  const m=/^(\d{4})-(\d{2})-(\d{2})T(\d{2}):(\d{2})/.exec(updatedAt);if(m)$('upd').textContent=`${+m[2]}월 ${+m[3]}일 ${m[4]}:${m[5]} 기준 · 실적 ${fin?fin.period:''}`;
 }
 const NAMES=['home','news','profit','backlog','stock','sched'];

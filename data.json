@@ -875,6 +875,10 @@
    {
     "k": "eng",
     "t": "엔진"
+   },
+   {
+    "k": "cme",
+    "t": "중장비"
    }
   ],
   "sums": [
@@ -1104,6 +1108,34 @@
     "blNote": "엔진 부문 · 증권사 추정",
     "blSrc": "이투데이",
     "blUrl": "https://www.etoday.co.kr/news/view/2643279"
+   },
+   {
+    "n": "HD건설기계",
+    "c": "267270",
+    "s": "cme",
+    "rev": 20915,
+    "op": 1577,
+    "yoy": 23.9,
+    "cum": 5973,
+    "src": "글로벌이코노믹",
+    "url": "https://www.g-enews.com/article/Industry/2026/10/20261026152244456124debea800_1",
+    "bl": null,
+    "blv": "",
+    "blNote": "건설기계는 수주잔고 미공시 · 증가율은 HD현대인프라코어 합병 전 합산 대비"
+   },
+   {
+    "n": "두산밥캣",
+    "c": "241560",
+    "s": "cme",
+    "rev": 24635,
+    "op": 1674,
+    "yoy": 25.3,
+    "cum": 6661,
+    "src": "CEO스코어데일리",
+    "url": "https://m.ceoscoredaily.com/page/view/2026102916511759992",
+    "bl": null,
+    "blv": "",
+    "blNote": "수주잔고 미공시"
    }
   ]
  },
@@ -1201,6 +1233,98 @@
     "mcap": 1.299,
     "lo": 29450.0,
     "hi": 118200.0
+   }
+  },
+  "holders": {
+   "asOf": "2026-12-12",
+   "src": "Yahoo Finance Major Holders",
+   "map": {
+    "298040": {
+     "ins": 43.99,
+     "inst": 32.25,
+     "flt": 57.59,
+     "n": 275
+    },
+    "267260": {
+     "ins": 37.14,
+     "inst": 36.72,
+     "flt": 58.41,
+     "n": 356
+    },
+    "010120": {
+     "ins": 48.53,
+     "inst": 25.9,
+     "flt": 50.33,
+     "n": 253
+    },
+    "034020": {
+     "ins": 30.89,
+     "inst": 24.8,
+     "flt": 35.88,
+     "n": 274
+    },
+    "009540": {
+     "ins": 36.68,
+     "inst": 29.39,
+     "flt": 46.42,
+     "n": 300
+    }
+   }
+  },
+  "fin": {
+   "asOf": "2026-12-12",
+   "basis": "최근 4분기 합산(4Q25~3Q26)",
+   "map": {
+    "298040": {
+     "cur": "KRW",
+     "rev_ttm": 6528777000000,
+     "opm_ttm": 13.15,
+     "sr_ratio": 10.7,
+     "sr_note": null,
+     "tag": "",
+     "src": "stockanalysis.com TTM(4Q25~3Q26) 손익계산서·현금흐름표",
+     "url": "https://stockanalysis.com/quote/krx/298040/financials/?p=trailing"
+    },
+    "267260": {
+     "cur": "KRW",
+     "rev_ttm": 4521355000000,
+     "opm_ttm": 25.45,
+     "sr_ratio": 33.3,
+     "sr_note": null,
+     "tag": "",
+     "src": "stockanalysis.com TTM(4Q25~3Q26) 손익계산서·현금흐름표",
+     "url": "https://stockanalysis.com/quote/krx/267260/financials/?p=trailing"
+    },
+    "010120": {
+     "cur": "KRW",
+     "rev_ttm": 6355716000000,
+     "opm_ttm": 10.5,
+     "sr_ratio": 20.0,
+     "sr_note": null,
+     "tag": "",
+     "src": "stockanalysis.com TTM(4Q25~3Q26) 손익계산서·현금흐름표",
+     "url": "https://stockanalysis.com/quote/krx/010120/financials/?p=trailing"
+    },
+    "034020": {
+     "cur": "KRW",
+     "rev_ttm": 18295287000000,
+     "opm_ttm": 5.29,
+     "sr_ratio": 111.1,
+     "sr_note": null,
+     "tag": "연결·자회사 몫 포함",
+     "src": "stockanalysis.com TTM(4Q25~3Q26) 손익계산서·현금흐름표",
+     "url": "https://stockanalysis.com/quote/krx/034020/financials/?p=trailing"
+    },
+    "009540": {
+     "cur": "KRW",
+     "rev_ttm": 33505768000000,
+     "opm_ttm": 16.37,
+     "sr_ratio": 42.2,
+     "sr_note": null,
+     "tag": "연결·자회사 몫 포함",
+     "src": "stockanalysis.com TTM(4Q25~3Q26)",
+     "url": "https://stockanalysis.com/quote/krx/009540/financials/?p=trailing"
+    }
    }
   }
  }
