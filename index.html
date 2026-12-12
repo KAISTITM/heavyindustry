@@ -278,10 +278,10 @@ function renderStock(){
  if(sm==='info'){const all=pick(ssec);$('sleg').innerHTML='';
   $('sdesc').innerHTML='업종별로 시가총액 순입니다. 회사마다 <b>최근 4분기 매출·영업이익률·주주환원율</b>과 <b>기관·대주주 지분</b>, 수주잔고를 함께 보여 줍니다.';
   const H=mkt.holders&&mkt.holders.map||{},F=mkt.fin&&mkt.fin.map||{};
-  const won2=v=>v>=1e12?nf(v/1e12,1)+'조원':nf(Math.round(v/1e8))+'억원';
+  const won2=(v,cur)=>cur&&cur!=='KRW'?nf(Math.round(v/1e8))+'억 달러':v>=1e12?nf(v/1e12,1)+'조원':nf(Math.round(v/1e8))+'억원';
   $('sbars').innerHTML=fin.sectors.filter(s=>all.some(c=>c.s===s.k)).map(sec=>{const rs=all.filter(c=>c.s===sec.k).sort((a,b)=>(b.q?b.q.mcap:0)-(a.q?a.q.mcap:0));
    return `<div class="gh"><i style="background:var(--s-${sec.k})"></i>${esc(sec.t)}<small>${rs.length}개사</small></div>`+rs.map(c=>{const h=H[c.c],fm=F[c.c];
-    const ft=fm?`<span class="fin">매출 ${won2(fm.rev_ttm)} · 영업이익률 ${fm.opm_ttm!=null?nf(fm.opm_ttm,1)+'%':'–'} · 주주환원율 ${fm.sr_ratio!=null?nf(fm.sr_ratio,0)+'%':esc(fm.sr_note||'–')}${fm.tag?` <i>(${esc(fm.tag)})</i>`:''}</span>`:`<span class="fin"><i>3Q 매출 ${won(c.rev)} · 영업이익률 ${nf(c.opm,1)}% (최근 4분기 집계 준비 중)</i></span>`;
+    const ft=fm?`<span class="fin">매출 ${won2(fm.rev_ttm,fm.cur)} · 영업이익률 ${fm.opm_ttm!=null?nf(fm.opm_ttm,1)+'%':'–'} · 주주환원율 ${fm.sr_ratio!=null?nf(fm.sr_ratio,0)+'%':esc(fm.sr_note||'–')}${fm.tag?` <i>(${esc(fm.tag)})</i>`:''}</span>`:`<span class="fin"><i>3Q 매출 ${won(c.rev)} · 영업이익률 ${nf(c.opm,1)}% (최근 4분기 집계 준비 중)</i></span>`;
     const it=h?`<span class="inst">기관 ${nf(h.inst,1)}% · 유통주식 중 ${nf(h.flt,0)}% · 대주주 ${nf(h.ins,0)}%</span>`:'';
     const bt=c.bl!=null?`<span class="blx">수주잔고 ${esc(c.blv)} <i>${esc(c.blNote||'')}</i></span>`:'';
     const qv=c.q?`<b>${nf(c.q.mcap,1)}조</b><span class="${c.q.chg>=0?'up':'dn'}">${c.q.chg>=0?'▲':'▼'}${nf(Math.abs(c.q.chg),2)}%</span>`:'<span style="color:var(--sub)">시세 대기</span>';
