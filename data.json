@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-12T16:30+09:00",
+ "updatedAt": "2026-12-12T16:32+09:00",
  "items": [
   {
    "id": "n01",
@@ -533,6 +533,11 @@
      "title": "신형 무기 7종 꺼내든 한화에어로 … 세계 10여국서 러브콜",
      "source": "뉴데일리",
      "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/10/2026121050319.html"
+    },
+    {
+     "title": "K-DEX 2026: Hanwha rolls out seven new armoured vehicle prototypes",
+     "source": "Asian Military Review",
+     "url": "https://asianmilitaryreview.com/2026/12/k-dex-2026-hanwha-rolls-out-seven-new-armoured-vehicle-prototypes-foc"
     }
    ]
   },
@@ -982,6 +987,64 @@
    "url": "https://breakingdefense.com/2026/12/army-awards-carnegie-robotics-606m-to-develop-autonomous-logistics-vehicles/",
    "summary": "미 육군이 PLS A2 물류트럭 등에 장착하는 자율주행 키트(ATV-S) 생산 계약을 약 6억570만달러에 맺었다. 계약 기간은 2036년 말까지다.",
    "orig": "Army awards Carnegie Robotics $606M to develop autonomous logistics vehicles"
+  },
+  {
+   "id": "6f0fa526922cbb22",
+   "cat": "corp",
+   "date": "2026-12-12",
+   "source": "더구루",
+   "title": "LIG D&A 함대공미사일 해궁, 말레이시아 첫 수출 이어 2차 양산 3,508억원",
+   "url": "https://www.theguru.co.kr/news/article.html?no=110976",
+   "summary": "ADD 주도로 LIG D&A가 개발한 국산화율 99%의 해궁은 2018년 체계개발을 마쳤다. 2026년 4월 말레이시아와 9,400만달러(약 1,400억원) 첫 수출 계약을 맺었고, 2차 양산 계약 규모는 3,508억원이다.",
+   "tag": "krco"
+  },
+  {
+   "id": "13b180fe25b928ad",
+   "cat": "kr",
+   "date": "2026-12-07",
+   "source": "Shipping Herald",
+   "title": "조선 3사 주주환원 엇갈려…삼성중공업 자사주 9,703억원 전량 소각",
+   "url": "https://www.shippingherald.com/korean-shipbuilders-diverge-on-shareholder-returns/",
+   "summary": "삼성중공업은 누적결손금 9,517억원으로 배당 대신 자사주 2,596만주(장부가 9,703억원)를 14일 소각한다. HD현대중공업은 8월 6,390억원을 배당했고 순이익 30% 이상 배당이 목표이며, 한화오션은 2014년 이후 배당 중단 상태다."
+  },
+  {
+   "id": "b789aacb78eebd65",
+   "cat": "kr",
+   "date": "2026-11-26",
+   "source": "머니투데이(서플)",
+   "title": "조선 지수 연초 대비 52% 하락…방산·원전 ETF도 약세",
+   "url": "https://supple.kr/news/cmwx9vf8et8sekwp8sljz84lp",
+   "summary": "KRX 조선 TOP10 지수가 연초 대비 51.75%, K-AI 방산 TOP5+ 지수가 28.89% 떨어졌고 원전 ETF는 최근 6개월 57~61% 하락했다. 대형 계약 지연과 원화 강세에 따른 외화 손실이 원인으로 꼽혔다."
+  },
+  {
+   "id": "d37ad2d920b846a3",
+   "cat": "corp",
+   "date": "2026-12-08",
+   "source": "Businesskorea",
+   "title": "HD현대중공업, 블룸버그 비즈니스위크 2027 주목할 50대 기업 선정",
+   "url": "https://businesskorea.co.kr/news/articleView.html?idxno=283153",
+   "summary": "한국 기업이자 조선사로는 유일하게 선정됐다. LNG운반선 수요와 엔진 자체 생산에 따른 원가 절감이 평가 요인으로 꼽혔다.",
+   "tag": "krco"
+  },
+  {
+   "id": "05de813263561192",
+   "cat": "intl",
+   "date": "2026-12-01",
+   "source": "Splash247",
+   "title": "대만 양밍, 2만4천TEU급 LNG 이중연료 컨테이너선 6척 발주 승인…13일 입찰 마감",
+   "url": "https://splash247.com/yang-ming-sets-sights-on-24000-teu-club/",
+   "summary": "양밍 이사회가 2만4천TEU급 6척 발주를 승인했고 입찰은 12월 13일 마감한다. 시장 추정 금액은 약 14억달러이며 후보 조선소는 공개되지 않았다.",
+   "orig": "Yang Ming sets sights on 24,000 teu club"
+  },
+  {
+   "id": "4f167c907378baf8",
+   "cat": "intl",
+   "date": "2026-12-09",
+   "source": "Splash247",
+   "title": "그리스 드라이델, 中 헝리조선에 3,200TEU 피더선 2척 발주",
+   "url": "https://splash247.com/drydel-breaks-into-boxships-with-hengli-newbuild-deal/",
+   "summary": "벌커 선사 DryDel이 헝리조선에 3,200TEU 피더 컨테이너선 2척(옵션 2척)을 발주했다. 인도는 2029년이고 금액은 공개되지 않았다.",
+   "orig": "DryDel breaks into boxships with Hengli newbuild deal"
   }
  ],
  "fin": {
