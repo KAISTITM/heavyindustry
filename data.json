@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-14T06:55+09:00",
+ "updatedAt": "2026-12-15T06:56+09:00",
  "items": [
   {
    "id": "n01",
@@ -1251,6 +1251,141 @@
    "title": "지멘스에너지 주가 주간 5.7% 하락…번스타인 목표가 210→180유로",
    "summary": "AI 인프라 자금 조달 우려와 미 금리 부담으로 주가가 122유로대까지 내렸다. 번스타인은 목표가를 낮췄고 JP모건은 250유로를 유지하며 만료된 가스터빈 슬롯이 재배정될 것으로 봤다.",
    "id": "6359e102e208eae8"
+  },
+  {
+   "cat": "corp",
+   "tag": "krco",
+   "date": "2026-12-14",
+   "source": "이투데이",
+   "url": "https://etoday.co.kr/news/view/2660571",
+   "title": "이재명 대통령 16~17일 페루 방문…HD현대중 잠수함 LOI·현대로템 K2 54대 후속계약 추진",
+   "summary": "HD현대중공업은 페루 국영조선소 SIMA와 최대 약 2조원 규모 잠수함 의향서를, 현대로템은 2025년 12월 기본계약에 따른 K2 54대·K808 141대 후속계약을 추진한다. HD현대중공업의 올해 누적 수주는 약 211억달러로 연간 목표 204억달러를 넘겼다.",
+   "related": [
+    {
+     "title": "이번엔 페루·그리스… K잠수함, 수출 항로 열리나",
+     "source": "서울신문",
+     "url": "https://www.seoul.co.kr/news/economy/industry/2026/12/15/20261215032002"
+    },
+    {
+     "title": "\"한국·페루 방산 협력 물꼬 트이나\"···李 대통령, 페루와 정상회담 예정",
+     "source": "서울파이낸스",
+     "url": "https://www.seoulfn.com/news/articleView.html?idxno=645589"
+    }
+   ],
+   "id": "0666bcea125e9824"
+  },
+  {
+   "cat": "corp",
+   "tag": "hanwha",
+   "date": "2026-12-15",
+   "source": "한국신용신문",
+   "url": "https://www.creditnews.kr/news/articleView.html?idxno=33789",
+   "title": "한화오션, 美 플리트 뉴클리어와 부유식 SMR 바지 건조 MOU…2032년 100MW 실증 목표",
+   "summary": "한화오션이 미국 캘리포니아 스타트업 플리트 뉴클리어와 조선소에서 부유식 소형원전 바지를 건조하는 협약을 맺었다. 2032년 가동 목표의 100MW 미국 실증 플랜트를 시작으로, 이후 500MW 상업용 모듈과 연 40기(약 20GW) 양산 체계를 구상한다.",
+   "related": [
+    {
+     "title": "Fleet Nuclear, Hanwha Ocean Chart Course for Shipyard-Built Nuclear Barges",
+     "source": "MarineLink",
+     "url": "https://www.marinelink.com/news/fleet-nuclear-hanwha-ocean-chart-course-545040?_fcb=1797279568"
+    }
+   ],
+   "id": "ccd85e1aa5706def"
+  },
+  {
+   "cat": "intl",
+   "date": "2026-12-14",
+   "source": "Splash247",
+   "url": "https://splash247.com/grimaldis-car-carrier-spending-spree-hits-1-2bn/",
+   "orig": "Grimaldi's car carrier spending spree hits $1.2bn",
+   "title": "그리말디, 中 초상국진링 웨이하이에 9,800CEU PCTC 5척 약 6억달러 발주",
+   "summary": "이탈리아 그리말디 그룹이 중국 초상국진링조선(웨이하이)에 9,800CEU급 자동차운반선 5척을 약 6억달러에 발주했다. 인도는 2030~2031년이며, 이번 건으로 그리말디의 최근 자동차선 발주액은 12억달러 수준이 됐다.",
+   "id": "5fcfd472c90c31f0"
+  },
+  {
+   "cat": "intl",
+   "date": "2026-12-12",
+   "source": "The Defense Post",
+   "url": "https://thedefensepost.com/2026/12/12/bae-to-supply-f-16-friend-or-foe-gear-in-deal-worth-up-to-421m/",
+   "orig": "BAE to Supply F-16 Friend-or-Foe Gear in Deal Worth Up to $421M",
+   "title": "미 공군, BAE와 F-16 피아식별장비 최대 4.21억달러 계약",
+   "summary": "미 공군이 BAE시스템즈에 F-16 블록40/42용 차세대 피아식별(IFF) 장비와 수리·지원을 맡기는 최대 4.21억달러 규모 수의계약을 줬다. 계약 시 2,250만달러가 배정됐고 작업은 2037년 12월까지 뉴욕 그린론에서 이뤄진다.",
+   "id": "c64db61586927cb6"
+  },
+  {
+   "cat": "intl",
+   "date": "2026-12-14",
+   "source": "World Nuclear News",
+   "url": "https://www.world-nuclear-news.org/articles/second-reactor-at-chinas-sanao-connected-to-grid",
+   "orig": "Second reactor at China's San'ao plant connected to grid",
+   "title": "中 저장성 싼아오 원전 2호기(화룽1호) 계통 연결",
+   "summary": "중국 저장성 싼아오 원전 2호기(화룽1호, HPR1000)가 12월 13일 처음 전력망에 연결됐다. 2027년 상업운전에 들어가 연간 90억kWh 이상을 생산할 예정이다.",
+   "id": "d93aca3a9008e39f"
+  },
+  {
+   "cat": "intl",
+   "date": "2026-12-14",
+   "source": "The Defense Post",
+   "url": "https://thedefensepost.com/2026/12/14/brazil-groundwork-air-defenses/",
+   "orig": "Brazil Lays Groundwork to Buy Air Defenses Against Jets, Missiles, Drones",
+   "title": "브라질, 중·장거리 방공 12개 포대 도입 계획 승인…천궁-II 진출 기회",
+   "summary": "브라질 국방부가 육·해·공군용 중거리(사거리 40km) 6개, 장거리(120km 이상) 6개 포대와 지휘통제 2개 포대 도입 계획을 승인했다. 다음 단계에서 기술·산업 요건을 정하며, 국내 언론은 천궁-II와 MBDA EMADS의 경쟁 가능성을 거론했다.",
+   "related": [
+    {
+     "title": "천궁-II 남미 수출길 열리나...브라질, 12대 대공 포대 도입 사업 착수",
+     "source": "더구루",
+     "url": "https://www.theguru.co.kr/news/article.html?no=110948"
+    }
+   ],
+   "id": "d4adfdb65caac506"
+  },
+  {
+   "cat": "intl",
+   "date": "2026-12-13",
+   "source": "글로벌이코노믹",
+   "url": "https://www.g-enews.com/article/World/2026/12/20261212225037790c8c1c064d_1",
+   "title": "中 변압기 수출 급증…日 전력업계, 조달처 다변화·자국 생산 지원 나서",
+   "summary": "AI 데이터센터·재생에너지 수요로 변압기 공급난이 이어지는 가운데 중국 업체들이 동남아 변전소 등에서 수주를 늘리고 있다. 일본은 과거 중국의 갈륨·게르마늄 수출 통제를 근거로 조달처 다변화와 국내 생산 지원에 나섰다.",
+   "id": "b962adf554abb70c"
+  },
+  {
+   "cat": "intl",
+   "date": "2026-12-14",
+   "source": "ad-hoc-news",
+   "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/rheinmetall-stock-bundeswehr-rejected-10-skyranger-systems/70671673",
+   "orig": "Rheinmetall stock: Bundeswehr rejected 10 Skyranger systems",
+   "title": "독일군, 라인메탈 스카이레인저 완성품 10기 제안 거절",
+   "summary": "독일 연방군이 라인메탈이 제안한 스카이레인저 대공방어체계 완성품 10기 조기 공급을 성능 한계와 짧은 시간 이점, 타사 대안을 이유로 받아들이지 않았다. 라인메탈 주가는 14일 오후 802유로 선에서 거래됐다.",
+   "id": "364ad5fab01bf19d"
+  },
+  {
+   "cat": "intl",
+   "date": "2026-12-14",
+   "source": "The Motley Fool",
+   "url": "https://www.fool.com/investing/2026/12/14/why-shares-in-ge-vernova-popped-today-hint-the-ai-infrastructure-market-is-far-from-in-decline/",
+   "orig": "Why Shares in GE Vernova Popped Today",
+   "title": "GE버노바 주가 3% 상승…씨티, 투자의견 매수로 상향",
+   "summary": "씨티가 장기 성장성을 이유로 GE버노바 투자의견을 중립에서 매수로 올렸고 목표가는 1,000달러에서 988달러로 낮췄다. 주가는 장 초반 6% 올랐다가 약 3% 상승으로 마감했다.",
+   "id": "0d6633aa5df213fa"
+  },
+  {
+   "cat": "intl",
+   "date": "2026-12-14",
+   "source": "Business Standard",
+   "url": "https://business-standard.com/world-news/iran-targets-us-drone-centre-in-kuwait-as-four-tankers-catch-fire-in-hormuz-126121401578_1.html",
+   "orig": "Iran targets US drone centre in Kuwait as four tankers catch fire in Hormuz",
+   "title": "호르무즈 해협 동부서 유조선 4척 화재…이란 해군 \"기뢰 접촉\"",
+   "summary": "14일 호르무즈 해협 동부에서 유조선 4척에 불이 났고 이란 해군은 기뢰 때문이라고 밝혔다. 이란은 해협이 기뢰로 봉쇄된 상태라며 제한을 어기는 선박을 계속 막겠다고 했다.",
+   "id": "ab9941209875b300"
+  },
+  {
+   "cat": "intl",
+   "date": "2026-12-14",
+   "source": "Army Times",
+   "url": "https://www.armytimes.com/news/pentagon-congress/2026/12/14/government-funding-bill-includes-27b-boost-for-military/",
+   "orig": "Government funding bill includes $27B boost for military",
+   "title": "美 임시예산안, 국방비 270억달러 증액…잠수함에 220억달러 이상",
+   "summary": "3월 19일까지 정부를 운영하는 임시예산안에 국방부 270억달러 증액이 담겼다. 컬럼비아급 81.1억달러, 버지니아급 132억달러(2척 추가 포함) 등 잠수함에 220억달러 이상이 배정됐다.",
+   "id": "fd1e08db82037837"
   }
  ],
  "fin": {
