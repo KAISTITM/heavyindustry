@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-15T06:56+09:00",
+ "updatedAt": "2026-12-16T06:50+09:00",
  "items": [
   {
    "id": "n01",
@@ -457,6 +457,11 @@
      "title": "중동發 LNG선 특수에 연말 수주 스퍼트 나선 K조선",
      "source": "중앙이코노미뉴스",
      "url": "https://www.joongangenews.com/news/articleView.html?idxno=570537"
+    },
+    {
+     "title": "조선 3사, 연말 수주 4.7조원…내년 발주 감소에 선종 다변화 속도",
+     "source": "더트래커",
+     "url": "https://thetracker.co.kr/View.aspx?No=4352740"
     }
    ]
   },
@@ -631,7 +636,14 @@
    "title": "中 티탄윈드 자회사, 그리스 선주로부터 LR1 탱커 6척 수주",
    "url": "https://splash247.com/titan-wind-bags-350m-tanker-order-days-after-chairmans-release/",
    "summary": "풍력설비 업체 Titan Wind의 조선 자회사가 7.4만dwt LR1 탱커 6척을 3.2억~3.5억달러에 수주했다. 인도는 2028~2029년.",
-   "orig": "Titan Wind bags $350m tanker order days after chairman's release"
+   "orig": "Titan Wind bags $350m tanker order days after chairman's release",
+   "related": [
+    {
+     "title": "Centrofin steps up tanker expansion with LR1 sextet",
+     "source": "Splash247",
+     "url": "https://splash247.com/centrofin-steps-up-tanker-expansion-with-lr1-sextet/"
+    }
+   ]
   },
   {
    "id": "f12889c46d2688f4",
@@ -1270,6 +1282,16 @@
      "title": "\"한국·페루 방산 협력 물꼬 트이나\"···李 대통령, 페루와 정상회담 예정",
      "source": "서울파이낸스",
      "url": "https://www.seoulfn.com/news/articleView.html?idxno=645589"
+    },
+    {
+     "title": "페루 넘어 중남미까지… 글로벌 조선 공략 닻 올린 정기선",
+     "source": "아시아투데이",
+     "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261216010006375"
+    },
+    {
+     "title": "페루서 연말 낭보 울리나…HD현대重·현대로템, 내년 대형 수주도 대기",
+     "source": "서플(이투데이)",
+     "url": "https://supple.kr/news/cmxmv5f3qb0gwvrxhqhyzxngu"
     }
    ],
    "id": "0666bcea125e9824"
@@ -1365,7 +1387,14 @@
    "orig": "Why Shares in GE Vernova Popped Today",
    "title": "GE버노바 주가 3% 상승…씨티, 투자의견 매수로 상향",
    "summary": "씨티가 장기 성장성을 이유로 GE버노바 투자의견을 중립에서 매수로 올렸고 목표가는 1,000달러에서 988달러로 낮췄다. 주가는 장 초반 6% 올랐다가 약 3% 상승으로 마감했다.",
-   "id": "0d6633aa5df213fa"
+   "id": "0d6633aa5df213fa",
+   "related": [
+    {
+     "title": "GE Vernova Stock Has 40% Upside, Citi Says",
+     "source": "24/7 Wall St.",
+     "url": "https://247wallst.com/investing/2026/12/15/ge-vernova-stock-has-40-upside-citi-says"
+    }
+   ]
   },
   {
    "cat": "intl",
@@ -1386,6 +1415,157 @@
    "title": "美 임시예산안, 국방비 270억달러 증액…잠수함에 220억달러 이상",
    "summary": "3월 19일까지 정부를 운영하는 임시예산안에 국방부 270억달러 증액이 담겼다. 컬럼비아급 81.1억달러, 버지니아급 132억달러(2척 추가 포함) 등 잠수함에 220억달러 이상이 배정됐다.",
    "id": "fd1e08db82037837"
+  },
+  {
+   "cat": "corp",
+   "tag": "hanwha",
+   "date": "2026-12-15",
+   "source": "폴리뉴스",
+   "title": "한화오션 11월 말 수주잔고 359.8억달러…LNG운반선 52척",
+   "url": "https://polinews.co.kr/news/articleView.html?idxno=750758",
+   "summary": "한화오션이 14일 공개한 11월 말 수주잔고는 167척, 359억8천만달러로 10월 말보다 척수는 2척 늘고 금액은 1억9천만달러 줄었다. LNG운반선이 52척, 133억6천만달러로 잔고 금액의 약 37%를 차지한다.",
+   "id": "850f23e74ccac418"
+  },
+  {
+   "cat": "corp",
+   "tag": "krco",
+   "date": "2026-12-15",
+   "source": "지디넷코리아",
+   "title": "삼성중공업, 미 해군 보급체계사령부와 함정정비협약(MSRA) 체결",
+   "url": "https://zdnet.co.kr/view/?no=20261215102211",
+   "summary": "삼성중공업이 미 해군 NAVSUP과 MSRA를 맺어 군수지원함에 더해 전투함 정비 사업에도 입찰할 수 있게 됐다. MSRA는 정비시설·재무 건전성·품질관리 역량을 심사해 함정 정비 자격을 주는 협약이다.",
+   "related": [
+    {
+     "title": "Samsung Heavy Industries Certified for US Navy Maintenance Projects",
+     "source": "Maritime Executive",
+     "url": "https://maritime-executive.com/article/samsung-heavy-industries-certified-for-us-navy-maintenance-projects"
+    },
+    {
+     "title": "삼성중공업도 美 해군 함정정비협약 체결…조선3사 MRO 확대 속도",
+     "source": "아시아투데이",
+     "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261215010005848"
+    },
+    {
+     "title": "삼성중공업, 美 해군 함정정비협약 체결…전투함 MRO 진출",
+     "source": "아시아경제",
+     "url": "https://view.asiae.co.kr/article/2026121511165429754"
+    }
+   ],
+   "id": "358b4987c1c8b991"
+  },
+  {
+   "cat": "corp",
+   "tag": "hanwha",
+   "date": "2026-12-15",
+   "source": "디지털투데이",
+   "title": "한화시스템, 다목적실용위성 8호 본체 개발 1,292억원 계약",
+   "url": "https://www.digitaltoday.co.kr/disclosure/articleView.html?idxno=722603",
+   "summary": "한화시스템이 조달청(수요기관 한국항공우주연구원)과 다목적실용위성 8호 본체 개발 계약(1,292억원, 2025년 매출의 3.5%)을 맺었다고 15일 공시했다. 기간은 2032년 말까지이며, 4일 국방과학연구소와 맺은 초소형 SAR 군집위성 계약(약 3,350억원)을 더해 12월 위성 수주가 약 4,642억원이 됐다.",
+   "related": [
+    {
+     "title": "한화시스템, 12월 위성 수주 4,642억 원 돌파",
+     "source": "글로벌이코노믹",
+     "url": "https://www.g-enews.com/article/World/2026/12/20261216044750234420990b2dc5_1"
+    }
+   ],
+   "id": "8bee82a53cf8011e"
+  },
+  {
+   "cat": "kr",
+   "date": "2026-12-15",
+   "source": "미디어펜",
+   "title": "SIPRI 2021~2025 무기수출 점유율 한국 3.0%로 9위…방산 4사 1~10월 신규수주 6.5조원",
+   "url": "https://www.mediapen.com/news/view/1144791",
+   "summary": "SIPRI 집계에서 한국의 2021~2025년 세계 무기수출 점유율은 3.0%(9위)로 직전 기간 2.6%보다 올랐고 수출의 58%가 폴란드향이었다. 반면 방산 4사의 올해 1~10월 신규 수주는 약 6조5천억원으로 지난해 연간 39조2천억원에 크게 못 미쳤고 합산 수주잔고는 95조3천억원으로 줄었다.",
+   "related": [
+    {
+     "title": "러 접경에 배치된 K2 전차…한국 방산 20조원 수주 뒤엔 현지화·소송 시험대",
+     "source": "글로벌이코노믹",
+     "url": "https://www.g-enews.com/article/Politics/2026/12/202612151011011203fbbec65dfb_1"
+    }
+   ],
+   "id": "a3269680d47ae49c"
+  },
+  {
+   "cat": "intl",
+   "date": "2026-12-15",
+   "source": "글로벌이코노믹",
+   "title": "발칸 9개국 국방비 10년 새 97억→250억유로 이상으로 확대 전망",
+   "url": "https://www.g-enews.com/article/Politics/2026/12/202612151318168101fbbec65dfb_1",
+   "summary": "루마니아·불가리아·세르비아·크로아티아 등 발칸 9개국의 합산 국방비가 2016년 약 97억유로에서 2026년 250억유로를 넘어설 것으로 전망됐다. 알바니아 매체가 이탈리아 매체 분석을 인용해 보도했다.",
+   "id": "6fdf9ba1cfec5260"
+  },
+  {
+   "cat": "kr",
+   "date": "2026-12-15",
+   "source": "글로벌이코노믹",
+   "title": "전선 3사 수주잔고 확대…LS전선 약 10조원, 대한전선 약 4.3조원",
+   "url": "https://www.g-enews.com/article/Economy/2026/12/20261215142000289627fa31d75c_1",
+   "summary": "LS전선의 3분기 말 수주잔고는 약 10조원으로 1년 새 51% 늘었고, 대한전선은 약 4조3천억원으로 최대치를 기록했다. 대한전선은 당진 해저케이블 2공장 1단계(약 4,970억원, 2027년 가동)와 베트남 법인(약 750억원)에 투자하고 있다.",
+   "related": [
+    {
+     "title": "수주 쌓고 공장 늘렸다…전선 3사, 해저케이블·버스덕트로 내년 승부",
+     "source": "글로벌이코노믹",
+     "url": "https://www.g-enews.com/article/Economy/2026/12/20261215142808275927fa31d75c_1"
+    }
+   ],
+   "id": "8d27bc0f4bfc4eb8"
+  },
+  {
+   "cat": "kr",
+   "date": "2026-12-15",
+   "source": "글로벌이코노믹",
+   "title": "공군, 엠브라에르 C-390 수송기 1호기 인수…2027년 말까지 3대 도입",
+   "url": "https://www.g-enews.com/article/Politics/2026/12/202612152026315343fbbec65dfb_1",
+   "summary": "공군이 15일 브라질 엠브라에르 C-390 1호기를 공식 인수했다. 2023년 대형수송기 2차 사업에서 선정된 기종으로, 나머지 2대는 2027년 말까지 들어온다.",
+   "id": "3f419823cd79b9dc"
+  },
+  {
+   "cat": "intl",
+   "date": "2026-12-15",
+   "source": "Splash247",
+   "title": "그리스 타깃마린, 中 헝리중공업에 캄사르막스 2척 발주…3,200TEU 컨테이너선 4척 LOI",
+   "orig": "Comninos’ Target Marine eyes up to 10 newbuilds in China",
+   "url": "https://splash247.com/comninos-target-marine-eyes-up-to-10-newbuilds-in-china/",
+   "summary": "그리스 타깃마린이 다롄 헝리중공업에 캄사르막스 벌크선 2척(옵션 4척)을 발주하고 3,200TEU 컨테이너선 4척 의향서를 맺은 것으로 전해졌다. 선가는 공개되지 않았고 회사도 확인하지 않았다.",
+   "id": "d12d0588ead84027"
+  },
+  {
+   "cat": "intl",
+   "date": "2026-12-14",
+   "source": "Börse Express",
+   "title": "바클레이스, 지멘스에너지 목표가 130→119유로로 하향…비중축소 유지",
+   "orig": "Siemens Energy Aktie: Barclays bleibt skeptisch, Ziel runter",
+   "url": "https://www.boerse-express.com/news/articles/siemens-energy-aktie-barclays-bleibt-skeptisch-ziel-runter-971808",
+   "summary": "바클레이스가 지멘스에너지 목표주가를 119유로로 낮추고 비중축소 의견을 유지했다. 회사는 2026회계연도 배당으로 주당 2.30유로를 제안했다.",
+   "id": "4ddd65a84d0e4c9e"
+  },
+  {
+   "cat": "intl",
+   "date": "2026-12-14",
+   "source": "ad-hoc-news",
+   "title": "GE버노바, 베트남 국영 페트로베트남과 에너지 협력 협정",
+   "orig": "GE Vernova stock: PVN signs Vietnam energy agreement",
+   "url": "https://ad-hoc-news.de/boerse/news/corporate-news/ge-vernova-stock-pvn-signs-vietnam-energy-agreement/70671481",
+   "summary": "또 럼 베트남 서기장의 방미 중인 13일 마이애미에서 페트로베트남(PVN)과 GE버노바가 에너지 협정에 서명했다. 금액과 공급 일정은 공개되지 않았다.",
+   "id": "f5a3df1cafb80ab4"
+  },
+  {
+   "cat": "intl",
+   "date": "2026-12-15",
+   "source": "PR Newswire",
+   "title": "캐터필러, 분기 배당 주당 1.63달러 유지",
+   "orig": "Caterpillar Inc. Maintains Dividend",
+   "url": "https://www.prnewswire.com/news-releases/caterpillar-inc-maintains-dividend-302967897.html",
+   "summary": "캐터필러 이사회가 분기 배당을 주당 1.63달러로 유지했다. 기준일은 2027년 1월 22일, 지급일은 2월 19일이다. 같은 날 씨티는 캐터필러를 2027년까지 기계업종 최선호주로 꼽았다.",
+   "related": [
+    {
+     "title": "Citi Names Caterpillar (CAT) Top Machinery Pick Through 2027",
+     "source": "GuruFocus",
+     "url": "https://gurufocus.com/news/9256938/citi-names-caterpillar-cat-top-machinery-pick-through-2027-after-share-pullback"
+    }
+   ],
+   "id": "5c4f28ec6bd1e8c5"
   }
  ],
  "fin": {
