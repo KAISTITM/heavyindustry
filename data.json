@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-16T06:50+09:00",
+ "updatedAt": "2026-12-17T06:55+09:00",
  "items": [
   {
    "id": "n01",
@@ -1466,6 +1466,11 @@
      "title": "한화시스템, 12월 위성 수주 4,642억 원 돌파",
      "source": "글로벌이코노믹",
      "url": "https://www.g-enews.com/article/World/2026/12/20261216044750234420990b2dc5_1"
+    },
+    {
+     "title": "한화시스템, 12월 위성 수주 4642억 원 돌파",
+     "source": "글로벌이코노믹",
+     "url": "https://www.g-enews.com/article/World/2026/12/20261216044750234420990b2dc5_1"
     }
    ],
    "id": "8bee82a53cf8011e"
@@ -1566,6 +1571,188 @@
     }
    ],
    "id": "5c4f28ec6bd1e8c5"
+  },
+  {
+   "cat": "corp",
+   "tag": "hanwha",
+   "date": "2026-12-16",
+   "source": "K-VIBE(연합뉴스)",
+   "title": "한화오션, 아시아 선주와 4만5천㎥급 중형 가스운반선 2척 계약",
+   "url": "https://korean-vibe.com/article/179542341193184",
+   "summary": "한화오션이 아시아 선주로부터 4만5천㎥급 중형 가스운반선 2척을 수주했다. 계약 금액은 공개하지 않았고 거제조선소에서 건조해 2029년 상반기 인도한다.",
+   "id": "98508a24d884feff"
+  },
+  {
+   "cat": "corp",
+   "tag": "krco",
+   "date": "2026-12-15",
+   "source": "인포스탁데일리",
+   "title": "HD현대일렉트릭, 울산 변압기·발전기 신공장 등 5,919억원 증설",
+   "url": "https://kr.investing.com/news/stock-market-news/article-2211160",
+   "summary": "초고압 변압기 신공장(2,655억원)으로 연 최대 100대를 늘리고, 발전기 신공장(2,147억원)으로 생산능력을 연 4.5GW에서 8GW로 키운다. 미국 복합사업장(1,117억원) 투자도 포함되며 완공 목표는 2029년이다.",
+   "related": [
+    {
+     "title": "AI 전력 특수에 앞다퉈 공장 짓는 K-전력기기",
+     "source": "아주경제",
+     "url": "https://www.ajunews.com/view/20261216151834591"
+    }
+   ],
+   "id": "c65ef6e2a95405a6"
+  },
+  {
+   "cat": "kr",
+   "date": "2026-12-16",
+   "source": "아주경제",
+   "title": "전력기기 업체 증설 경쟁…효성중공업 멤피스 2,300억원·LS일렉트릭 유타 2,500억원",
+   "url": "https://www.ajunews.com/view/20261216151834591#capex",
+   "summary": "효성중공업은 미국 멤피스 공장에 약 2,300억원을 추가 투입하고 창원에 2,538억원 규모 HVDC 변압기 공장을 짓고 있다. LS일렉트릭은 유타주 시더시티 공장 증설에 2,500억원을 쓰고 텍사스 배스트럽 캠퍼스 확장도 추진 중이다.",
+   "id": "5080cb68de925d0f"
+  },
+  {
+   "cat": "kr",
+   "date": "2026-12-16",
+   "source": "아시아투데이",
+   "title": "유럽 송전사업자협회, EU 조달법 개편에 10년 이상 기본계약 허용 제안",
+   "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261216010006791",
+   "summary": "ENTSO-E가 14일 의견서에서 장기 기본계약 허용을 요구했고 에너지 단체 8곳도 최소 8년 계약을 주장했다. 유럽은 2035년까지 변압기 2,820대를 추가 도입해야 해 국내 전력기기 3사의 장기 수주 기회로 거론된다.",
+   "id": "cbdfe38b244fe4d3"
+  },
+  {
+   "cat": "kr",
+   "date": "2026-12-16",
+   "source": "뉴스핌",
+   "title": "원전 공론화위 17일 권고안 발표…2040년 원전 비중 16~48% 이견",
+   "url": "https://www.newspim.com/news/view/20261216000527",
+   "summary": "공론화 과정에서 확대 측은 2040년 원전 39~48%, 감축 측은 16~25%를 제시했다. 2040년 최대전력 전망은 158.4GW로 올라갔고 12차 전력수급기본계획은 내년 초 확정될 전망이다.",
+   "related": [
+    {
+     "title": "'원전 공론화 권고안' 17일 발표...2040 원전 비율 윤곽",
+     "source": "투데이에너지",
+     "url": "https://www.todayenergy.kr/news/articleView.html?idxno=307013"
+    }
+   ],
+   "id": "2ec2650c77aa13e7"
+  },
+  {
+   "cat": "corp",
+   "tag": "krco",
+   "date": "2026-12-16",
+   "source": "디지털투데이",
+   "title": "HD현대중공업 11월 매출 2조2,596억원, 전년 대비 40% 증가",
+   "url": "https://www.digitaltoday.co.kr/disclosure/articleView.html?idxno=723156",
+   "summary": "1~11월 누적 매출은 22조3,939억원(+45%)이고 누적 수주는 214.98억달러로 87% 늘었다. 이 가운데 조선 부문 수주는 166.66억달러다.",
+   "id": "def4153d1f2fedc6"
+  },
+  {
+   "cat": "corp",
+   "tag": "krco",
+   "date": "2026-12-16",
+   "source": "파이낸스투데이",
+   "title": "HD현대중공업, 양밍해운 컨테이너선 5척(1조2,392억원) 계약 종료일 정정",
+   "url": "https://www.fntoday.co.kr/news/articleView.html?idxno=407714",
+   "summary": "2023년 5월 체결한 대만 양밍해운 컨테이너선 5척 공급계약의 종료일을 2027년 3월 31일에서 2026년 12월 16일로 앞당기는 정정 공시를 냈다.",
+   "id": "89a9ef5f5f3e18a6"
+  },
+  {
+   "cat": "corp",
+   "tag": "hanwha",
+   "date": "2026-12-15",
+   "source": "아시아경제",
+   "title": "한화오션·한국전력기술, 해양 SMR 반디 적용 부유식 원전 공동개발 협약",
+   "url": "https://view.asiae.co.kr/article/2026121508214653543",
+   "summary": "한화오션이 선체·계류 설계를, 한전기술이 원자로·동력변환계통 설계를 맡는다. 2027년 개념설계와 선급 개념승인(AIP), 2028년 기본설계 완료가 목표다.",
+   "id": "d62144f565063fba"
+  },
+  {
+   "cat": "corp",
+   "tag": "krco",
+   "date": "2026-12-15",
+   "source": "폴리뉴스",
+   "title": "LIG D&A, 차세대 군용무전기(TMMR) 2차 양산 2,524억원 계약",
+   "url": "https://www.polinews.co.kr/news/articleView.html?idxno=750764",
+   "summary": "11일 방위사업청과 TMMR 후속 양산 2차 계약을 맺었고 계약 기간은 2028년 12월 29일까지다. 소대장용 휴대형 TMMR이 처음 전력화 품목에 포함됐다.",
+   "id": "687a62b5e3505ecb"
+  },
+  {
+   "cat": "kr",
+   "date": "2026-12-16",
+   "source": "뉴스1",
+   "title": "이 대통령 페루 도착…17일 후지모리 대통령과 정상회담, 잠수함 LOI 거론",
+   "url": "https://www.news1.kr/politics/president/6389441",
+   "summary": "G20 일정을 마친 이 대통령이 16일(현지시간) 리마에 도착했다. 정상회담에서는 방산 협력과 HD현대중공업의 잠수함 공동개발 의향서 체결 가능성이 거론되며, 본계약은 페루 예산 문제로 내년 상반기가 유력하다.",
+   "related": [
+    {
+     "title": "한국산 잠수함 첫 남미 수출, 페루 정상회담서 속도 내나",
+     "source": "데일리방산",
+     "url": "https://www.dailydefense.co.kr/news/articleView.html?idxno=3362"
+    }
+   ],
+   "id": "3d8d88c5718a119c"
+  },
+  {
+   "cat": "kr",
+   "date": "2026-12-16",
+   "source": "쿠키뉴스",
+   "title": "방사청, 국산 탄약 나토 호환성 확보 민관협의체 회의",
+   "url": "https://kukinews.com/article/view/kuk202612160036",
+   "summary": "방위사업청이 16일 정부대전청사에서 탄약·화포 업체와 국방과학연구소 등이 참여하는 팀 에이스 회의를 열었다. 나토 사격계산 소프트웨어, 표준검색시스템, 품질경영 인증제도를 공유했다.",
+   "id": "8bbef3ade1bab49b"
+  },
+  {
+   "cat": "intl",
+   "date": "2026-12-16",
+   "source": "아주경제",
+   "title": "中 후둥중화, 올해 LNG운반선 12척 인도…수주잔량 57척",
+   "url": "https://ajunews.com/view/20261216101635455",
+   "summary": "후둥중화는 10일 페트로나스에 17만4천㎥급 LNG선을 예정보다 7개월 빨리 인도했고 연내 14척 인도가 목표다. 수주잔량 57척으로 2030년까지 일감을 확보했고 세계 점유율은 21%다.",
+   "id": "2e2c05d79b2ddfe0"
+  },
+  {
+   "cat": "intl",
+   "date": "2026-12-15",
+   "source": "Breaking Defense",
+   "title": "NATO 조달청, RTX·MBDA 합작사에 패트리엇 GEM-T 24.2억유로 발주",
+   "orig": "NATO places $2.7 billion order for Patriot interceptors from RTX, MBDA joint venture",
+   "url": "https://breakingdefense.com/2026/12/nato-places-2-7-billion-order-for-patriot-interceptors-from-rtx-mbda-joint-venture/",
+   "summary": "독일·네덜란드·스페인·스웨덴 몫으로 5년 기본계약에 따라 발주했으며 독일 슈로벤하우젠 신공장에서 생산한다. 독일 물량은 약 400발로 2030~2033년 인도가 거론된다.",
+   "id": "f2f3678835a546ba"
+  },
+  {
+   "cat": "intl",
+   "date": "2026-12-16",
+   "source": "Rheinmetall",
+   "title": "라인메탈, 해외 신규 고객과 스카이레인저35 방공체계 계약",
+   "orig": "Rheinmetall to deliver Skyranger 35 systems to international customer",
+   "url": "https://www.rheinmetall.com/en/media/news-watch/news/2026/12/2026-12-15-rheinmetall-new-nternational-customer-skyranger-35",
+   "summary": "고객명과 수량은 밝히지 않았고 규모는 수천만 유로대 후반이다. 예비부품 패키지와 추가 구매 옵션이 포함되며 첫 인도는 2027년 말이다.",
+   "related": [
+    {
+     "title": "Rheinmetall Wins Skyranger 35 Air Defense Order From New Export Customer",
+     "source": "The Defense Post",
+     "url": "https://thedefensepost.com/2026/12/16/rheinmetall-skyranger-order/"
+    }
+   ],
+   "id": "bbc66ea40ed2dd0d"
+  },
+  {
+   "cat": "intl",
+   "date": "2026-12-16",
+   "source": "The Defense Post",
+   "title": "네덜란드, 소화기·박격포탄 등 4.56억유로 탄약 계약 조기 체결",
+   "orig": "Netherlands Fast-Tracks $489M in Ammunition Contracts to Secure Deliveries",
+   "url": "https://thedefensepost.com/2026/12/16/netherlands-ammunition-contracts/",
+   "summary": "생산능력 부족 속에 2027년 이후 인도분을 확보하려 계약을 앞당겼다. 피복·장비 1.04억유로, 기관총 2천만유로 등 총 7.68억유로 지출을 조기 집행한다.",
+   "id": "e4202bb45fbf3404"
+  },
+  {
+   "cat": "intl",
+   "date": "2026-12-16",
+   "source": "World Nuclear News",
+   "title": "카자흐스탄·미국 SMR 협력 MOU…카자톰프롬, 카이로스에 우라늄 공급",
+   "orig": "Kazakhstan, USA sign SMR agreements",
+   "url": "https://world-nuclear-news.org/articles/kazakhstan-usa-sign-smr-agreements",
+   "summary": "양국은 미국 SMR 기술과 경제성을 검토하는 양해각서를 맺었고 BWRX-300, SMR-300, 뉴스케일 노형이 평가 대상이었다. 카자톰프롬은 카이로스파워의 첫 500MW분 우라늄을 2037년까지 공급한다.",
+   "id": "653d5b462e9e3d9f"
   }
  ],
  "fin": {
