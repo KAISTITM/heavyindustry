@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-17T06:55+09:00",
+ "updatedAt": "2026-12-18T06:49+09:00",
  "items": [
   {
    "id": "n01",
@@ -1266,38 +1266,6 @@
   },
   {
    "cat": "corp",
-   "tag": "krco",
-   "date": "2026-12-14",
-   "source": "이투데이",
-   "url": "https://etoday.co.kr/news/view/2660571",
-   "title": "이재명 대통령 16~17일 페루 방문…HD현대중 잠수함 LOI·현대로템 K2 54대 후속계약 추진",
-   "summary": "HD현대중공업은 페루 국영조선소 SIMA와 최대 약 2조원 규모 잠수함 의향서를, 현대로템은 2025년 12월 기본계약에 따른 K2 54대·K808 141대 후속계약을 추진한다. HD현대중공업의 올해 누적 수주는 약 211억달러로 연간 목표 204억달러를 넘겼다.",
-   "related": [
-    {
-     "title": "이번엔 페루·그리스… K잠수함, 수출 항로 열리나",
-     "source": "서울신문",
-     "url": "https://www.seoul.co.kr/news/economy/industry/2026/12/15/20261215032002"
-    },
-    {
-     "title": "\"한국·페루 방산 협력 물꼬 트이나\"···李 대통령, 페루와 정상회담 예정",
-     "source": "서울파이낸스",
-     "url": "https://www.seoulfn.com/news/articleView.html?idxno=645589"
-    },
-    {
-     "title": "페루 넘어 중남미까지… 글로벌 조선 공략 닻 올린 정기선",
-     "source": "아시아투데이",
-     "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261216010006375"
-    },
-    {
-     "title": "페루서 연말 낭보 울리나…HD현대重·현대로템, 내년 대형 수주도 대기",
-     "source": "서플(이투데이)",
-     "url": "https://supple.kr/news/cmxmv5f3qb0gwvrxhqhyzxngu"
-    }
-   ],
-   "id": "0666bcea125e9824"
-  },
-  {
-   "cat": "corp",
    "tag": "hanwha",
    "date": "2026-12-15",
    "source": "한국신용신문",
@@ -1618,22 +1586,6 @@
    "id": "cbdfe38b244fe4d3"
   },
   {
-   "cat": "kr",
-   "date": "2026-12-16",
-   "source": "뉴스핌",
-   "title": "원전 공론화위 17일 권고안 발표…2040년 원전 비중 16~48% 이견",
-   "url": "https://www.newspim.com/news/view/20261216000527",
-   "summary": "공론화 과정에서 확대 측은 2040년 원전 39~48%, 감축 측은 16~25%를 제시했다. 2040년 최대전력 전망은 158.4GW로 올라갔고 12차 전력수급기본계획은 내년 초 확정될 전망이다.",
-   "related": [
-    {
-     "title": "'원전 공론화 권고안' 17일 발표...2040 원전 비율 윤곽",
-     "source": "투데이에너지",
-     "url": "https://www.todayenergy.kr/news/articleView.html?idxno=307013"
-    }
-   ],
-   "id": "2ec2650c77aa13e7"
-  },
-  {
    "cat": "corp",
    "tag": "krco",
    "date": "2026-12-16",
@@ -1672,22 +1624,6 @@
    "url": "https://www.polinews.co.kr/news/articleView.html?idxno=750764",
    "summary": "11일 방위사업청과 TMMR 후속 양산 2차 계약을 맺었고 계약 기간은 2028년 12월 29일까지다. 소대장용 휴대형 TMMR이 처음 전력화 품목에 포함됐다.",
    "id": "687a62b5e3505ecb"
-  },
-  {
-   "cat": "kr",
-   "date": "2026-12-16",
-   "source": "뉴스1",
-   "title": "이 대통령 페루 도착…17일 후지모리 대통령과 정상회담, 잠수함 LOI 거론",
-   "url": "https://www.news1.kr/politics/president/6389441",
-   "summary": "G20 일정을 마친 이 대통령이 16일(현지시간) 리마에 도착했다. 정상회담에서는 방산 협력과 HD현대중공업의 잠수함 공동개발 의향서 체결 가능성이 거론되며, 본계약은 페루 예산 문제로 내년 상반기가 유력하다.",
-   "related": [
-    {
-     "title": "한국산 잠수함 첫 남미 수출, 페루 정상회담서 속도 내나",
-     "source": "데일리방산",
-     "url": "https://www.dailydefense.co.kr/news/articleView.html?idxno=3362"
-    }
-   ],
-   "id": "3d8d88c5718a119c"
   },
   {
    "cat": "kr",
@@ -1753,6 +1689,217 @@
    "url": "https://world-nuclear-news.org/articles/kazakhstan-usa-sign-smr-agreements",
    "summary": "양국은 미국 SMR 기술과 경제성을 검토하는 양해각서를 맺었고 BWRX-300, SMR-300, 뉴스케일 노형이 평가 대상이었다. 카자톰프롬은 카이로스파워의 첫 500MW분 우라늄을 2037년까지 공급한다.",
    "id": "653d5b462e9e3d9f"
+  },
+  {
+   "cat": "kr",
+   "date": "2026-12-17",
+   "source": "스페셜타임스",
+   "title": "원전 공론화위, 2040년 원전 비중 30~50% 권고…신규 건설 여부는 정부 판단으로",
+   "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=499492",
+   "summary": "시민 319명이 참여한 공론화위는 2040년 전력수요가 750TWh 이상이면 원전 발전 비중을 30% 이상 50% 미만, 미만이면 30~40% 중심으로 계획하라고 권고했다. 신규 원전 건설은 결론을 유보하고 전력수급기본계획 반영 여부를 정부가 공개·설명하도록 요청했다.",
+   "id": "ae3579091a08487f",
+   "related": [
+    {
+     "title": "원전 공론화위 17일 권고안 발표…2040년 원전 비중 16~48% 이견",
+     "source": "뉴스핌",
+     "url": "https://www.newspim.com/news/view/20261216000527"
+    },
+    {
+     "title": "'원전 공론화 권고안' 17일 발표...2040 원전 비율 윤곽",
+     "source": "투데이에너지",
+     "url": "https://www.todayenergy.kr/news/articleView.html?idxno=307013"
+    }
+   ]
+  },
+  {
+   "cat": "corp",
+   "tag": "krco",
+   "date": "2026-12-18",
+   "source": "서울경제",
+   "title": "한·페루 정상회담서 협약 15건…HD현대중 잠수함 공동생산 LOI 연장·상선 협력 MOU",
+   "url": "https://www.sedaily.com/article/20128229",
+   "summary": "17일(현지) 리마 정상회담에서 양국은 MOU·계약 15건을 맺었다. HD현대중공업은 페루 해군조선소(SIMA)와 1,500톤급 잠수함 공동생산 의향서 유효기간을 연장하고 상선 건조 협력 MOU를 체결했으며, KAI는 페루 공군정비창과 협력 MOU를, 현대로템은 K2 54대·K808 141대 후속계약을 추진한다.",
+   "id": "8db8c90e70bbd34b",
+   "related": [
+    {
+     "title": "페루발 5조 수주 정조준…HD현대·로템, 중남미 K-방산 물꼬 기대감",
+     "source": "매일일보",
+     "url": "https://m-i.kr/news/articleView.html?idxno=2032344"
+    },
+    {
+     "title": "이 대통령 페루 도착…17일 후지모리 대통령과 정상회담, 잠수함 LOI 거론",
+     "source": "뉴스1",
+     "url": "https://www.news1.kr/politics/president/6389441"
+    },
+    {
+     "title": "한국산 잠수함 첫 남미 수출, 페루 정상회담서 속도 내나",
+     "source": "데일리방산",
+     "url": "https://www.dailydefense.co.kr/news/articleView.html?idxno=3362"
+    },
+    {
+     "title": "이재명 대통령 16~17일 페루 방문…HD현대중 잠수함 LOI·현대로템 K2 54대 후속계약 추진",
+     "source": "이투데이",
+     "url": "https://etoday.co.kr/news/view/2660571"
+    },
+    {
+     "title": "이번엔 페루·그리스… K잠수함, 수출 항로 열리나",
+     "source": "서울신문",
+     "url": "https://www.seoul.co.kr/news/economy/industry/2026/12/15/20261215032002"
+    },
+    {
+     "title": "\"한국·페루 방산 협력 물꼬 트이나\"···李 대통령, 페루와 정상회담 예정",
+     "source": "서울파이낸스",
+     "url": "https://www.seoulfn.com/news/articleView.html?idxno=645589"
+    },
+    {
+     "title": "페루 넘어 중남미까지… 글로벌 조선 공략 닻 올린 정기선",
+     "source": "아시아투데이",
+     "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261216010006375"
+    },
+    {
+     "title": "페루서 연말 낭보 울리나…HD현대重·현대로템, 내년 대형 수주도 대기",
+     "source": "서플(이투데이)",
+     "url": "https://supple.kr/news/cmxmv5f3qb0gwvrxhqhyzxngu"
+    }
+   ]
+  },
+  {
+   "cat": "corp",
+   "tag": "krco",
+   "date": "2026-12-17",
+   "source": "디지털데일리",
+   "title": "케이조선, 유럽·아시아 선사서 5만톤급 석유화학제품운반선 4척 2,900억원 수주",
+   "url": "https://www.ddaily.co.kr/page/view/2026121717584955687",
+   "summary": "선사 2곳에서 2척씩 수주했으며 2029년 상반기부터 순차 인도한다. 올해 누적 수주는 33척, 약 2조4,000억원으로 연간 목표의 186%다.",
+   "id": "96a37afbe5840ea0"
+  },
+  {
+   "cat": "corp",
+   "tag": "krco",
+   "date": "2026-12-16",
+   "source": "톱스타뉴스",
+   "title": "LIG D&A, 항우연과 다목적실용위성 8호 탑재체 개발 2,337억원 계약",
+   "url": "https://topstarnews.net/news/articleView.html?idxno=16303508",
+   "summary": "한국항공우주연구원과 체결한 단일판매·공급계약으로 2025년 매출의 5.43% 규모다. 계약기간은 2026년 12월 16일부터 2032년 12월 31일까지다.",
+   "id": "5c7399c6b5280bca"
+  },
+  {
+   "cat": "corp",
+   "tag": "krco",
+   "date": "2026-12-17",
+   "source": "데일리안",
+   "title": "KAI, KF-21 체계개발 원가정산 완료…2015년 착수 후 10년 6개월",
+   "url": "https://www.dailian.co.kr/news/view/1728762/KAI-KF-21-%EC%B2%B4%EA%B3%84%EA%B0%9C%EB%B0%9C-%EC%9B%90%EA%B0%80%EC%A0%95%EC%82%B0-2026",
+   "summary": "방사청은 대전에서 KAI·LIG D&A·한화에어로스페이스 등 협력사와 회계법인이 참석한 원가정산 종료 회의를 열었다. 실제 투입 비용을 검증해 총사업비를 확정하는 절차로, 향후 대형 무기체계 개발 원가정책 개선 의견도 수렴했다.",
+   "id": "5e058f16f8330c89"
+  },
+  {
+   "cat": "corp",
+   "tag": "krco",
+   "date": "2026-12-17",
+   "source": "마이데일리",
+   "title": "HD현대중공업 1~11월 엔진기계 수주 46.6억달러…연간 목표의 174%",
+   "url": "https://www.mydaily.co.kr/page/view/2026121709420080038",
+   "summary": "엔진기계 수주는 전년 대비 37% 늘었고, 3분기 엔진기계 부문은 매출 9,511억원·영업이익 2,299억원으로 영업이익률 24.2%(조선 14.7%)였다. 울산 온산에 8,336억원을 들여 엔진공장을 2028년 5월까지 짓는다.",
+   "id": "b5ba9a948798778e"
+  },
+  {
+   "cat": "corp",
+   "tag": "krco",
+   "date": "2026-12-18",
+   "source": "톱스타뉴스",
+   "title": "HD현대중공업, 美 조선소 인수 검토 조회공시에 \"확정된 사항 없음\" 재공시",
+   "url": "https://www.topstarnews.net/news/articleView.html?idxno=16303505",
+   "summary": "미국 서·남부 조선소 인수·지분투자를 검토 중이나 확정된 것은 없다고 답했다. 재공시 예정일은 2027년 6월 16일이다.",
+   "id": "69eaeaf509d9f4fa"
+  },
+  {
+   "cat": "kr",
+   "date": "2026-12-17",
+   "source": "아시아경제",
+   "title": "군 다족보행로봇 구매사업 3파전…현대로템·LIG D&A·라이온로보틱스",
+   "url": "https://view.asiae.co.kr/article/2026121708583069672",
+   "summary": "방사청은 내년 1월 로봇개 국내 구매 경쟁입찰을 공고할 예정이며 초도 물량은 수십 대 수준이다. 현대로템(RB-01K), LIG D&A(고스트로보틱스 비전60), 라이온로보틱스(라이보3)가 참여하고, 신속시범사업 수행 제품에는 3점 가점이 주어진다.",
+   "id": "48e1966dadcfb78f"
+  },
+  {
+   "cat": "intl",
+   "date": "2026-12-17",
+   "source": "Rheinmetall",
+   "title": "라인메탈, 독일군에서 10억유로 이상 포탄 추가 수주",
+   "orig": "Major order for Rheinmetall – Call-off artillery ammunition under a framework agreement",
+   "url": "https://www.rheinmetall.com/en/media/news-watch/news/2026/12/2026-12-17-major-order-for-rheinmetall-call-off-artillery-ammunition-under-a-framework-agreement",
+   "summary": "2024년 6월 기본계약에 따른 발주로 DM141·DM151 탄과 DM92 모듈형 장약을 2029년 말까지 공급한다. 라인메탈은 2030년까지 연간 포탄 생산능력을 최대 110만발로 늘릴 계획이다.",
+   "id": "30d80d84a1a045bb"
+  },
+  {
+   "cat": "intl",
+   "date": "2026-12-17",
+   "source": "Defense News",
+   "title": "독일 의회, 연말 207억유로 무기 구매 승인…타우러스 NEO·레오파르트2 A8 75대",
+   "orig": "Germany goes on year-end €20 billion military shopping spree: new Taurus missile and more Leopard tanks",
+   "url": "https://defensenews.com/global/europe/2026/12/17/germany-goes-on-year-end-e20-billion-military-shopping-spree-new-taurus-missile-and-more-leopard-tanks",
+   "summary": "최대 항목은 EuroPULS(MARS 3) 다연장로켓 약 64억유로와 이스라엘산 로켓 10억유로이며, 타우러스 NEO 초도분 22억유로, 미사일 경보위성 27억유로, 패트리엇 개량 19억유로가 포함됐다. 독일의 올해 대형 국방 지출 승인은 93건, 605억유로다.",
+   "id": "def6c1685413a709"
+  },
+  {
+   "cat": "intl",
+   "date": "2026-12-17",
+   "source": "defence-industry.eu",
+   "title": "BAE, 스웨덴 룰레오급 호위함 4척에 보포스 함포 8문 공급 계약",
+   "orig": "BAE Systems secures gun contract for Sweden's Luleå-class frigates",
+   "url": "https://defence-industry.eu/bae-systems-secures-gun-contract-for-swedens-lulea-class-frigates-a-cornerstone-of-its-future-fleet/",
+   "summary": "나발그룹에서 57Mk3 4문과 40Mk4 4문을 수주했으며 금액은 공개하지 않았다. 룰레오급은 나발그룹 FDI 설계 기반으로 1번함은 2030년 인도 예정이다.",
+   "id": "f2257b5353e910d1"
+  },
+  {
+   "cat": "intl",
+   "date": "2026-12-17",
+   "source": "Army Recognition",
+   "title": "미 해군, 수상함 건조 가속 계획 발표…설계 안정화 등 4대 과제",
+   "orig": "U.S. Navy Unveils Shipbuilding Acceleration Plan to Deliver Warships Faster Against China",
+   "url": "https://www.armyrecognition.com/news/navy-news/2026/u-s-navy-unveils-shipbuilding-acceleration-plan-to-deliver-warships-faster-against-china",
+   "summary": "해군 해양 포트폴리오획득책임자(PAE)는 바스아이언웍스·마리네트·뉴포트뉴스 방문 후 설계 안정성, 인력 생산성, 산업기반 회복력, 첨단 제조를 우선 과제로 제시했다. 추가 발주나 인도 일정 조정 같은 구체 수치는 포함되지 않았다.",
+   "id": "59f5c38a7507aaec"
+  },
+  {
+   "cat": "intl",
+   "date": "2026-12-17",
+   "source": "Splash247",
+   "title": "中 시콘시핑, 치둥지성조선에 7천DWT 화학제품운반선 2척 4,160만달러 발주",
+   "orig": "Seacon orders $42m chemical tanker pair in China",
+   "url": "https://splash247.com/seacon-orders-42m-chemical-tanker-pair-in-china",
+   "summary": "홍콩 상장 시콘시핑의 싱가포르 자회사가 2억7,900만위안에 계약했으며 2028년 3월과 10월에 인도받는다.",
+   "id": "e3d45ff2f49ffc35"
+  },
+  {
+   "cat": "intl",
+   "date": "2026-12-17",
+   "source": "World Nuclear News",
+   "title": "우즈베키스탄, 홀텍·뉴스케일과 SMR 협의…홀텍 SMR-300 2기 부지 평가 협약",
+   "orig": "Uzbekistan holds SMR talks with Holtec and NuScale",
+   "url": "https://www.world-nuclear-news.org/articles/uzbekistan-holds-smr-talks-with-holtec-and-nuscale",
+   "summary": "우즈베키스탄 원자력청은 G20 정상회의 계기로 홀텍과 SMR-300 2기 부지·건설비·일정 평가를 위한 기술협력 협약을 맺었다. 우즈베키스탄은 2030년까지 22GW 신규 발전설비를 가동할 계획이다.",
+   "id": "0df4615b31bdd882"
+  },
+  {
+   "cat": "intl",
+   "date": "2026-12-17",
+   "source": "World Nuclear News",
+   "title": "래디언트 칼레이도스 마이크로원자로, INL DOME서 첫 임계 도달",
+   "orig": "First criticality for Kaleidos microreactor",
+   "url": "https://www.world-nuclear-news.org/articles/first-criticality-for-kaleidos-microreactor",
+   "summary": "헬륨 냉각·TRISO 연료의 약 1MWe급 고온가스로로 16일 임계에 도달했다. 미 에너지부 승인 원자로 중 여섯 번째이며 DOME 시험시설에서는 처음이다.",
+   "id": "22e1860139e10973"
+  },
+  {
+   "cat": "intl",
+   "date": "2026-12-17",
+   "source": "글로벌이코노믹",
+   "title": "15년령 VLCC 중고선가 1억6,250만달러…1년 새 169% 상승",
+   "url": "https://www.g-enews.com/article/World/2026/12/20261217110038630fbbec65dfb_1",
+   "summary": "헬레닉 쉬핑 뉴스 집계로 15년령 수에즈막스는 126%, 아프라막스는 81% 올랐고 VLCC 리세일 가격도 2억4,100만달러로 62% 상승했다. 유조선 신조 발주 증가로 이어지는 흐름이다.",
+   "id": "b7f12bca6373c4f6"
   }
  ],
  "fin": {
