@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18T06:49+09:00",
+ "updatedAt": "2026-12-19T06:50+09:00",
  "items": [
   {
    "id": "n01",
@@ -171,16 +171,6 @@
    "title": "LIG D&A, 수출 잔고 14.6조…전체 잔고의 59%",
    "url": "https://ceoscoredaily.com/page/view/2026111114112293108",
    "summary": "1~3분기 수출 매출이 68.5% 늘어 매출 비중 27%가 됐다. 3분기 말 잔고 24.54조원 중 수출분이 14.56조원이며, 중동 3개국 천궁-II 잔고가 그중 약 69%다."
-  },
-  {
-   "id": "c07",
-   "cat": "corp",
-   "tag": "krco",
-   "date": "2026-11-03",
-   "source": "비즈워치",
-   "title": "KAI, 3분기 매출 1조 돌파…완제기 수출 급증",
-   "url": "https://news.bizwatch.co.kr/article/industry/2026/11/03/0042",
-   "summary": "매출 1조643억원(+51.6%), 영업이익 794억원(+31.9%)으로 방산 4사 중 유일하게 이익이 늘었다. 3분기 수주 1조5,806억원은 완제기 수출 덕분이며 잔고는 26조2,855억원."
   },
   {
    "id": "e02",
@@ -1900,6 +1890,163 @@
    "url": "https://www.g-enews.com/article/World/2026/12/20261217110038630fbbec65dfb_1",
    "summary": "헬레닉 쉬핑 뉴스 집계로 15년령 수에즈막스는 126%, 아프라막스는 81% 올랐고 VLCC 리세일 가격도 2억4,100만달러로 62% 상승했다. 유조선 신조 발주 증가로 이어지는 흐름이다.",
    "id": "b7f12bca6373c4f6"
+  },
+  {
+   "id": "ce095753d3ceca13",
+   "cat": "corp",
+   "date": "2026-12-18",
+   "source": "스페셜타임스",
+   "title": "효성중공업, 계열사 트리니티에셋과 청담동 오피스 신축공사 2,553억원 계약",
+   "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=500122",
+   "summary": "효성중공업이 계열사 트리니티에셋매니지먼트와 서울 청담동 업무시설 신축 공사도급계약(2,553억원, 매출 대비 4.28%)을 맺었다. 공사기간은 실착공 후 50개월, 대금은 기성불이다.",
+   "tag": "krco"
+  },
+  {
+   "id": "b0f5689a743a3b40",
+   "cat": "corp",
+   "date": "2026-12-18",
+   "source": "디지털투데이",
+   "title": "현대로템, 코레일과 EMU-260 고속열차 5,542억원 납품 계약",
+   "url": "https://www.digitaltoday.co.kr/disclosure/articleView.html?idxno=723890",
+   "summary": "현대로템이 한국철도공사와 EMU-260 전동차 공급 계약(5,542억원, 2025년 매출의 9.5%)을 체결했다. 계약기간은 2026년 12월 18일부터 2031년 10월 17일까지다.",
+   "tag": "krco"
+  },
+  {
+   "id": "2440fa22bca4bded",
+   "cat": "corp",
+   "date": "2026-12-18",
+   "source": "한국경제",
+   "title": "KAI, 보잉 B787 엔진 장착 구조물 2,339억원 추가 수주",
+   "url": "https://www.topstarnews.net/news/articleView.html?idxno=16304125",
+   "summary": "KAI가 보잉과 B787 엔진 장착 구조물(Terminal Fittings) 공급 연장 계약(2,339억원, 매출 대비 6.3%)을 맺었다. 납품기간은 2028~2033년이며 물량은 B787 판매에 따라 바뀔 수 있다.",
+   "tag": "krco"
+  },
+  {
+   "id": "1518dd8f9b08f52b",
+   "cat": "corp",
+   "date": "2026-12-18",
+   "source": "뉴스웨이",
+   "title": "LIG D&A, 12월 8~17일 열흘간 7,996억원 신규 수주 공시",
+   "url": "https://newsway.co.kr/news/view?ud=2026121812575029376",
+   "summary": "LIG D&A가 해양무인체계 양산(577억원), 방위사업 2건(2,524억·2,558억원), 아리랑 8호 탑재체(2,337억원) 등 열흘간 7,996억원을 수주했다. 1~9월 신규 수주(1조1,440억원)의 약 70%이며, 연간 목표는 6조원 이상으로 상향했다.",
+   "tag": "krco"
+  },
+  {
+   "id": "ba35ee0dbe8e64dd",
+   "cat": "corp",
+   "date": "2026-12-18",
+   "source": "한국경제",
+   "title": "유안타증권, 두산에너빌리티 목표가 14.9만→8.6만원 하향…원전 신규수주 부진",
+   "url": "https://www.hankyung.com/article/202612187865i",
+   "summary": "유안타증권이 두산에너빌리티 목표주가를 42% 낮췄다. 올해 원전 신규수주가 계획 4.9조원의 약 8%(약 4천억원)에 그쳤고, 내년 영업이익 추정치를 1.62조원에서 1.47조원으로 줄였다.",
+   "tag": "krco"
+  },
+  {
+   "id": "ac37f6756115555e",
+   "cat": "corp",
+   "date": "2026-12-18",
+   "source": "스페셜타임스",
+   "title": "HD현대중공업 6.18% 오른 27만5천원 마감…조선주 동반 강세",
+   "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=499960",
+   "summary": "18일 HD현대중공업이 6.18% 상승했고 HD한국조선해양(4.5%), 삼성중공업(3.6%)도 올랐다. 페루 잠수함 공동건조 협력과 19일 한미 정상회담에 대한 기대가 배경으로 거론됐다.",
+   "tag": "krco"
+  },
+  {
+   "id": "7ced9a5c29c5ec3f",
+   "cat": "kr",
+   "date": "2026-12-18",
+   "source": "파이낸셜뉴스",
+   "title": "한미 정상회담 19일 마러라고 개최…마스가·핵잠 후속 협의 의제",
+   "url": "https://www.fnnews.com/news/202612180440401460",
+   "summary": "한미 정상회담이 한국시간 19일 오전 6시 미국 마러라고에서 열린다. 1,500억달러 규모 마스가 사업 진전과 핵추진 잠수함·농축·재처리 후속 협의가 주요 의제이며, 미 군함 해외건조 제한법이 걸림돌로 꼽힌다."
+  },
+  {
+   "id": "845aab2022817efa",
+   "cat": "kr",
+   "date": "2026-12-18",
+   "source": "글로벌이코노믹",
+   "title": "美 데이터센터 자금난에 2GW 발전기 프로젝트 중단…국내 전력기기 3사 잔고 37.9조원",
+   "url": "https://www.g-enews.com/article/World/2026/12/202612180710053053fbbec65dfb_1",
+   "summary": "영국 엔스케일의 웨스트버지니아 데이터센터(캐터필러 발전기 2GW)가 자금 문제로 공사를 멈췄다. 3분기 말 수주잔고는 효성중공업 18.9조, HD현대일렉트릭 11.9조, LS일렉트릭 7.0조원이다."
+  },
+  {
+   "id": "fd3ec250f1aad786",
+   "cat": "kr",
+   "date": "2026-12-18",
+   "source": "뉴스핌",
+   "title": "국산 무인기 시장에 한화에어로·LIG D&A·풍산 진입…대한항공·KAI 양강 구도 변화",
+   "url": "https://www.newspim.com/news/view/20261218000588",
+   "summary": "한화에어로스페이스(GA-ASI와 모하비 STOL 공동개발), LIG D&A, 풍산 등이 군 무인기 시장에 참여하고 있다. 9월 국방 드론 기술전에서는 시연 17건 중 6건이 추락·오작동했다."
+  },
+  {
+   "id": "3aba38eafba87683",
+   "cat": "intl",
+   "date": "2026-12-18",
+   "source": "Defence Industry Europe",
+   "title": "라인메탈 미국법인, 탬파항에 GMF140 호위함 건조 조선소 추진 MOU",
+   "url": "https://defence-industry.eu/american-rheinmetall-says-it-plans-first-u-s-shipyard-at-port-tampa-bay-to-build-gmf140-frigates/",
+   "summary": "American Rheinmetall이 포트 탬파베이와 6천톤급 GMF140 호위함 양산 조선소 개발 MOU를 맺었다. 미 해군 구매와 인허가·투자결정이 전제이며 1,700개 이상 일자리를 예상한다.",
+   "orig": "American Rheinmetall says it plans first U.S. shipyard at Port Tampa Bay to build GMF140 frigates"
+  },
+  {
+   "id": "a93af8d29616c702",
+   "cat": "intl",
+   "date": "2026-12-18",
+   "source": "Army Recognition",
+   "title": "미 해군, 핀칸티에리에 중형상륙함(LSM) 4척 12억달러 발주",
+   "url": "https://www.armyrecognition.com/news/navy-news/2026/u-s-navy-awards-1-2-billion-deal-for-four-mcclung-class-landing-ships-for-u-s-marines",
+   "summary": "핀칸티에리 마리네트 마린 주도로 맥클렁급 LSM 4척(12억달러)을 건조하며, 옵션 3척 포함 시 20억달러를 넘는다. 2027년 봄 착공, 2030년 1번함 인도 예정이다.",
+   "orig": "U.S. Navy Awards $1.2 Billion Deal for Four McClung-Class Landing Ships"
+  },
+  {
+   "id": "221bc3409c323c6f",
+   "cat": "intl",
+   "date": "2026-12-18",
+   "source": "Army Recognition",
+   "title": "GM 디펜스, 레이시온 토마호크 미사일 부품 생산 하청 참여",
+   "url": "https://www.armyrecognition.com/news/navy-news/2026/general-motors-joins-u-s-navy-tomahawk-cruise-missile-production-under-new-raytheon-deal",
+   "summary": "레이시온이 GM 디펜스에 토마호크 부품 하청을 줬다. 7년 229억달러 규모 국방부 계약을 뒷받침하며, 연 1,000발 이상 생산이 목표다.",
+   "orig": "General Motors Joins U.S. Navy Tomahawk Cruise Missile Production Under New Raytheon Deal"
+  },
+  {
+   "id": "5efc934b4a627b10",
+   "cat": "intl",
+   "date": "2026-12-18",
+   "source": "World Nuclear News",
+   "title": "美 데이터센터 개발사 트랙트, X-에너지 Xe-100 최대 24기 도입 검토",
+   "url": "https://www.world-nuclear-news.org/articles/us-data-centre-developer-to-evaluate-xe-100-deployment",
+   "summary": "트랙트와 X-에너지가 미 서부 데이터센터 부지에 12기(960MWe)짜리 Xe-100 발전소 최대 2곳 개발을 검토하는 예비 개발협약을 맺었다.",
+   "orig": "US data centre developer to evaluate Xe-100 deployment"
+  },
+  {
+   "id": "714070b7f9ce4c36",
+   "cat": "intl",
+   "date": "2026-12-18",
+   "source": "World Nuclear News",
+   "title": "핀란드 TVO, 웨스팅하우스와 올킬루오토3호기 핵연료 2037년까지 공급 계약",
+   "url": "https://www.world-nuclear-news.org/articles/tvo-westinghouse-sign-long-term-atlas-fuel-contract",
+   "summary": "TVO가 1,660MWe급 올킬루오토 3호기(EPR)에 웨스팅하우스 ATLAS 연료를 2037년까지 공급받는 장기계약을 맺었다. 7월 프라마톰과도 8년 공급계약을 체결한 바 있다.",
+   "orig": "TVO, Westinghouse sign long-term ATLAS fuel contract"
+  },
+  {
+   "id": "bf197f383061ad63",
+   "cat": "intl",
+   "date": "2026-12-18",
+   "source": "World Nuclear News",
+   "title": "대만전력, 궈성 원전 2기 재가동·운영허가 갱신 신청",
+   "url": "https://www.world-nuclear-news.org/articles/taipower-applies-to-restart-second-nuclear-power-plant",
+   "summary": "대만전력이 2021·2023년 정지한 궈성 원전(985MWe BWR 2기)의 운영허가 갱신과 재가동 계획을 원자력안전위원회에 냈다.",
+   "orig": "Taipower applies to restart second nuclear power plant"
+  },
+  {
+   "id": "8ed54c1d83b22bee",
+   "cat": "intl",
+   "date": "2026-12-18",
+   "source": "Splash247",
+   "title": "BW LPG, KSS해운서 2021년 현대중공업 건조 VLGC 1척 7,400만달러에 매입",
+   "url": "https://splash247.com/bw-lpg-moves-to-buy-chartered-in-vlgc/",
+   "summary": "BW LPG가 용선 중이던 8.4만㎥급 VLGC '가스 가브리엘라'를 KSS해운으로부터 999.6억원(약 7,400만달러)에 사들인다.",
+   "orig": "BW LPG moves to buy chartered-in VLGC"
   }
  ],
  "fin": {
