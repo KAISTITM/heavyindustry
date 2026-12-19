@@ -1,6 +1,114 @@
 {
- "updatedAt": "2026-12-19T06:50+09:00",
+ "updatedAt": "2026-12-20T06:51+09:00",
  "items": [
+  {
+   "cat": "intl",
+   "date": "2026-12-18",
+   "source": "The Waterways Journal",
+   "url": "https://www.waterwaysjournal.net/2026/12/18/atlantic-council-unveils-shipbuilding-plan/",
+   "orig": "Atlantic Council Unveils Shipbuilding Plan",
+   "title": "애틀랜틱카운슬, 미 조선 재건안 제시…신규 실증 조선소·지역 제조센터 4곳 제안",
+   "summary": "2028회계연도부터 다년 예산으로 2035년까지 로봇·디지털 기술을 시험할 신규 조선소를 짓고, 모듈·인터페이스 표준화와 지역 제조센터 4곳 이상을 지원하라고 의회에 권고했다. 해군에 조선·획득 전담 차관보실 신설도 제안했다.",
+   "id": "cfdc1113cbcf0d39"
+  },
+  {
+   "cat": "intl",
+   "date": "2026-12-18",
+   "source": "Defence Industry Europe",
+   "url": "https://defence-industry.eu/latvia-joins-slovak-ammunition-framework-deal-and-places-nearly-e160-million-delivery-order/",
+   "orig": "Latvia joins Slovak ammunition framework deal and places nearly €160 million delivery order",
+   "title": "라트비아, 슬로바키아 탄약 기본계약 합류…155mm 포탄 1.6억유로 발주",
+   "summary": "라트비아가 15일 슬로바키아 국방부의 7년 기본계약(상한 580억유로)에 합류해 ZVS홀딩에 155mm 포탄과 부품 약 1억6천만유로어치를 3년간 납품받기로 했다. 다른 EU 국가도 SAFE 대출로 참여할 수 있다.",
+   "id": "eb2af56c5314b4c2"
+  },
+  {
+   "cat": "intl",
+   "date": "2026-12-18",
+   "source": "Defence Industry Europe",
+   "url": "https://defence-industry.eu/eurosam-wins-new-order-to-supply-denmark-with-more-samp-t-ng-air-defence-units-and-aster-missiles/",
+   "orig": "Eurosam wins new order to supply Denmark with more SAMP/T NG air defence units and Aster missiles",
+   "title": "유로샘, 덴마크에 SAMP/T NG 방공체계·아스터 미사일 추가 공급 수주",
+   "summary": "MBDA·탈레스 합작사 유로샘이 덴마크로부터 SAMP/T NG 추가 물량과 아스터 미사일을 수주했다. 수량과 금액은 공개되지 않았다.",
+   "id": "bf2746d905b8760f"
+  },
+  {
+   "cat": "intl",
+   "date": "2026-12-19",
+   "source": "Army Recognition",
+   "url": "https://www.armyrecognition.com/news/army-news/2026/germany-orders-1-9-billion-in-truck-mounted-u-s-patriot-air-defenses-shaped-by-ukraine-lessons",
+   "orig": "Germany Orders $1.9 Billion in Truck-Mounted U.S. Patriot Air Defenses Shaped by Ukraine Lessons",
+   "title": "독일, 레이시온에 패트리엇 차량 탑재형 장비 19억달러 발주",
+   "summary": "레이시온이 17일 발표한 계약으로 노후 발사대·레이더 운반차량·발전기·교전통제소를 교체한다. 독일 의회 예산위가 16일 승인했으며 포대 수와 인도 일정은 공개되지 않았다.",
+   "id": "dd0f7285e38041bd"
+  },
+  {
+   "cat": "corp",
+   "tag": "hanwha",
+   "date": "2026-12-19",
+   "source": "글로벌이코노믹",
+   "url": "https://www.g-enews.com/article/World/2026/12/20261219030947575220990b2dc5_1",
+   "title": "한화에어로스페이스, 소형발사체 HLV-1 2028년 첫 발사 목표…한화시스템 초저궤도 위성 64기 배치",
+   "summary": "2026년 4월 시작한 33개월 개발 일정으로 25t급 메탄엔진을 쓰며, 2029~2031년 한화시스템 초저궤도 위성 64기를 나로우주센터 민간발사장과 노르웨이 안도야에서 쏠 계획이다. 12월 8일 KSAT와 협력의향서를 맺었다.",
+   "id": "b0faa92a7dbafa60"
+  },
+  {
+   "cat": "corp",
+   "tag": "hanwha",
+   "date": "2026-12-18",
+   "source": "글로벌이코노믹",
+   "url": "https://www.g-enews.com/article/Politics/2026/12/202612181132148829fbbec65dfb_1",
+   "title": "한화에어로스페이스 K9, 2027년 인도 이후 창원 공장 물량 확보가 과제",
+   "summary": "3분기 지상방산 영업이익은 217억원으로 전년 대비 96% 줄었고 해외 매출은 5,936억원이었다. 폴란드 기본계약 672문 중 364문만 이행계약이 체결돼 최대 308문이 남아 있으며, 3분기 말 지상방산 수주잔고는 약 35조원이다.",
+   "id": "969bf4e9ae801fa5"
+  },
+  {
+   "cat": "kr",
+   "date": "2026-12-18",
+   "source": "아주경제",
+   "url": "https://www.ajunews.com/view/20261218141712965",
+   "title": "체코 두코바니 원전 24조원 사업, 웨스팅하우스 라이선스·EU 산업가속법이 변수",
+   "summary": "닛케이아시아를 인용해 4,070억코루나 규모 사업이 2027년 건설허가 신청, 2029년 착공, 2036년 12월 첫 전력 공급 일정이라고 전했다. 한전은 웨스팅하우스에 3억5천만달러를 지급했고, 유럽산 부품 사용을 요구하는 EU 산업가속법 초안이 공급망 부담 요인으로 거론됐다.",
+   "id": "d592573a8e290b4d"
+  },
+  {
+   "cat": "kr",
+   "date": "2026-12-18",
+   "source": "포인트데일리",
+   "url": "https://pointdaily.co.kr/news/articleView.html?idxno=330589",
+   "title": "조선 3사 2026년 수주 결산: HD한국조선해양 231억달러(목표 99%), 삼성중공업 131억달러(94%), 한화오션 약 110억달러",
+   "summary": "HD한국조선해양은 207척 231억3천만달러로 연간 목표의 99.2%, 삼성중공업은 상선 87억·해양 44억달러로 94.2%를 채웠고 한화오션은 약 110억달러로 2년 연속 100억달러를 넘겼다. 수출입은행은 2027년 세계 발주량이 6,500만CGT로 27.8% 줄 것으로 봤다.",
+   "id": "fe723c24db265e3c"
+  },
+  {
+   "cat": "kr",
+   "date": "2026-12-18",
+   "source": "뉴스핌",
+   "url": "https://newspim.com/news/view/20261218000293",
+   "title": "필리핀, 군 현대화 차입 한도 상향 검토…잠수함 2척 사업에 한화오션·나발그룹·나반티아 경쟁",
+   "summary": "필리핀 하원 국방위가 해외·국내 차입 한도를 3억달러에서 10억달러로 올리거나 없애는 개정안을 심의했다. 약 2조원 규모로 추정되는 잠수함 2척 사업에는 한화오션과 프랑스 나발그룹, 스페인 나반티아가 경쟁 중이며 HD현대중공업도 관심을 보였다.",
+   "id": "44f34de6a743f588"
+  },
+  {
+   "cat": "kr",
+   "date": "2026-12-19",
+   "source": "파이낸셜뉴스",
+   "url": "https://fnnews.com/news/202612191329278795",
+   "title": "한미 정상, 마러라고 회담서 군함 포함 조선협력 가속 합의…핵잠·농축재처리 협의 내년 초 재개",
+   "summary": "18일(현지시간) 약 2시간 회담에서 두 정상은 군함 건조를 포함한 조선 협력의 구체적 성과를 서두르기로 했고, 이 대통령은 핵추진잠수함·원자력 협의 가속을 요청했다. 미국 측은 대미 무역적자와 주한미군 비용을 거론했으며 무역적자 대응은 계속 협의하기로 했다.",
+   "related": [
+    {
+     "title": "靑·백악관, 조선업 TF 재가동…농축·재처리 권한 실무협의 연초 시작",
+     "source": "매일경제",
+     "url": "https://www.beloud.com/news/153237277"
+    },
+    {
+     "title": "Korea, U.S. Leaders Reaffirm Shipbuilding Cooperation Including Warships",
+     "source": "Seoul Economic Daily",
+     "url": "https://en.sedaily.com/politics/2026/12/19/korea-us-leaders-reaffirm-shipbuilding-cooperation"
+    }
+   ],
+   "id": "6728bb55f1358a4e"
+  },
   {
    "id": "n01",
    "cat": "intl",
@@ -1750,6 +1858,11 @@
      "title": "페루서 연말 낭보 울리나…HD현대重·현대로템, 내년 대형 수주도 대기",
      "source": "서플(이투데이)",
      "url": "https://supple.kr/news/cmxmv5f3qb0gwvrxhqhyzxngu"
+    },
+    {
+     "title": "HD현대 페루 잠수함, 내년 본궤도..정기선 \"상선도 협력\"",
+     "source": "파이낸셜뉴스",
+     "url": "https://www.fnnews.com/news/202612181607438047"
     }
    ]
   },
@@ -1939,7 +2052,14 @@
    "title": "유안타증권, 두산에너빌리티 목표가 14.9만→8.6만원 하향…원전 신규수주 부진",
    "url": "https://www.hankyung.com/article/202612187865i",
    "summary": "유안타증권이 두산에너빌리티 목표주가를 42% 낮췄다. 올해 원전 신규수주가 계획 4.9조원의 약 8%(약 4천억원)에 그쳤고, 내년 영업이익 추정치를 1.62조원에서 1.47조원으로 줄였다.",
-   "tag": "krco"
+   "tag": "krco",
+   "related": [
+    {
+     "title": "\"두산에너빌리티, 내년 영업익 1.5조 전망…원전 수주 확대 기대\"",
+     "source": "이투데이",
+     "url": "https://www.etoday.co.kr/news/view/2662589"
+    }
+   ]
   },
   {
    "id": "ac37f6756115555e",
@@ -1949,7 +2069,14 @@
    "title": "HD현대중공업 6.18% 오른 27만5천원 마감…조선주 동반 강세",
    "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=499960",
    "summary": "18일 HD현대중공업이 6.18% 상승했고 HD한국조선해양(4.5%), 삼성중공업(3.6%)도 올랐다. 페루 잠수함 공동건조 협력과 19일 한미 정상회담에 대한 기대가 배경으로 거론됐다.",
-   "tag": "krco"
+   "tag": "krco",
+   "related": [
+    {
+     "title": "K조선 주가, 연초 대비 업종 최하위…KB \"수주·실적은 문제 없었다\"",
+     "source": "한국경제",
+     "url": "https://www.hankyung.com/article/2026121881786"
+    }
+   ]
   },
   {
    "id": "7ced9a5c29c5ec3f",
