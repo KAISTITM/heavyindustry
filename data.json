@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20T06:51+09:00",
+ "updatedAt": "2026-12-21T06:54+09:00",
  "items": [
   {
    "cat": "intl",
@@ -1285,7 +1285,14 @@
    "url": "https://g-enews.com/article/World/2026/12/202612121118224161fbbec65dfb_1",
    "title": "한화에어로스페이스 루마니아 K9 공장 공정률 90%…노르웨이 나모와 포병 시험 협력",
    "summary": "루마니아 담보비차주 신공장 공사가 90% 완료됐고, 노르웨이 나모와 포병 시험 역량 확대에 협력하기로 했다. 같은 기사에서 이노스페이스의 브라질 로켓 시험 완료도 함께 전했다.",
-   "id": "185a30ec62c90fc1"
+   "id": "185a30ec62c90fc1",
+   "related": [
+    {
+     "title": "한화에어로, 루마니아 K9 공장 90% 지었다…내년 상반기 가동",
+     "source": "글로벌이코노믹",
+     "url": "https://www.g-enews.com/article/Politics/2026/12/202612201727124132fbbec65dfb_1"
+    }
+   ]
   },
   {
    "cat": "corp",
@@ -2174,6 +2181,141 @@
    "url": "https://splash247.com/bw-lpg-moves-to-buy-chartered-in-vlgc/",
    "summary": "BW LPG가 용선 중이던 8.4만㎥급 VLGC '가스 가브리엘라'를 KSS해운으로부터 999.6억원(약 7,400만달러)에 사들인다.",
    "orig": "BW LPG moves to buy chartered-in VLGC"
+  },
+  {
+   "cat": "kr",
+   "date": "2026-12-21",
+   "source": "쿠키뉴스",
+   "url": "https://www.kukinews.com/article/view/kuk202612170189",
+   "title": "2026 조선 결산: HD한국조선해양 수주 234.5억달러로 목표 초과…3사 1~3분기 영업이익 7조477억원",
+   "summary": "클락슨리서치 기준 1~11월 한국 수주는 1,289만CGT(점유율 14%)로 26% 늘었다. HD한국조선해양은 연간 목표 233.1억달러를 넘겼고, 삼성중공업은 131억달러(목표의 약 95%), 한화오션은 12월 중순까지 58척 약 113.5억달러를 수주했다.",
+   "related": [
+    {
+     "title": "10조원 이익 바라보는 K-조선…다음 먹거리는 AI·MRO",
+     "source": "뉴스핌",
+     "url": "https://www.newspim.com/news/view/20261217001086"
+    }
+   ],
+   "id": "91878373c26f4fa6"
+  },
+  {
+   "cat": "kr",
+   "date": "2026-12-20",
+   "source": "직썰",
+   "url": "https://www.ziksir.com/news/articleView.html?idxno=157556",
+   "title": "전력기기 3사 1~3분기 영업이익 2조285억원…연간 합산 3조원 첫 돌파 전망",
+   "summary": "HD현대일렉트릭·효성중공업·LS ELECTRIC의 1~3분기 합산 매출은 12조9,753억원, 영업이익은 2조285억원으로 39% 늘었다. LS증권은 연간 합산 영업이익을 3조150억원으로 보고 HD현대일렉트릭(1조1,740억원)·효성중공업(1조660억원)이 각각 첫 1조원대를 낼 것으로 전망했다.",
+   "related": [
+    {
+     "title": "AI 데이터센터 폭증에 K변압기 3년 뒤 수요까지 대비",
+     "source": "머니투데이(서플)",
+     "url": "https://supple.kr/news/cmxs81zhym19rsz9ucg8mzyz1"
+    }
+   ],
+   "id": "f06861db393e5fd9"
+  },
+  {
+   "cat": "kr",
+   "date": "2026-12-20",
+   "source": "이투데이",
+   "url": "https://www.etoday.co.kr/news/view/2663069",
+   "title": "KOTRA, 美 원전·SMR 시장 보고서…주기기·밸브·계측제어 등 5개 유망 분야 제시",
+   "summary": "KOTRA는 미국 데이터센터 전력 소비 비중이 2024년 4.7%에서 2030년 11.8%로 늘고, 미 정부가 원전 용량을 2050년 400GW로 늘릴 계획이라 국내 기자재 수출 기회가 커진다고 분석했다. 두산에너빌리티의 테라파워 기기 공급, HD현대중공업의 원자로 용기 공급을 사례로 들었다.",
+   "id": "c8fc0aa74834688e"
+  },
+  {
+   "cat": "corp",
+   "tag": "krco",
+   "date": "2026-12-20",
+   "source": "뉴스프리존(서플)",
+   "url": "https://supple.kr/news/cmxvg5mcwwgk7sz9ump69uj4h",
+   "title": "두산, SK실트론 지분 70.61% 2.3조원 인수 내년 1월 말 종결…두산에너빌리티 체코 주기기 계약은 유지",
+   "summary": "㈜두산은 인수자금 중 1조원을 두산에너빌리티 주식 담보 대출로 조달하며 거래 종결은 2027년 1월 31일 예정이다. 체코 두코바니 원전은 시공단 협상 결렬로 한수원이 내년 7월 새 시공사를 뽑지만 두산에너빌리티의 약 5.6조원 주기기 공급 계약은 그대로다.",
+   "id": "f27abc6e60792d4b"
+  },
+  {
+   "cat": "corp",
+   "tag": "hanwha",
+   "date": "2026-12-20",
+   "source": "파이낸셜뉴스",
+   "url": "https://www.fnnews.com/news/202612201826157280",
+   "title": "정부 성과공유형 재정지원 논의에 한화오션 회생 사례 거론…1~9월 영업이익 1조6,629억원",
+   "summary": "정부·여당이 기업 지원 성과를 국민과 나누는 재정지원 방식을 내년 AI·R&D 사업부터 적용하기로 하면서 산은·수은 2.9조원 지원 후 한화 인수로 정상화된 한화오션이 선례로 언급됐다. 산업은행은 2025년 4월 블록딜로 1조614억원을 회수했고, 임직원은 출범 당시 약 8,600명에서 약 1만1,000명으로 늘었다.",
+   "related": [
+    {
+     "title": "당정 '성과공유형 재정지원' 두고 한화오션·AIG 회생 선례 주목",
+     "source": "파이낸셜뉴스",
+     "url": "https://fnnews.com/news/202612201041052746"
+    }
+   ],
+   "id": "814427267e6943e0"
+  },
+  {
+   "cat": "intl",
+   "date": "2026-12-20",
+   "source": "Splash247",
+   "url": "https://splash247.com/cosco-lines-up-1-2bn-car-carrier-spree/",
+   "orig": "COSCO lines up $1.2bn car carrier spree",
+   "title": "COSCO 특수운송, 1만1천CEU급 LNG 이중연료 자동차운반선 9척 최대 12.1억달러 발주",
+   "summary": "COSCO 해운특수운송이 광저우조선국제(GSI)에 6척, 샤먼조선에 3척을 척당 최대 9억위안(약 1.34억달러)에 발주한다. 인도는 2029~2030년이다.",
+   "id": "c5a40bfb83284ec6"
+  },
+  {
+   "cat": "intl",
+   "date": "2026-12-18",
+   "source": "Splash247",
+   "url": "https://splash247.com/avenir-lng-returns-to-china-for-bunker-newbuild-brace/",
+   "orig": "Avenir LNG returns to China for bunker newbuild brace",
+   "title": "아베니르 LNG, 中 CIMC SOE에 1.25만㎥급 LNG 벙커링선 2척 발주",
+   "summary": "스톨트닐센·NYK 합작사 아베니르 LNG가 난퉁 CIMC SOE에 LNG 벙커링선 2척을 발주했다. 2029년 인도 예정이며 1척은 스위스 악스포와 9년 용선 계약이 붙었고 가격은 공개되지 않았다.",
+   "id": "1e72b14e22508370"
+  },
+  {
+   "cat": "intl",
+   "date": "2026-12-19",
+   "source": "EADaily",
+   "url": "https://eadaily.com/en/news/2026/12/19/there-will-be-no-shells-latvia-is-curtailing-the-rheinmetall-plant-project",
+   "orig": "There will be no shells: Latvia is curtailing the Rheinmetall plant project",
+   "title": "라트비아, 라인메탈 포탄공장 합작(2.75억유로) 철회 추진",
+   "summary": "라트비아 국방부가 라인메탈(51%)과 국영 방산공사(49%)의 2.75억유로 규모 포탄공장 합작 종료를 내각에 요청하기로 했다. 부지 장기 전망·생산량·경영 방식에서 합의하지 못했으며, 라인메탈 제품 직접 구매는 이어간다.",
+   "related": [
+    {
+     "title": "Rheinmetall's Week: A Billion-Euro Shell Call-Off, a Skyranger Export and a Florida Yard",
+     "source": "ad-hoc-news",
+     "url": "https://www.ad-hoc-news.de/boerse/news/unternehmensnachrichten/rheinmetall-s-week-a-billion-euro-shell-call-off-a-skyranger-export-and-a-florida-yard-that-still/70688713"
+    }
+   ],
+   "id": "e677252a06594615"
+  },
+  {
+   "cat": "intl",
+   "date": "2026-12-19",
+   "source": "The Defense Post",
+   "url": "https://thedefensepost.com/2026/12/19/dzyne-to-supply-commercial-drone-defenses-to-us-army-under-500m-deal/",
+   "orig": "Dzyne to Supply Commercial Drone Defenses to US Army Under $500M Deal",
+   "title": "미 육군, 다인(Dzyne)과 상용 대드론 체계 5억달러 IDIQ 계약",
+   "summary": "미 육군이 소형 무인기 대응용 상용 대드론 장비 조달을 위해 Dzyne 테크놀로지스와 5억달러 규모 확정가 IDIQ 계약을 맺었다. 입찰에는 76개 업체가 참여했다.",
+   "id": "fb0300223913184b"
+  },
+  {
+   "cat": "intl",
+   "date": "2026-12-17",
+   "source": "MarineLink",
+   "url": "https://www.marinelink.com/news/mitsubishi-shipbuilding-receives-orders-545179",
+   "orig": "Mitsubishi Shipbuilding Receives 30 Orders for LNG Fuel Supply System for Imabari Vessels",
+   "title": "미쓰비시조선, 이마바리 건조선용 고압 LNG 연료공급시스템 누적 30척분 수주",
+   "summary": "미쓰비시중공업 계열 미쓰비시조선이 이마바리조선의 자동차운반선 24척·벌크선 6척에 들어갈 고압 FGSS를 수주했다. 이마바리 LNG 추진 자동차운반선의 연료탱크 제작도 지원한다.",
+   "id": "c842c26bf42776c2"
+  },
+  {
+   "cat": "intl",
+   "date": "2026-12-17",
+   "source": "ANS Nuclear News",
+   "url": "https://www.ans.org/news/2026-12-17/article-8674/european-nuclear-power-news-from-poland-belgium-the-netherlands/",
+   "orig": "European nuclear power news from Poland, Belgium, the Netherlands",
+   "title": "폴란드 신토스, 파트누프에 BWRX-300 6기(1.8GW) 원칙결정 신청…네덜란드는 테르뇌전 부지 선정",
+   "summary": "신토스그린에너지 자회사가 GE베르노바히타치 BWRX-300 6기 건설 원칙결정을 신청했다. 네덜란드 내각은 1GW 이상 원전 2기 우선 부지로 테르뇌전을 골랐고, 벨기에는 총리 사임으로 원자로 국유화 협상이 보류됐다.",
+   "id": "fcf0185388b2e814"
   }
  ],
  "fin": {
