@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T06:54+09:00",
+ "updatedAt": "2026-12-22T06:55+09:00",
  "items": [
   {
    "cat": "intl",
@@ -259,16 +259,6 @@
      "url": "https://newsis.com/view/NISX20260903_0003774125"
     }
    ]
-  },
-  {
-   "id": "c03",
-   "cat": "corp",
-   "tag": "hanwha",
-   "date": "2026-11-06",
-   "source": "토요경제",
-   "title": "한화엔진, 3분기 영업익 53.7% 증가…수주잔고 5조6,501억원",
-   "url": "https://sateconomy.co.kr/news/view/1065617438340575",
-   "summary": "고선가 선박엔진 공급이 늘며 매출 4,136억원을 냈고, 노르웨이 전기추진 자회사 SEAM 실적(매출 279억원)이 처음 연결 반영됐다. 환손실로 순이익은 61.7% 줄었다."
   },
   {
    "id": "c06",
@@ -2082,6 +2072,11 @@
      "title": "K조선 주가, 연초 대비 업종 최하위…KB \"수주·실적은 문제 없었다\"",
      "source": "한국경제",
      "url": "https://www.hankyung.com/article/2026121881786"
+    },
+    {
+     "title": "조선 4사 시총 올해 46.8% 감소…KOSPI200 중공업지수 -35.7%로 업종 최하위",
+     "source": "한국경제",
+     "url": "https://www.hankyung.com/article/2026121881786"
     }
    ]
   },
@@ -2120,7 +2115,14 @@
    "title": "라인메탈 미국법인, 탬파항에 GMF140 호위함 건조 조선소 추진 MOU",
    "url": "https://defence-industry.eu/american-rheinmetall-says-it-plans-first-u-s-shipyard-at-port-tampa-bay-to-build-gmf140-frigates/",
    "summary": "American Rheinmetall이 포트 탬파베이와 6천톤급 GMF140 호위함 양산 조선소 개발 MOU를 맺었다. 미 해군 구매와 인허가·투자결정이 전제이며 1,700개 이상 일자리를 예상한다.",
-   "orig": "American Rheinmetall says it plans first U.S. shipyard at Port Tampa Bay to build GMF140 frigates"
+   "orig": "American Rheinmetall says it plans first U.S. shipyard at Port Tampa Bay to build GMF140 frigates",
+   "related": [
+    {
+     "title": "한화에 도전장 내민 유럽 방산 강자들…美 군함 수주전 본격화",
+     "source": "더구루",
+     "url": "https://www.theguru.co.kr/news/article.html?no=111334"
+    }
+   ]
   },
   {
    "id": "a93af8d29616c702",
@@ -2316,6 +2318,133 @@
    "title": "폴란드 신토스, 파트누프에 BWRX-300 6기(1.8GW) 원칙결정 신청…네덜란드는 테르뇌전 부지 선정",
    "summary": "신토스그린에너지 자회사가 GE베르노바히타치 BWRX-300 6기 건설 원칙결정을 신청했다. 네덜란드 내각은 1GW 이상 원전 2기 우선 부지로 테르뇌전을 골랐고, 벨기에는 총리 사임으로 원자로 국유화 협상이 보류됐다.",
    "id": "fcf0185388b2e814"
+  },
+  {
+   "cat": "corp",
+   "tag": "hanwha",
+   "date": "2026-12-21",
+   "source": "파이낸셜뉴스",
+   "title": "한화에어로스페이스, 방사청과 30mm 차륜형 대공포 천호 3차 양산 8,612억원 계약",
+   "url": "https://www.fnnews.com/news/202612211527572052",
+   "summary": "방위사업청과 천호 3차 양산 등 8,612억원 규모 공급계약을 맺었고 기간은 2032년 12월 30일까지다. 2020·2022년 1·2차에 이은 물량으로 20mm 발칸을 대체하며 내년부터 전방 육군과 공군 방공부대에 납품된다.",
+   "related": [
+    {
+     "title": "한화에어로, 8612억원 규모 천호 3차 양산…대드론 방공망 강화",
+     "source": "뉴스핌",
+     "url": "https://www.newspim.com/news/view/20261221000867"
+    }
+   ],
+   "id": "cd6400b93a5d0015"
+  },
+  {
+   "cat": "corp",
+   "tag": "krco",
+   "date": "2026-12-21",
+   "source": "글로벌이코노믹",
+   "title": "LIG D&A, 5,000억원 규모 30년 만기 신종자본증권 발행 결정…전액 채무상환",
+   "url": "https://www.g-enews.com/article/Global-Biz/2026/12/202612210823308384923c501012_1",
+   "summary": "LIG D&A가 사모 신종자본증권 5,000억원(에스프로젝트엘디에이 4,850억원·신한투자증권 150억원) 발행을 결의했다. 만기 30년에 연장 가능한 영구채 구조이며 납입일은 28일, 금리는 22일 확정한다.",
+   "id": "13bdc5d21d31b57e"
+  },
+  {
+   "cat": "kr",
+   "date": "2026-12-21",
+   "source": "한국경제",
+   "title": "유진투자증권 \"원전, 동일 노형 반복생산 체제로\"…X-에너지 48기 개발 시 국내 공급망 2.6조원 추정",
+   "url": "https://www.hankyung.com/article/2026122117846",
+   "summary": "유진투자증권은 EDF의 EPR2 토목계약과 X-에너지의 12월 3.84GW(48기) 신규 사업을 근거로 원전이 반복 생산 체제로 바뀐다고 분석했다. Xe-100 48기가 모두 추진되면 국내 공급망 잠재 계약액을 약 2조6,000억원으로 보고 두산에너빌리티를 최선호주로 제시했다.",
+   "related": [
+    {
+     "title": "iM증권 \"두산에너빌리티, 대미 투자 수혜…신규 수주 가시화\"",
+     "source": "글로벌이코노믹",
+     "url": "https://www.g-enews.com/article/Economy/2026/12/2026122109343960144093b5d4e_1"
+    },
+    {
+     "title": "두산에너빌리티, 美 SMR 48기 추진 땐 2.6조 수주 기회",
+     "source": "에너지안전신문",
+     "url": "https://www.esnews.kr/news/articleView.html?idxno=8059"
+    }
+   ],
+   "id": "fca2fd782c3acca4"
+  },
+  {
+   "cat": "intl",
+   "date": "2026-12-21",
+   "source": "World Nuclear News",
+   "title": "아마존·비스트라·X-에너지, 펜실베이니아 비버밸리에 Xe-100 12기 건설 추진",
+   "orig": "Amazon, Vistra, X-energy announce Pennsylvania SMR project",
+   "url": "https://world-nuclear-news.org/articles/amazon-vistra-x-energy-announce-pennsylvania-smr-project",
+   "summary": "세 회사가 비스트라 비버밸리 부지에 Xe-100 12기를 짓는 협약을 맺었다. 아마존은 기존 2기(약 1,900MW) 전력을 20년간 구매하는 계약도 별도로 체결했으며, 타당성 검토 후 NRC 건설허가 신청과 투자결정을 거친다.",
+   "id": "2acbff779f4ebe32"
+  },
+  {
+   "cat": "intl",
+   "date": "2026-12-21",
+   "source": "World Nuclear News",
+   "title": "EDF, EPR2 6기 주 토목공사 약 120억유로 NEXEN-EPR2 컨소시엄에 발주",
+   "orig": "EDF awards civil engineering contract for EPR2 construction",
+   "url": "https://world-nuclear-news.org/articles/edf-awards-engineering-contract-for-epr2-construction",
+   "summary": "에파주·부이그·뱅시(각 26.8%)와 NGE·라젤벡(각 9.8%) 컨소시엄이 펜리·그라블린·뷔제 3개 부지 원자로 건물·터빈홀 등 토목을 맡는다. EDF는 12월 10일 1단계 6기 최종투자결정을 내렸고, 추가 8기는 2030년 결정이 목표다.",
+   "id": "fce0ec41fdb1651b"
+  },
+  {
+   "cat": "intl",
+   "date": "2026-12-21",
+   "source": "World Nuclear News",
+   "title": "아르헨티나 원전공사, 아투차 인근 200~400MWe SMR 사업 입찰 공고",
+   "orig": "Proposals invited for SMR project in Argentina",
+   "url": "https://world-nuclear-news.org/articles/proposals-invited-for-smr-project-in-argentina",
+   "summary": "Nucleoeléctrica Argentina가 아투차 원전 옆 부지에 들어설 SMR 입찰을 냈다. 노형은 지정하지 않았고, 제안사 메이트너 에너지에는 가격 차 10% 이내 우선매수권이 있으며 INVAP의 ACR-300이 거론된다.",
+   "id": "85b1d5f77a5bbc99"
+  },
+  {
+   "cat": "intl",
+   "date": "2026-12-21",
+   "source": "VOA",
+   "title": "美 의원들 한미동맹 지지 표명…핵잠·함정 해외건조 허용은 새 의회 과제로",
+   "orig": "US lawmakers back South Korea alliance as subs, shipbuilding await new Congress",
+   "url": "https://voanews.com/a/us-lawmakers-back-south-korea-alliance-as-subs-shipbuilding-await-new-congress/8238558.html",
+   "summary": "마러라고 정상회담 뒤 미 양당 의원들이 동맹 지지를 밝혔지만 핵추진잠수함·조선 협력에는 의회 조치가 필요하다. 해외 함정 건조 금지 일부 면제를 담은 국방법안은 하원에서 세 차례 무산돼 1월 3일 회기 종료와 함께 폐기된다.",
+   "id": "67ad0b172ffcfb44"
+  },
+  {
+   "cat": "intl",
+   "date": "2026-12-22",
+   "source": "Splash247",
+   "title": "핀란드 랑 쉽, 中 광지조선소에 7,800dwt 내빙 다목적선 3척 발주",
+   "orig": "Langh Ship returns to China for MPP trio",
+   "url": "https://splash247.com/langh-ship-returns-to-china-for-mpp-trio/",
+   "summary": "아이스클래스 1A, 바르질라 4,500kW 이중연료 엔진을 단 다목적선 3척으로 2029년 여름 투입 예정이다. 선가는 공개되지 않았다.",
+   "id": "d3f38c24674d7dc7"
+  },
+  {
+   "cat": "intl",
+   "date": "2026-12-22",
+   "source": "Splash247",
+   "title": "그리스 바실레이아디스, 中 헝리조선에 3,200TEU 피더선 2+2척 발주",
+   "orig": "Vasileiadis upsizes boxship ambitions with Hengli deal",
+   "url": "https://splash247.com/vasileiadis-upsizes-boxship-ambitions-with-hengli-deal/",
+   "summary": "OceanV Maritime 명의로 다롄 헝리조선에 3,200TEU급 2척을 확정하고 2척 옵션을 걸었으며 인도는 2028년이다. 선가는 미공개로, 유사 계약 기준 척당 약 4,800만달러로 추정된다.",
+   "id": "a70905a618acf14d"
+  },
+  {
+   "cat": "intl",
+   "date": "2026-12-18",
+   "source": "Rheinmetall",
+   "title": "독일군, 라인메탈·딜 합작 GIWS와 SMArt155 정밀유도포탄 양산 기본계약",
+   "orig": "The Bundeswehr signs a framework agreement for the series production of SMArt155",
+   "url": "https://www.rheinmetall.com/en/media/news-watch/news/2026/12/2026-12-18-framework-agreement-for-the-series-production-of-the-rheinmetall-smart-155",
+   "summary": "기본계약의 잠재 규모는 수십억유로 후반대이며, 17일 서명과 함께 수억유로 후반대 첫 발주가 나갔다. 라인메탈 몫은 수억유로 중반대다.",
+   "id": "79dd46d3261e227e"
+  },
+  {
+   "cat": "intl",
+   "date": "2026-12-21",
+   "source": "글로벌이코노믹",
+   "title": "폴란드 PZM, 독일 렌크와 K2 전차 변속기 정비 역량 확보 협약",
+   "url": "https://www.g-enews.com/article/Politics/2026/12/202612210627291555fbbec65dfb_1",
+   "summary": "폴란드 국영 포즈난군자동차공장(PZM)이 15일 렌크와 K2 변속기 정비·수리 기술 이전 협약을 맺었다. M88·M60 엔진 창정비 능력도 포함되며 금액과 기간은 공개되지 않았다.",
+   "id": "3cf8dc2515193f28"
   }
  ],
  "fin": {
@@ -2748,7 +2877,7 @@
    }
   },
   "fin": {
-   "asOf": "2026-12-12",
+   "asOf": "2026-12-22",
    "basis": "최근 4분기 합산(4Q25~3Q26)",
    "map": {
     "298040": {
@@ -2860,6 +2989,16 @@
      "tag": "USD 기준(stockanalysis 표기)",
      "src": "stockanalysis.com TTM(4Q25~3Q26)",
      "url": "https://stockanalysis.com/quote/krx/241560/financials/income-statement/?p=trailing"
+    },
+    "012450": {
+     "cur": "KRW",
+     "rev_ttm": 29519026000000,
+     "opm_ttm": 11.21,
+     "sr_ratio": 28,
+     "sr_note": null,
+     "tag": "연결·자회사 몫 포함",
+     "src": "stockanalysis.com TTM(4Q25~3Q26) · 주주환원은 배당성향(자사주 순매입 없음)",
+     "url": "https://stockanalysis.com/quote/krx/012450/financials/"
     }
    }
   }
