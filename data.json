@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T06:55+09:00",
+ "updatedAt": "2026-12-23T06:55+09:00",
  "items": [
   {
    "cat": "intl",
@@ -2445,6 +2445,132 @@
    "url": "https://www.g-enews.com/article/Politics/2026/12/202612210627291555fbbec65dfb_1",
    "summary": "폴란드 국영 포즈난군자동차공장(PZM)이 15일 렌크와 K2 변속기 정비·수리 기술 이전 협약을 맺었다. M88·M60 엔진 창정비 능력도 포함되며 금액과 기간은 공개되지 않았다.",
    "id": "3cf8dc2515193f28"
+  },
+  {
+   "cat": "corp",
+   "tag": "hanwha",
+   "date": "2026-12-23",
+   "source": "글로벌이코노믹",
+   "url": "https://www.g-enews.com/article/World/2026/12/20261223044237813920990b2dc5_1",
+   "title": "한화에어로스페이스, 폴란드 천무 1·2차 계약 정정…합계 7조3,800억원, 종료일 2029~2030년으로 연장",
+   "summary": "22일 정정 공시로 1차 계약은 종료일을 2027년 11월에서 2029년 11월 말로 2년 늦추고 금액을 5조400억원(0.2% 감소)으로, 2차 계약은 종료일을 2030년 6월 말로 8개월 늦추고 금액을 2조3,400억원(4% 증가)으로 바꿨다. 합계는 805억원 늘었다.",
+   "id": "e86b72515949443d"
+  },
+  {
+   "cat": "corp",
+   "tag": "krco",
+   "date": "2026-12-22",
+   "source": "디지털투데이",
+   "url": "https://www.digitaltoday.co.kr/disclosure/articleView.html?idxno=724669",
+   "title": "현대로템, 방사청과 K1E2 전차 1차 양산 2,137억원 계약",
+   "summary": "K1E1 전차 성능개량(K1E2) 1차 양산 단일판매·공급계약으로 금액은 2,137억600만원(최근 매출의 3.7%), 기간은 2026년 12월 22일~2029년 12월 31일이다.",
+   "related": [
+    {
+     "title": "현대로템, 방위사업청과 K1E2전차 1차 양산 계약 체결",
+     "source": "톱스타뉴스",
+     "url": "https://www.topstarnews.net/news/articleView.html?idxno=16307023"
+    }
+   ],
+   "id": "5c53aa39c5ccffae"
+  },
+  {
+   "cat": "corp",
+   "tag": "hanwha",
+   "date": "2026-12-22",
+   "source": "KED Global",
+   "url": "https://www.kedglobal.com/fraud-scandals/newsView/ked202612220004",
+   "orig": "Korean prosecutors raid Hanwha Ocean over ex-Samsung Heavy workers’ alleged shipbuilding tech theft",
+   "title": "중대범죄수사청, 한화오션 압수수색…삼성중공업 출신 직원 FLNG 설계도 유출 혐의",
+   "summary": "삼성중공업에서 한화오션으로 옮긴 전 직원 3명이 FLNG(부유식 LNG 생산설비) 설계 도면을 새 회사로 넘긴 혐의와 관련해 22일 압수수색이 이뤄졌다. 기소 여부는 아직 나오지 않았다.",
+   "id": "0554c2d38a5a9ad3"
+  },
+  {
+   "cat": "corp",
+   "tag": "krco",
+   "date": "2026-12-22",
+   "source": "파이낸셜뉴스",
+   "url": "https://www.fnnews.com/news/202612221534363200",
+   "title": "HD현대중공업, 정조대왕급 2번함 다산정약용함 해군에 인도…계약 기한보다 9일 앞당겨",
+   "summary": "8,200톤급 이지스구축함 2번함을 22일 울산조선소에서 해군에 넘겼다. 계약상 인도 기한은 12월 31일이었다.",
+   "id": "943b174e10fbbaf7"
+  },
+  {
+   "cat": "corp",
+   "tag": "krco",
+   "date": "2026-12-21",
+   "source": "뉴스핌",
+   "url": "https://www.newspim.com/news/view/20261221000086",
+   "title": "iM증권 \"두산에너빌리티, 美 Project Star·Power 발주 가시화\"",
+   "summary": "Project Star는 텍사스 6.5GW 가스복합발전(총 223억달러, 1·2단계 2027년 착공·2029년 가동)이고, Project Power는 미국 내 APR1400 2기·AP1000 6기 원전 구상이다. 대미 투자 2차분 76억달러가 22일까지 집행될 예정이라고 짚었다.",
+   "id": "b617d6505865be1e"
+  },
+  {
+   "cat": "kr",
+   "date": "2026-12-22",
+   "source": "머니투데이",
+   "url": "https://www.mt.co.kr/industry/2026/12/22/2026122114260881204",
+   "title": "11월 북미 건설기계 수출 4,930만달러, 전년 대비 30.4% 증가",
+   "summary": "무역통계상 지난달 북미향 건설기계 수출이 30.4%, 엔진은 2,250만달러로 112.4% 늘었다. 남미는 33.3% 줄었고 아시아는 두 달 연속 전월보다 증가했다.",
+   "id": "b31735e937791145"
+  },
+  {
+   "cat": "kr",
+   "date": "2026-12-22",
+   "source": "뉴데일리",
+   "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/22/2026122250101.html",
+   "title": "방산 5사 1~3분기 신규 수주 12조원, 전년 대비 64% 감소",
+   "summary": "한화에어로스페이스·한화시스템·현대로템·LIG D&A·KAI의 올해 1~3분기 신규 수주가 12조원에 그쳤다. 대형 수출 계약 지연, EU 역내 우선 조달, 계약 단위 축소가 원인으로 꼽혔다.",
+   "id": "6246bad89b6d0b7c"
+  },
+  {
+   "cat": "kr",
+   "date": "2026-12-22",
+   "source": "글로벌이코노믹",
+   "url": "https://g-enews.com/article/Economy/2026/12/20261222150709915924debea800_1",
+   "title": "조선 3사 올해 영업이익 컨센서스 약 9.7조원…해외 생산거점 확대",
+   "summary": "3사 모두 1~3분기에 지난해 연간 영업이익을 넘었고, 연간 합산 전망치는 전년보다 60% 이상 많다. 한화는 필리조선소를 연 20척 규모로, HD현대는 필리핀·베트남에서 2030년까지 각각 연 10척·23척 건조를 계획 중이다.",
+   "id": "c5204647de6071d7"
+  },
+  {
+   "cat": "corp",
+   "tag": "krco",
+   "date": "2026-12-22",
+   "source": "Maritime Gateway",
+   "url": "https://www.maritimegateway.com/hd-hyundai-seeks-firm-vessel-orders-before-committing-to-4-billion-thoothukudi-shipyard/",
+   "orig": "HD Hyundai seeks firm vessel orders before committing to $4 billion Thoothukudi shipyard",
+   "title": "HD한국조선해양, 인도 투투쿠디 40억달러 조선소 투자 전 확정 발주 요구",
+   "summary": "인도 정부에 물량 보장, 보조금 조건 완화, 정책금융, 관세 면제를 요청했다. 연 250만GT 규모로 HD한국조선해양이 지분 60%를 갖는 구상이며, 투자 결정은 2027년 1분기, 완공은 2031년 말 목표다.",
+   "id": "73cbccb82aa60a87"
+  },
+  {
+   "cat": "intl",
+   "date": "2026-12-22",
+   "source": "Splash247",
+   "url": "https://splash247.com/pistiolis-hands-chinese-shipyard-venture-its-first-tanker-order/",
+   "orig": "Pistiolis hands Chinese shipyard venture its first tanker order",
+   "title": "그리스 피스티올리스, CSSC 강항조선에 5만dwt MR 탱커 4척 발주",
+   "summary": "센트럴그룹이 15일 광저우조선(GSI)과 광둥신중국조선 합작사인 CSSC 강항(광둥)조선과 계약했다. 2028년 착공해 2030년까지 인도하며 선가는 공개되지 않았다.",
+   "id": "5ab9c0786e441b02"
+  },
+  {
+   "cat": "intl",
+   "date": "2026-12-22",
+   "source": "Army Recognition",
+   "url": "https://www.armyrecognition.com/news/army-news/2026/raytheon-wins-692-million-us-contract-to-supply-four-nasams-air-defense-systems-to-egypt",
+   "orig": "Raytheon wins $692 million US contract to supply four NASAMS air defense systems to Egypt",
+   "title": "미 육군, 레이시온에 이집트向 NASAMS 4개 포대 6.92억달러 계약",
+   "summary": "21일 FMS 자금으로 6억9,240만달러 규모 계약 변경이 체결됐다. 2025년 7월 승인된 46.7억달러 사업의 일부로, 2031년 1월 말까지 생산한다.",
+   "id": "8792542523431640"
+  },
+  {
+   "cat": "corp",
+   "tag": "hanwha",
+   "date": "2026-12-22",
+   "source": "디지털투데이",
+   "url": "https://www.digitaltoday.co.kr/disclosure/articleView.html?idxno=724718",
+   "title": "한화시스템, 자사주 7만2,562주(51.9억원) 처분 결정…임직원 RSU 지급용",
+   "summary": "주당 7만1,500원 기준 51억8,818만원어치를 2027년 1월 1일~2월 15일에 임직원 204명의 양도제한조건부주식(RSU) 지급에 쓴다.",
+   "id": "a99ec64423db7515"
   }
  ],
  "fin": {
