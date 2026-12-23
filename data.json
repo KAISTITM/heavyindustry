@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T06:55+09:00",
+ "updatedAt": "2026-12-24T07:06+09:00",
  "items": [
   {
    "cat": "intl",
@@ -2454,7 +2454,14 @@
    "url": "https://www.g-enews.com/article/World/2026/12/20261223044237813920990b2dc5_1",
    "title": "한화에어로스페이스, 폴란드 천무 1·2차 계약 정정…합계 7조3,800억원, 종료일 2029~2030년으로 연장",
    "summary": "22일 정정 공시로 1차 계약은 종료일을 2027년 11월에서 2029년 11월 말로 2년 늦추고 금액을 5조400억원(0.2% 감소)으로, 2차 계약은 종료일을 2030년 6월 말로 8개월 늦추고 금액을 2조3,400억원(4% 증가)으로 바꿨다. 합계는 805억원 늘었다.",
-   "id": "e86b72515949443d"
+   "id": "e86b72515949443d",
+   "related": [
+    {
+     "title": "Poland, Hanwha Extend Chunmoo Rocket Launcher Contracts Into 2030",
+     "source": "The Defense Post",
+     "url": "https://thedefensepost.com/2026/12/22/poland-hanwha-rocket-launcher/"
+    }
+   ]
   },
   {
    "cat": "corp",
@@ -2482,7 +2489,14 @@
    "orig": "Korean prosecutors raid Hanwha Ocean over ex-Samsung Heavy workers’ alleged shipbuilding tech theft",
    "title": "중대범죄수사청, 한화오션 압수수색…삼성중공업 출신 직원 FLNG 설계도 유출 혐의",
    "summary": "삼성중공업에서 한화오션으로 옮긴 전 직원 3명이 FLNG(부유식 LNG 생산설비) 설계 도면을 새 회사로 넘긴 혐의와 관련해 22일 압수수색이 이뤄졌다. 기소 여부는 아직 나오지 않았다.",
-   "id": "0554c2d38a5a9ad3"
+   "id": "0554c2d38a5a9ad3",
+   "related": [
+    {
+     "title": "Hanwha Ocean Refutes Claims of Corporate Espionage Over Leaked FLNG Designs",
+     "source": "The Maritime Executive",
+     "url": "https://maritime-executive.com/article/hanwha-ocean-refutes-claims-of-corporate-espionage-over-leaked-flng-designs"
+    }
+   ]
   },
   {
    "cat": "corp",
@@ -2571,6 +2585,162 @@
    "title": "한화시스템, 자사주 7만2,562주(51.9억원) 처분 결정…임직원 RSU 지급용",
    "summary": "주당 7만1,500원 기준 51억8,818만원어치를 2027년 1월 1일~2월 15일에 임직원 204명의 양도제한조건부주식(RSU) 지급에 쓴다.",
    "id": "a99ec64423db7515"
+  },
+  {
+   "cat": "corp",
+   "tag": "hanwha",
+   "date": "2026-12-23",
+   "source": "톱스타뉴스",
+   "url": "https://www.topstarnews.net/news/articleView.html?idxno=16307743",
+   "title": "한화엔진, 한화오션과 선박용 엔진 1,758억원 공급계약…최근 매출 대비 12.8%",
+   "summary": "계열사 한화오션에 선박용 엔진을 공급하는 1,757억5,261만원 규모 계약으로, 기간은 2026년 12월 23일부터 2029년 2월 26일까지다. 기간은 선박 건조 일정에 따라 바뀔 수 있다.",
+   "id": "847179dc0f24489b"
+  },
+  {
+   "cat": "corp",
+   "tag": "hanwha",
+   "date": "2026-12-23",
+   "source": "Seoulz",
+   "url": "https://www.seoulz.com/news/hanwha-systems-wins-123-million-dapa-contract-additional-laser-anti",
+   "orig": "Hanwha Systems wins $123 million DAPA contract for additional laser anti-aircraft weapon production",
+   "title": "한화시스템, 방사청과 레이저 대공무기 Block-I(천광) 추가 양산 1,653억원 계약",
+   "summary": "계약액 1,652억8천만원(2025년 매출의 약 4.5%), 기간은 2026년 12월 23일~2029년 12월 31일이다. 2023년 전투용 적합 판정을 받은 기존 Block-I 물량을 늘려 군의 대드론 대응 능력을 보강한다.",
+   "id": "e68d84fcabbdb41b"
+  },
+  {
+   "cat": "corp",
+   "tag": "hanwha",
+   "date": "2026-12-23",
+   "source": "디지털투데이",
+   "url": "https://www.digitaltoday.co.kr/disclosure/articleView.html?idxno=725068",
+   "title": "한화에어로스페이스, 해외 계열사 Hanwha Futureproof에 6,420억원 채무보증 연장",
+   "summary": "하나·신한·우리·국민은행 해외지점 차입금 5,350억원에 대한 보증으로 자기자본의 3.82%이며, 기간은 2027년 1월 28일~2028년 1월 28일이다. 보증 후 총잔액은 3조2,336억원이다.",
+   "related": [
+    {
+     "title": "한화에어로스페이스, 자사주 2만3,399주(169.9억원) 처분 결정…임직원 RSU 지급용",
+     "source": "디지털투데이",
+     "url": "https://www.digitaltoday.co.kr/disclosure/articleView.html?idxno=725057"
+    }
+   ],
+   "id": "59b57fe07eff2d8a"
+  },
+  {
+   "cat": "corp",
+   "tag": "hanwha",
+   "date": "2026-12-23",
+   "source": "잡포스트",
+   "url": "https://www.job-post.co.kr/news/articleView.html?idxno=247409",
+   "title": "한화에어로스페이스 주가 74만9,000원, 장중 3% 상승",
+   "summary": "23일 오후 2시 기준 전일 대비 2만3,000원(3.17%) 오른 74만9,000원으로, 장중 72만8,000~76만5,000원에서 움직였다.",
+   "id": "c1499fb5004d5fd7"
+  },
+  {
+   "cat": "corp",
+   "tag": "krco",
+   "date": "2026-12-23",
+   "source": "뉴스핌",
+   "url": "https://newspim.com/news/view/20261223000441",
+   "title": "HD현대중공업, 올해 상선 수주 목표 140% 달성했으나 함정은 13%",
+   "summary": "미포 합병 후 11월 26일 기준 상선 수주는 160.4억달러로 목표의 139.9%, 함정은 4억달러로 목표 30.2억달러의 13.3%에 그쳤다. 미포 도크 4개 중 2개를 함정용으로 지정했으며 페루 잠수함(최대 2조원), 필리핀·사우디 호위함 사업을 추진 중이다.",
+   "id": "a91f0e3d3dc02fe5"
+  },
+  {
+   "cat": "corp",
+   "tag": "krco",
+   "date": "2026-12-23",
+   "source": "파이낸셜뉴스",
+   "url": "https://www.fnnews.com/news/202612231024417404",
+   "title": "두산에너빌리티 주가 장중 11% 상승…4거래일 연속 오름세",
+   "summary": "23일 오전 9.44% 오른 5만6,800원에 거래됐고 장중 11.18%까지 올랐다. 증권가는 미 텍사스 가스복합발전(Project Star)과 한미 원전 협력(Project Power)에서 터빈·원전 주기기 수주 가능성을 거론했다.",
+   "id": "6d12b96a55af807f"
+  },
+  {
+   "cat": "corp",
+   "tag": "krco",
+   "date": "2026-12-23",
+   "source": "리드경제",
+   "url": "https://www.leadeconomy.co.kr/news/articleView.html?idxno=12148",
+   "title": "현대로템 페루 K2·K808 이행계약 지연…페루 예산 엘니뇨 대응에 우선 배정",
+   "summary": "2025년 12월 맺은 K2 54대·K808 141대 기본계약(2~3조원 추정)은 상반기 목표였던 이행계약이 미뤄졌다. 방산 부문 수주잔고는 9월 말 9.52조원으로 연초 대비 9.5% 줄었고, 22일 K1E2 1차 양산 2,137억원을 계약했다.",
+   "id": "28568b52bfb38174"
+  },
+  {
+   "cat": "corp",
+   "tag": "krco",
+   "date": "2026-12-22",
+   "source": "한국경제",
+   "url": "https://www.hankyung.com/article/2026122242866",
+   "title": "한화투자증권, LIG D&A 목표가 67만→72만원…천궁-II 수출 비중 확대",
+   "summary": "중동 천궁-II 매출 비중을 21%, 전체 수출 비중을 33%로 추정하고, 2027년 매출 5.7조원(+18.6%)·영업이익 5,000억원(+31.6%)을 전망했다. 22일 주가는 장중 5~7%대 올랐다.",
+   "related": [
+    {
+     "title": "[특징주] LIG D&A, 내년 천궁-Ⅱ 수출 물량 기대…5%대 상승",
+     "source": "아주경제",
+     "url": "https://www.ajunews.com/view/20261222112337783"
+    }
+   ],
+   "id": "6c53eda9b9a3498e"
+  },
+  {
+   "cat": "corp",
+   "tag": "krco",
+   "date": "2026-12-22",
+   "source": "잡포스트",
+   "url": "https://www.job-post.co.kr/news/articleView.html?idxno=247120",
+   "title": "LS ELECTRIC, 美 데이터센터 전력설비 계약액 1,703억→1,892억원 정정",
+   "summary": "미국 법인이 수주한 대형 데이터센터 전력설비 계약 금액을 늘리고 공급기한을 2027년 4월 30일로 바꿨다. 고객사는 공개되지 않았다.",
+   "id": "1c6eec39128d277a"
+  },
+  {
+   "cat": "corp",
+   "tag": "krco",
+   "date": "2026-12-23",
+   "source": "톱스타뉴스",
+   "url": "https://www.topstarnews.net/news/articleView.html?idxno=16307863",
+   "title": "삼성중공업, 자사주 2,596만주 소각…발행주식 8억5,404만주로 29일 변경상장",
+   "summary": "12월 14일 보통주 25,964,429주를 소각해 발행주식 수가 8억8,000만주에서 8억5,403만5,571주로 줄었다. 변경상장일은 12월 29일이다.",
+   "id": "d67eeb0b216e13d4"
+  },
+  {
+   "cat": "corp",
+   "tag": "krco",
+   "date": "2026-12-21",
+   "source": "이투데이",
+   "url": "https://www.etoday.co.kr/news/view/2663609",
+   "title": "KAI, FA-50·무인기 AAP 유무인 복합비행서 공중 데이터 교환 성공",
+   "summary": "18일 고흥 상공에서 자체 통신망 KAI 링크로 FA-50, 무인기 AAP-150, 지상통제장비를 연결해 데이터를 주고받았고, AI 파일럿 KAiLOT으로 무인기 자율비행도 시험했다. 저가 소모성 무인기 KAI-LUCAS는 기본 비행기능 검증에 들어갔다.",
+   "id": "bd08714bdc39d6f9"
+  },
+  {
+   "cat": "kr",
+   "date": "2026-12-23",
+   "source": "지디넷코리아",
+   "url": "https://zdnet.co.kr/view/?no=20261223213054",
+   "title": "한수원, 체코 두코바니 원전 보조기기 입찰 개시…8개 분야 약 200개 품목",
+   "summary": "23일 사전공고를 냈고 첫 품목은 격납건물 수소감지기로 2027년 1월 입찰 공고, 하반기 공급계약 예정이다. 기계·전기·계측·배관 등 200여 품목을 2030년 3월까지 순차 입찰한다.",
+   "related": [
+    {
+     "title": "체코원전 기자재 조달 본격화…한수원, 200개 품목 순차 입찰",
+     "source": "한국경제TV",
+     "url": "https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612230132"
+    },
+    {
+     "title": "한수원, 체코 두코바니 원전 보조기기 입찰 착수",
+     "source": "Businesskorea",
+     "url": "https://www.businesskorea.co.kr/news/articleView.html?idxno=284528"
+    }
+   ],
+   "id": "401f2cc2ed3383bf"
+  },
+  {
+   "cat": "intl",
+   "date": "2026-12-21",
+   "source": "gCaptain",
+   "url": "https://gcaptain.com/msc-cruises-finalizes-mega-order-for-four-cruise-ships-at-meyer-werft-eyes-potential-stake-in-shipyard/",
+   "orig": "MSC Cruises Finalizes Mega-Order for Four Cruise Ships at Meyer Werft, Eyes Potential Stake in Shipyard",
+   "title": "MSC크루즈, 獨 마이어베르프트에 17.7만GT급 크루즈선 4척 확정 발주…조선소 지분 인수 검토",
+   "summary": "LNG 추진·배터리를 갖춘 5,400명 정원 선박으로 2030년부터 매년 인도되며 2척 옵션이 붙었다. 금액은 공개되지 않았고, MSC는 독일 연방·니더작센주와 조선소 지분 인수 논의 MOU를 맺었다.",
+   "id": "73728704ba8b316d"
   }
  ],
  "fin": {
@@ -3003,7 +3173,7 @@
    }
   },
   "fin": {
-   "asOf": "2026-12-22",
+   "asOf": "2026-12-24",
    "basis": "최근 4분기 합산(4Q25~3Q26)",
    "map": {
     "298040": {
@@ -3125,6 +3295,16 @@
      "tag": "연결·자회사 몫 포함",
      "src": "stockanalysis.com TTM(4Q25~3Q26) · 주주환원은 배당성향(자사주 순매입 없음)",
      "url": "https://stockanalysis.com/quote/krx/012450/financials/"
+    },
+    "010140": {
+     "cur": "KRW",
+     "rev_ttm": 12121307000000,
+     "opm_ttm": 10.17,
+     "sr_ratio": 0,
+     "sr_note": "배당 소액·자사주 매입 없음",
+     "tag": "",
+     "src": "stockanalysis.com TTM(4Q25~3Q26)",
+     "url": "https://stockanalysis.com/quote/krx/010140/financials/income-statement/?p=trailing"
     }
    }
   }
