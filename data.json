@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T07:06+09:00",
+ "updatedAt": "2026-12-25T06:55+09:00",
  "items": [
   {
    "cat": "intl",
@@ -2741,6 +2741,177 @@
    "title": "MSC크루즈, 獨 마이어베르프트에 17.7만GT급 크루즈선 4척 확정 발주…조선소 지분 인수 검토",
    "summary": "LNG 추진·배터리를 갖춘 5,400명 정원 선박으로 2030년부터 매년 인도되며 2척 옵션이 붙었다. 금액은 공개되지 않았고, MSC는 독일 연방·니더작센주와 조선소 지분 인수 논의 MOU를 맺었다.",
    "id": "73728704ba8b316d"
+  },
+  {
+   "cat": "kr",
+   "date": "2026-12-24",
+   "source": "한국경제",
+   "url": "https://www.hankyung.com/article/2026122414231",
+   "title": "HD한국조선해양, 올해 209척·242억달러 수주…연간 목표 103.8% 달성",
+   "summary": "연초 목표 233억1,000만달러를 넘겼고 3년 만에 연간 수주액이 반등했다. LPG·암모니아·액화CO2선 70척, LNG선 20척, 컨테이너선 38척 등 가스선·친환경선 비중이 컸다.",
+   "id": "1acfeee62c232243"
+  },
+  {
+   "cat": "corp",
+   "tag": "krco",
+   "date": "2026-12-24",
+   "source": "이코노믹리뷰",
+   "url": "https://www.econovill.com/news/articleView.html?idxno=762205",
+   "title": "LIG D&A, 방사청과 해양정보함-Ⅲ 정보수집체계 2,179억원·현궁 4-2차 양산 1,088억원 계약",
+   "summary": "정보수집체계 3종 체계개발은 2033년 11월까지, 현궁 양산은 2029년 12월 15일까지 수행한다. 두 건 합계 3,267억원으로 12월 수주는 6건 1조1,265억원이 됐다.",
+   "related": [
+    {
+     "title": "LIG D&A, 방사청서 총 3200억 계약 수주",
+     "source": "한국경제",
+     "url": "https://www.hankyung.com/article/2026122414241"
+    },
+    {
+     "title": "LIG D&A, 12월에만 1.1조 수주",
+     "source": "아시아투데이",
+     "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261224010010173"
+    },
+    {
+     "title": "LIG D&A Wins 217.9 Billion Won Navy Intelligence Ship Contract",
+     "source": "Seoul Economic Daily",
+     "url": "https://en.sedaily.com/business/2026/12/24/lig-da-wins-2179-billion-won-navy-intelligence-ship-contract"
+    }
+   ],
+   "id": "dcb7d0e63a3e636b"
+  },
+  {
+   "cat": "corp",
+   "tag": "krco",
+   "date": "2026-12-24",
+   "source": "서울파이낸스",
+   "url": "https://www.seoulfn.com/news/articleView.html?idxno=646726",
+   "title": "두산에너빌리티, 제주 한동평대 해상풍력 구매·시공 6,195억원 계약",
+   "summary": "한동평대해상풍력과 맺은 계약으로 지난해 연결 매출의 3.6%이며 종합 준공 예정일은 2031년 4월 30일이다. 같은 날 카자흐스탄 심켄트 복합화력(1조2,055억원) 납기 종료일을 변경계약 협의를 이유로 \"미정\"으로 정정했다.",
+   "related": [
+    {
+     "title": "[전일 주요공시] 카카오엔터테인먼트ㆍ한화시스템ㆍ두산에너빌리티 등",
+     "source": "이투데이",
+     "url": "https://www.etoday.co.kr/news/view/2664883"
+    }
+   ],
+   "id": "bf606694762448bf"
+  },
+  {
+   "cat": "corp",
+   "tag": "hanwha",
+   "date": "2026-12-24",
+   "source": "잡포스트",
+   "url": "https://www.job-post.co.kr/news/articleView.html?idxno=247754",
+   "title": "한화오션, 수출입은행 보유 9회차 전환사채 권면 분할 요청 공시",
+   "summary": "2017년 발행 CB를 999억9,996만원권 12매와 847억7,536만원권 1매로 나눠 달라는 요청으로 권면 합계와 조건은 같다. 회사는 이사회 결의를 거쳐 수용 여부를 정한다.",
+   "id": "c154d66a29f527f7"
+  },
+  {
+   "cat": "corp",
+   "tag": "krco",
+   "date": "2026-12-24",
+   "source": "Seoul Economic Daily",
+   "url": "https://en.sedaily.com/business/2026/12/24/hd-hyundai-heavy-delays-gunsan-shipyard-sale-to-march",
+   "title": "HD현대중공업, 군산조선소 매각 거래 종결일 2027년 3월 31일로 3개월 연기",
+   "summary": "제이오션중공업에 7,800억원에 매각하는 조건은 그대로이며 양측 합의로 종결일을 12월 31일에서 옮겼다. 인수사는 유조선 10척 건조의향서를 확보했고 2028년 첫 인도를 목표로 한다.",
+   "orig": "HD Hyundai Heavy Delays Gunsan Shipyard Sale to March",
+   "id": "22cb570e14ff6647"
+  },
+  {
+   "cat": "intl",
+   "date": "2026-12-23",
+   "source": "Bloomberg(Insurance Journal)",
+   "url": "https://www.insurancejournal.com/news/international/2026/12/23/896948.htm",
+   "title": "호르무즈 인근서 LNG선 2척 피격…유럽 가스 선물 €71.94/MWh까지 상승",
+   "summary": "22일 UAE 호르파칸 인근 LNG선이 발사체에 맞아 화재가 났다 진화됐고, 카타르 합작 소유 Al Shamal호도 걸프 해역에서 손상됐다. EU 가스 저장률은 56% 미만으로 이 시기 기준 최저다.",
+   "orig": "Two LNG Tanker Attacks Near Hormuz Jolt European Gas Market",
+   "id": "d4585e4f05483556"
+  },
+  {
+   "cat": "intl",
+   "date": "2026-12-24",
+   "source": "MHI",
+   "url": "https://www.mhi.com/news/26122402.html",
+   "title": "미쓰비시중공업, 시모노세키에 선체 블록 신공장 건설 협정…2027년 착공·2030년 단계 가동",
+   "summary": "조슈데지마 매립지에 3개 공장 기능을 통합하는 블록 공장으로 2018년 미쓰비시조선 출범 후 첫 신공장이다. 투자액은 공개하지 않았다.",
+   "orig": "MHI and Mitsubishi Shipbuilding Sign Agreement with Yamaguchi Prefecture and Shimonoseki City for Construction of New Plant",
+   "id": "828a56e1a487adf4"
+  },
+  {
+   "cat": "kr",
+   "date": "2026-12-24",
+   "source": "아주경제",
+   "url": "https://www.ajunews.com/view/20261224101900696",
+   "title": "미 에너지부, 중·러 연관 변압기·차단기·인버터 수입 제한 규정안 발표…내년 1월 27일 공청회",
+   "summary": "전력망 안보 행정명령 후속으로 우려국 연관 장비의 구매·설치를 금지하거나 조건부 허가하며 소프트웨어·원격접속도 심사한다. 미국 내 공장이 있는 HD현대일렉트릭·효성중공업에 유리할 수 있으나 외국산 부품은 별도 심사 대상이 될 수 있다.",
+   "related": [
+    {
+     "title": "[美 전력망 안보 심사 강화①] 韓 전력기기 3사에 새 변수",
+     "source": "글로벌이코노믹",
+     "url": "https://www.g-enews.com/article/World/2026/12/2026122408535710249a1f309431_1"
+    }
+   ],
+   "id": "00ba313d08521734"
+  },
+  {
+   "cat": "corp",
+   "tag": "krco",
+   "date": "2026-12-24",
+   "source": "Splash247",
+   "url": "https://splash247.com/seong-ho-ups-chemical-tanker-order-at-sk-oceanplant/",
+   "title": "SK오션플랜트, 성호해운 6,800dwt 케미컬탱커 3번째 옵션 수주…계약 총액 1,077억원",
+   "summary": "3번선 가격은 2,490만달러이며 전체 계약액이 718억원에서 1,077억원으로 늘었다. 건조 기간은 2029년 6월 말까지다.",
+   "orig": "Seong Ho ups chemical tanker order at SK Oceanplant",
+   "id": "066953a65f5d452f"
+  },
+  {
+   "cat": "kr",
+   "date": "2026-12-24",
+   "source": "시사저널e",
+   "url": "https://www.sisajournal-e.com/news/articleView.html?idxno=426017",
+   "title": "두산에너빌리티 1~3분기 원자력 신규 수주 약 4,000억원…연간 목표의 8%",
+   "summary": "사업비 조달·인허가 지연으로 올해 원전 수주가 부진했다. 체코 두코바니, 튀르키예 시노프, 미국 대형원전 장주기 기자재 대출 등이 2027년 수주 후보로 꼽힌다.",
+   "id": "92d0b04f77c1d4e8"
+  },
+  {
+   "cat": "corp",
+   "tag": "krco",
+   "date": "2026-12-24",
+   "source": "아시아투데이",
+   "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261224010009919",
+   "title": "HD건설기계, 최근 3개월 북미 가스발전용 엔진 롱블록 9,300억원 수주",
+   "summary": "1~3분기 영업이익 5,973억원으로 연간 목표 4,396억원을 넘겼고, 군산 엔진공장(연 1,250대)이 10월 준공됐다. 2030년 매출 14조1,000억원, 파워솔루션 2조5,000억원이 목표다.",
+   "id": "b35800fae25abc27"
+  },
+  {
+   "cat": "corp",
+   "tag": "krco",
+   "date": "2026-12-24",
+   "source": "Seoulz",
+   "url": "https://seoulz.com/news/kai-target-southeast-asia-middle-east-2027-export-push",
+   "title": "KAI, 2027년 해외 전시 16회 참가…동남아·중동 수출 마케팅 집중",
+   "summary": "FA-50 후속 판매, 인도네시아 KF-21 수출, UAE 차세대 전투기 공동개발 등을 추진한다. 1~3분기 신규 수주는 2조2,100억원으로 연간 목표의 21.2%다.",
+   "orig": "KAI to target Southeast Asia and Middle East in 2027 export push",
+   "id": "640369dbe3843ea8"
+  },
+  {
+   "cat": "intl",
+   "date": "2026-12-22",
+   "source": "Utility Dive",
+   "url": "https://www.utilitydive.com/news/us-could-face-shortfall-of-critical-grid-equipment-by-2030-johns-hopkins-r/886594/",
+   "title": "존스홉킨스 \"2030년 미국 변압기 최대 15%, 전력망 장비 30% 부족\"",
+   "summary": "고성장 시나리오 기준 추정으로 변압기 납기는 2022년 이전의 약 4배인 최대 2년까지 늘었다. 구리는 2027년부터 부족할 것으로 봤다.",
+   "orig": "US could face shortfall of grid equipment by 2030: Johns Hopkins report",
+   "id": "647e487cf64d996c"
+  },
+  {
+   "cat": "intl",
+   "date": "2026-12-23",
+   "source": "Splash247",
+   "url": "https://splash247.com/jiangsu-zhiyuan-breaks-into-chemical-tanker-market/",
+   "title": "中 장쑤즈위안조선, 9,800dwt 케미컬탱커 1척 1억6,730만위안 수주",
+   "summary": "저장신이하이화학운송이 발주한 스테인리스 화물창 선박으로 약 2,500만달러 규모다. 이 조선소의 첫 케미컬탱커 수주다.",
+   "orig": "Jiangsu Zhiyuan breaks into chemical tanker market",
+   "id": "bf054f90229800d3"
   }
  ],
  "fin": {
