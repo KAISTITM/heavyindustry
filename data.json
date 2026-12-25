@@ -1,6 +1,100 @@
 {
- "updatedAt": "2026-12-25T06:55+09:00",
+ "updatedAt": "2026-12-26T06:50+09:00",
  "items": [
+  {
+   "cat": "kr",
+   "date": "2026-12-22",
+   "source": "머니투데이",
+   "url": "https://www.mt.co.kr/en/industry/2026/12/22/2026122214264414503",
+   "title": "SCFI 3,812.91로 연중 최고…내년 컨테이너선 인도 370만TEU로 공급과잉 우려",
+   "summary": "18일 SCFI가 4주 연속 올라 2022년 7월 이후 최고치를 기록했다. BIMCO는 내년 선복량이 6.5~7.5% 늘고 수요는 1~3% 줄 것으로 봤고, 신조 인도량은 2028년 550만TEU로 늘 전망이다.",
+   "id": "0ddf1c64c73da887"
+  },
+  {
+   "cat": "intl",
+   "date": "2026-12-22",
+   "source": "Maritime Executive",
+   "url": "https://maritime-executive.com/article/turkish-shipyard-proposes-building-two-u-s-navy-frigates-in-istanbul",
+   "orig": "Turkish Shipyard Proposes Building Two U.S. Navy Frigates in Istanbul",
+   "title": "튀르키예 데산조선, 미 해군 프리깃 2척 이스탄불 건조 제안…후속 2척은 미국서",
+   "summary": "미 해군 MRO업체 이스트코스트리페어와 MOU를 맺고 첫 두 척은 투즐라 조선소, 다음 두 척은 이스트코스트리페어가 투자할 미국 조선소에서 짓는 구상이다. 의회의 해외 함정 건조 제한 논의가 변수다.",
+   "id": "e588247525b139b4"
+  },
+  {
+   "cat": "kr",
+   "date": "2026-12-25",
+   "source": "한국경제TV",
+   "url": "https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612240096",
+   "title": "미국 주별 데이터센터 전기료·인허가 규제 확산…키움 \"초고압 변압기 영향 제한적\"",
+   "summary": "버지니아는 데이터센터 전기에 kWh당 0.011달러를 과세하고 텍사스 주의회에는 판매세 면제 폐지 법안이 잇따라 접수됐다. 올해 신규 수주 중 하이퍼스케일러 비중은 LS ELECTRIC 40~50%, 효성중공업 12~15%, HD현대일렉트릭 5~10%로 배전기기가 더 민감하다는 분석이다.",
+   "id": "76253005b2755662"
+  },
+  {
+   "cat": "corp",
+   "tag": "hanwha",
+   "date": "2026-12-26",
+   "source": "글로벌이코노믹",
+   "url": "https://www.g-enews.com/article/Politics/2026/12/202612251836089869fbbec65dfb_1",
+   "title": "한화오션·HD현대중공업, 국내 핵잠 선체와 그리스 잠수함 4척 수주 경쟁 앞둬",
+   "summary": "8,000t급 핵잠 최소 3척은 2027년 건조계약이 목표이고, 그리스 차기 잠수함 4척(40억~50억유로)은 TKMS·나발그룹과 경쟁한다. 그리스는 현지기업 지분 25% 이상 의무화 법안을 2027년 초 낼 예정이며 RFP는 아직 나오지 않았다.",
+   "id": "9e9a2da2645f6d60"
+  },
+  {
+   "cat": "kr",
+   "date": "2026-12-23",
+   "source": "The Defense Post",
+   "url": "https://thedefensepost.com/2026/12/23/south-korea-nuclear-powered-submarine/",
+   "orig": "South Korea Sets 2027 Start for Nuclear-Powered Submarine Design, Construction",
+   "title": "정부, 핵추진잠수함 2027년 상세설계·건조 착수…내년 예산 966억원",
+   "summary": "연합뉴스를 인용해 2027년 예산 966억원을 확보했고 1번함은 2030년대 중반 진수가 목표라고 전했다. 연료는 저농축우라늄으로, 비확산 의무에 맞춰 확보·관리한다는 입장이다.",
+   "id": "6b33d5bd8cad8d72"
+  },
+  {
+   "cat": "intl",
+   "date": "2026-12-23",
+   "source": "World Nuclear News",
+   "url": "https://www.world-nuclear-news.org/articles/dutch-state-acquires-majority-stake-in-epz",
+   "orig": "Dutch state acquires majority stake in EPZ",
+   "title": "네덜란드 정부, 보르셀 원전 운영사 EPZ 지분 70% 인수 완료",
+   "summary": "지분은 국영 원전사업체 NEO NL로 넘어갔다. 네덜란드는 보르셀 인근 신규 원전 건설을 추진 중이다.",
+   "id": "292304063f6e6b64"
+  },
+  {
+   "cat": "intl",
+   "date": "2026-12-23",
+   "source": "World Nuclear News",
+   "url": "https://www.world-nuclear-news.org/articles/kairos-reserves-omterra-turbine-production-capacity",
+   "orig": "Kairos 'reserves' Omterra turbine production capacity",
+   "title": "카이로스파워, 옴테라(옛 지멘스에너지)와 헤르메스2 증기터빈 제작 슬롯 예약",
+   "summary": "테네시 오크리지에 짓는 최대 50MW 헤르메스2 실증로용 증기터빈·발전기 패키지 생산 슬롯을 확보했고, 본 공급계약은 협상 중이다. 전력은 TVA망을 거쳐 구글 데이터센터에 쓰인다.",
+   "id": "b8d05ce713d5693d"
+  },
+  {
+   "cat": "kr",
+   "date": "2026-12-23",
+   "source": "연합뉴스",
+   "url": "https://www.koreancenter.or.kr/news/articleView.html?idxno=1458521",
+   "title": "EU 집행위, 체코 두코바니 5·6호기 국가지원 최종 승인…건설비 전액 저리 정부대출",
+   "summary": "한수원에 따르면 EU 집행위가 22일 두 기 모두에 대한 체코 정부 지원안을 승인했고, 한수원의 EPC 공급사 선정도 EU 조달 규정에 맞는다고 판단했다. 2024년 4월 5호기만 승인한 뒤 약 1년 심사를 거쳤다.",
+   "related": [
+    {
+     "title": "EU approves state aid for $32 billion Czech nuclear project",
+     "source": "Anadolu",
+     "url": "https://www.aa.com.tr/en/europe/eu-approves-state-aid-for-32-billion-czech-nuclear-project/4167480"
+    }
+   ],
+   "id": "f325c0f70497de44"
+  },
+  {
+   "cat": "corp",
+   "tag": "krco",
+   "date": "2026-12-24",
+   "source": "뉴시스",
+   "url": "https://mobile.newsis.com/view/NISX20261223_0003921734",
+   "title": "두산에너빌리티, 남부발전 용인복합 3·4호기 가스터빈 우선협상대상자 선정…본계약 내년 1월",
+   "summary": "가스터빈 2기 등 3,000억원대로 추산되며, 용인 반도체 클러스터 LNG 복합발전 6기 중 남은 4기까지 따내면 1조원을 넘을 전망이다. 무역보험공사는 창원 가스터빈 공장 AI 전환에 6,000만유로 금융을 지원한다.",
+   "id": "9ec3d5fb787c0922"
+  },
   {
    "cat": "intl",
    "date": "2026-12-18",
@@ -2196,6 +2290,11 @@
      "title": "10조원 이익 바라보는 K-조선…다음 먹거리는 AI·MRO",
      "source": "뉴스핌",
      "url": "https://www.newspim.com/news/view/20261217001086"
+    },
+    {
+     "title": "[2026 산업결산] 조선 웃고 방산 숨 고르기⋯항공·물류는 수익성 숙제",
+     "source": "아이뉴스24",
+     "url": "https://m.inews24.com/v/2039224"
     }
    ],
    "id": "91878373c26f4fa6"
@@ -2774,6 +2873,11 @@
      "title": "LIG D&A Wins 217.9 Billion Won Navy Intelligence Ship Contract",
      "source": "Seoul Economic Daily",
      "url": "https://en.sedaily.com/business/2026/12/24/lig-da-wins-2179-billion-won-navy-intelligence-ship-contract"
+    },
+    {
+     "title": "LIG D&A, 연말 국내 방산 8928억원 수주···개발·양산에 수출까지 확장",
+     "source": "폴리뉴스",
+     "url": "https://www.polinews.co.kr/news/articleView.html?idxno=751692"
     }
    ],
    "id": "dcb7d0e63a3e636b"
