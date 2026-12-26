@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T06:50+09:00",
+ "updatedAt": "2026-12-27T06:49+09:00",
  "items": [
   {
    "cat": "kr",
@@ -2952,6 +2952,11 @@
      "title": "[美 전력망 안보 심사 강화①] 韓 전력기기 3사에 새 변수",
      "source": "글로벌이코노믹",
      "url": "https://www.g-enews.com/article/World/2026/12/2026122408535710249a1f309431_1"
+    },
+    {
+     "title": "[기고] DOE 장비 규정이 전력망 확충 지연시킬 수 있다(Utility Dive, 12/22)",
+     "source": "Utility Dive",
+     "url": "https://www.utilitydive.com/news/one-step-forward-two-steps-back-faster-permitting-with-no-hardware-doesn/886011/"
     }
    ],
    "id": "00ba313d08521734"
@@ -3016,6 +3021,130 @@
    "summary": "저장신이하이화학운송이 발주한 스테인리스 화물창 선박으로 약 2,500만달러 규모다. 이 조선소의 첫 케미컬탱커 수주다.",
    "orig": "Jiangsu Zhiyuan breaks into chemical tanker market",
    "id": "bf054f90229800d3"
+  },
+  {
+   "cat": "kr",
+   "date": "2026-12-26",
+   "source": "쿠키뉴스",
+   "url": "https://www.kukinews.com/article/view/kuk202612240040",
+   "title": "방산 4사 수주잔고 3분기 말 95.3조원…작년 말 대비 5.9% 감소",
+   "summary": "한화에어로스페이스·현대로템·KAI·LIG D&A의 1~3분기 누적 매출은 32조4,561억원(+17.5%), 영업이익은 3조6,994억원(+7.5%)이었다. 4사 합산 수주잔고는 지난해 말 101.3조원에서 9월 말 95.3조원으로 줄었다.",
+   "id": "7bd38dbe07c2746a"
+  },
+  {
+   "cat": "kr",
+   "date": "2026-12-25",
+   "source": "머니투데이",
+   "url": "https://www.mt.co.kr/article/2026122410133431614",
+   "title": "조선 3사 1~3분기 영업이익 7조477억원…1~11월 中 수주 증가율 94%로 한국(26%) 앞서",
+   "summary": "한화오션은 올해 약 115억2,000만달러(60척), 삼성중공업은 상선 87억달러(목표의 152%)를 수주했다. 중국은 LNG선 가격을 한국보다 10~15% 낮게 제시하며 올해 LNG선 발주 점유율을 42.1%까지 끌어올렸다.",
+   "id": "7ea320e1ba59119a"
+  },
+  {
+   "cat": "kr",
+   "date": "2026-12-24",
+   "source": "파이낸셜포스트(인베스팅닷컴)",
+   "url": "https://kr.investing.com/news/stock-market-news/article-2218430",
+   "title": "2027 중공업 전망: KB증권, 내년 글로벌 신조선 발주 28% 감소한 6,730만CGT 예상",
+   "summary": "한미 MASGA 협력을 계기로 조선·방산·원전 업체가 북미 원전·SMR·특수선 시장을 노린다는 전망 기사다. 효성중공업의 수주잔고는 약 18조9,000억원으로 제시됐다.",
+   "id": "d8b46e9fa68f6027"
+  },
+  {
+   "cat": "corp",
+   "tag": "krco",
+   "date": "2026-12-26",
+   "source": "더구루",
+   "url": "https://www.theguru.co.kr/news/article.html?no=111539",
+   "title": "HD현대중공업, 크로아티아 이스크라조선소 대표단 울산 초청…최대 16억유로 초계함 사업 공조",
+   "summary": "크로아티아 해군은 다목적 초계함 2척을 최대 16억유로(약 2조4,000억원)에 도입할 계획이며 현지 건조와 기술이전을 요구하고 있다. HD현대중공업은 10월 이스크라와 맺은 협력 협정을 바탕으로 수주를 추진한다.",
+   "id": "3ecabd40cd3b6f30"
+  },
+  {
+   "cat": "corp",
+   "tag": "krco",
+   "date": "2026-12-27",
+   "source": "글로벌이코노믹",
+   "url": "https://www.g-enews.com/article/Politics/2026/12/202612261754069601fbbec65dfb_1",
+   "title": "KAI, 2027년 FA-50 폴란드 9대·말레이시아 4대 인도 예정…9월 말 수주잔고 26.3조원",
+   "summary": "KAI의 3분기 누적 매출은 3조3,249억원(+49.1%), 영업이익은 1,950억원(+1.4%)이었다. 폴란드향 9대는 2027년 하반기, 말레이시아향 4대는 4월 인도 예정이며 KF-21 양산도 확대된다.",
+   "id": "f839d9f858e91706"
+  },
+  {
+   "cat": "kr",
+   "date": "2026-12-26",
+   "source": "글로벌이코노믹",
+   "url": "https://www.g-enews.com/article/World/2026/12/20261226031706330520990b2dc5_1",
+   "title": "폴란드 Defence24 2026 결산 10대 장비에 K2·K9PL·호마르-K 선정",
+   "summary": "호마르-K 발사대는 올해 70대가 인도돼 연말 보유량이 약 180대(목표 290대)에 이르렀다. K2는 8~11월 50대 이상, K9PL은 11~12월 최소 30문이 인도된 것으로 추산됐다.",
+   "id": "b93983a55e9c8fd5"
+  },
+  {
+   "cat": "corp",
+   "tag": "krco",
+   "date": "2026-12-23",
+   "source": "The Defense Post",
+   "url": "https://thedefensepost.com/2026/12/23/south-korea-radar-production/",
+   "orig": "South Korea Begins $191M Radar Production to Watch Air Defense Zone",
+   "title": "LIG D&A, 국산 장거리 방공레이더 2,559억원 양산 착수…2030년 12월까지",
+   "summary": "방위사업청과 LIG D&A가 장거리 방공레이더 양산 계약(2,559억원, 약 1억9,100만달러)을 맺었다. 2030년까지 공군에 배치된다.",
+   "id": "6f1920e0312729b7"
+  },
+  {
+   "cat": "intl",
+   "date": "2026-12-22",
+   "source": "EUROMETAL",
+   "url": "https://eurometal.net/rheinmetall-secures-air-defence-system-order-worth-hundreds-of-millions-of-euros-from-switzerland/",
+   "orig": "Rheinmetall secures air defence system order worth hundreds of millions of euros from Switzerland",
+   "title": "라인메탈, 스위스군 지상 방공체계 수억유로 규모 수주",
+   "summary": "라인메탈이 12월 16일 스위스 방산조달청(armasuisse)과 지상 방공체계·군수지원·초도 탄약 계약을 맺고 22일 발표했다. 정확한 금액은 공개하지 않았다.",
+   "id": "15cc87d32c0ca66d"
+  },
+  {
+   "cat": "kr",
+   "date": "2026-12-22",
+   "source": "쿠키뉴스",
+   "url": "https://www.kukinews.com/article/view/kuk202612220167",
+   "title": "K해양방산, 페루 잠수함 내년 상반기 본계약·태국 호위함 내년 9월 재입찰 목표",
+   "summary": "페루 잠수함 2척은 기본설계가 끝났고 HD현대중공업은 내년 상반기 본계약을 기대한다. 경쟁사 독일 TKMS의 수주잔고는 246억유로로 연매출의 9.1배다.",
+   "id": "e8f6ad7933946cf9"
+  },
+  {
+   "cat": "intl",
+   "date": "2026-12-24",
+   "source": "Splash247",
+   "url": "https://splash247.com/great-eastern-steps-up-tanker-expansion-with-mr-newbuild-pair/",
+   "orig": "Great Eastern steps up tanker expansion with MR newbuild pair",
+   "title": "인도 그레이트이스턴, 극동 조선소에 5만dwt급 MR탱커 2척 발주",
+   "summary": "인도 그레이트이스턴쉬핑이 이름을 밝히지 않은 극동 조선소에 5만dwt급 MR 제품운반선 2척을 발주했다. 인도는 2030년이며 선가는 공개되지 않았다.",
+   "id": "e2b3b3472a534f3a"
+  },
+  {
+   "cat": "intl",
+   "date": "2026-12-22",
+   "source": "Splash247",
+   "url": "https://splash247.com/chinese-shipping-newcomer-books-ultramax-pair/",
+   "orig": "Chinese shipping newcomer books ultramax pair",
+   "title": "中 하이난중린해운, 양쯔강조선 이정야드에 6.45만dwt 울트라막스 2척 발주",
+   "summary": "신생 선사 하이난중린해운이 장쑤성 Yizheng Yangzi Marine에 6만4,500dwt급 벌크선 2척을 발주했다. 선가와 인도 시기는 공개되지 않았다.",
+   "id": "4dc055c124dc8e9d"
+  },
+  {
+   "cat": "kr",
+   "date": "2026-12-18",
+   "source": "비즈니스포스트",
+   "url": "https://www.businesspost.co.kr/BP?command=article_view&num=454858",
+   "title": "닛케이아시아 \"한수원, 유럽 원전 수출 시 기당 1억7,500만달러 웨스팅하우스 기술료 부담\"",
+   "summary": "닛케이아시아는 한수원이 웨스팅하우스와의 합의에 따라 50년간 원전 수출 1기당 1억7,500만달러의 기술 사용료를 내야 해 유럽 확장에 제약이 된다고 보도했다.",
+   "id": "4543c80bae0933a3"
+  },
+  {
+   "cat": "kr",
+   "date": "2026-12-15",
+   "source": "글로벌이코노믹",
+   "url": "https://www.g-enews.com/article/Economy/2026/12/2026121511114785481d2373fc0f_1",
+   "title": "한수원, 체코 두코바니 핵연료 공급계약 내년 체결 전망…한전KPS 시운전 정비 2,401억원 계약",
+   "summary": "한수원은 한전원자력연료와 두코바니 원전 핵연료 공급 협상을 마무리 단계로 진행 중이다. 한전KPS와의 시운전 정비 본계약(약 2,401억원)은 내년 1월 예정에서 이달로 앞당겨 체결됐다.",
+   "id": "c3e2b49b0174a514"
   }
  ],
  "fin": {
