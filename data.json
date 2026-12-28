@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-28T06:45+09:00",
+ "updatedAt": "2026-12-29T06:53+09:00",
  "items": [
   {
    "cat": "kr",
@@ -3271,6 +3271,156 @@
    "title": "브레이킹디펜스 2026 결산: 美 동맹국 조선 연구예산 18.5억달러에 의회는 해외 건조 군함 금지 조항으로 대응",
    "summary": "백악관 예산관리국은 이 예산으로 한국·일본 호위함 1척 구매가 가능하다고 했지만, 4개 국방위원회 법안 모두에 해군 함정의 해외 건조를 막는 조항이 들어갔다. 국방부는 PAC-3·THAAD 요격미사일 증산 다년 계약도 발표했다.",
    "id": "9b4501d7e5ec214b"
+  },
+  {
+   "cat": "corp",
+   "tag": "krco",
+   "date": "2026-12-28",
+   "source": "딜사이트",
+   "url": "https://dealsite.co.kr/articles/175391",
+   "title": "현대로템, 방사청과 K2전차 4차 양산 3,729억원 계약…2030년 말까지",
+   "summary": "28일 공시한 단일판매·공급계약으로 최근 매출의 약 6.4% 규모이며 기간은 2030년 12월 31일까지다. 방사청은 이번 물량이 해병대용으로, 2027년 예산 약 1,160억원을 반영해 2030년까지 전력화한다고 밝혔다.",
+   "related": [
+    {
+     "title": "해병대에 K2 전차 들어간다… 방사청, 현대로템과 양산 계약",
+     "source": "뉴스핌",
+     "url": "https://www.newspim.com/news/view/20261228000241"
+    }
+   ],
+   "id": "d333d9aec3fff15b"
+  },
+  {
+   "cat": "corp",
+   "tag": "hanwha",
+   "date": "2026-12-28",
+   "source": "서울경제",
+   "url": "https://en.sedaily.com/business/2026/12/28/hanwha-ocean-halts-geoje-shipyard-for-a-day-after-christmas",
+   "title": "한화오션, 거제사업장 사망사고 후 28일 하루 생산 중단 공시",
+   "summary": "25일 블록 운반차가 고소작업차와 부딪혀 40대 직영 작업자가 약 10m 아래로 떨어져 숨졌다. 회사는 28일 오전 8시~오후 5시 생산을 멈추고 특별안전교육을 했으며, 노동부가 산안법·중대재해법 위반 여부를 조사 중이다.",
+   "id": "18fd31733e1f62ba"
+  },
+  {
+   "cat": "corp",
+   "tag": "krco",
+   "date": "2026-12-27",
+   "source": "Seoulz",
+   "url": "https://seoulz.com/news/iraq-says-korean-air-defense-system-nearing-arrival-cheongung-ii-export",
+   "orig": "Iraq says Korean air-defense system nearing arrival as Cheongung-II export stays on schedule",
+   "title": "이라크 국방부 \"한국 방공체계 곧 도착\"…LIG D&A, 천궁-II 선급금 정상 수령",
+   "summary": "이라크 국방부가 26일 천궁-II 도착이 임박했다고 밝혔고, 재무부는 10일 계약 자금 집행을 지시했다. 2024년 9월 체결한 약 37억달러(8개 포대) 계약으로, LIG D&A는 일정에 변동이 없다고 했다.",
+   "id": "72281eb3a5a1975d"
+  },
+  {
+   "cat": "corp",
+   "tag": "hanwha",
+   "date": "2026-12-25",
+   "source": "KPI뉴스",
+   "url": "https://kpinews.kr/newsView/1065558132215726",
+   "title": "에스토니아, 한화에어로스페이스 K9 자주포 36문 인수 완료",
+   "summary": "에스토니아 국방투자센터가 23일 36문 전량 도착을 공개했다. 2020년 첫 인도 이후 2023년 1월 12문(3,600만유로)을 추가 주문했으며, 교육·예비부품을 포함한 총 도입비는 약 1억2,000만유로다.",
+   "related": [
+    {
+     "title": "Estonia receives final K9 howitzers from South Korea",
+     "source": "The Defense Post",
+     "url": "https://thedefensepost.com/2026/12/25/estonia-receives-final-k9-howitzers-from-south-korea/"
+    }
+   ],
+   "id": "0072028bddc28f24"
+  },
+  {
+   "cat": "intl",
+   "date": "2026-12-28",
+   "source": "뉴스핌",
+   "url": "https://www.newspim.com/news/view/20261228000010",
+   "title": "中 1~10월 변압기 수출 642억위안으로 23% 증가…진판·싼싱 등 유럽·미국 수주 확대",
+   "summary": "중국 변압기 수출이 이미 작년 연간 수준에 근접했다. 진판과기는 1~3분기 해외 신규 수주가 61억위안으로 297% 늘었고, 싼싱의료전기는 네덜란드·핀란드와 미국 데이터센터 배전변압기를 처음 수주했다. 진판은 버지니아 공장을 가동 중이다.",
+   "id": "da1d98136a175658"
+  },
+  {
+   "cat": "intl",
+   "date": "2026-12-28",
+   "source": "Splash247",
+   "url": "https://splash247.com/cyan-sentinel-takes-offshore-orderbook-to-seven/",
+   "orig": "Cyan Sentinel takes offshore orderbook to seven",
+   "title": "영국 사이언센티널, 中 웨신조선에 65m급 다목적 지원선 4척 발주…발주잔량 7척",
+   "summary": "애버딘 기반 해양지원선사가 DP2급 다목적 지원선 4척을 추가 발주했다. 가격은 공개되지 않았고 인도는 2028~2029년에 나뉜다.",
+   "id": "5c1f5b8df5a8f83f"
+  },
+  {
+   "cat": "intl",
+   "date": "2026-12-28",
+   "source": "파이낸셜뉴스",
+   "url": "https://www.fnnews.com/news/202612280835357625",
+   "title": "일본, 2037년까지 LNG운반선 12척 자국 건조 추진…민관 6,000억엔 투입",
+   "summary": "국토교통성은 2027회계연도 예산안에 197억엔을 반영하고, 2027년 4척 계약, 2030회계연도 말 착공, 2032년 첫 선 완공을 목표로 잡았다. 이마바리·가와사키중공업·나무라조선이 지원 대상으로 거론된다.",
+   "id": "a0c4e5eac7b32879"
+  },
+  {
+   "cat": "kr",
+   "date": "2026-12-28",
+   "source": "뉴데일리",
+   "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/28/2026122850256.html",
+   "title": "정부, 원자력 진흥의 날 맞아 i-SMR 개발 가속·차세대 원자로 사업화 지원 계획",
+   "summary": "i-SMR 개발을 앞당기고 차세대 원자로 연구개발·사업화 대형 사업에 착수하며, 원안위는 SMR 상용화 일정에 맞춘 규제체계를 정비한다. 구체 예산과 상용화 시점은 제시되지 않았다.",
+   "id": "a96eaa6243fb8035"
+  },
+  {
+   "cat": "kr",
+   "date": "2026-12-27",
+   "source": "글로벌이코노믹",
+   "url": "https://g-enews.com/article/Politics/2026/12/202612261808425104fbbec65dfb_1",
+   "title": "미 해군 외국 설계 호위함 6종 검토에 충남급 포함…2027 NDAA는 상원서 무산",
+   "summary": "울산급 배치-Ⅲ(3,600t)가 검토 대상이며 정식 입찰 전 단계다. 국방수권법안은 20일 상원 표결 56대 42로 60표에 못 미쳐 1월 3일 출범하는 새 의회로 넘어갔고, 예산 초안에는 해외 조선소 작업 금지 조항이 있다.",
+   "id": "1791c1484b99bd31"
+  },
+  {
+   "cat": "intl",
+   "date": "2026-12-28",
+   "source": "핀포인트뉴스",
+   "url": "https://pinpointnews.co.kr/news/articleView.html?idxno=518465",
+   "title": "PJM 2029/30 용량경매 MW·일당 337.83달러로 4회 연속 상한…필요 용량 16.3GW 부족",
+   "summary": "확보 용량은 142.4GW로 직전 경매 부족분(6.8GW)의 약 2.4배가 모자랐고, 예상 예비율은 8.0%로 목표치 20.4%를 밑돌았다. PJM은 최대 15년 장기 용량계약과 내년 3월 보완경매를 검토 중이다.",
+   "id": "eb60d2a2748a4256"
+  },
+  {
+   "cat": "intl",
+   "date": "2026-12-28",
+   "source": "Maritime Executive",
+   "url": "https://maritime-executive.com/article/fire-damages-oceania-cruise-ship-under-construction-in-italy",
+   "orig": "Fire Damages Oceania Cruise Ship Under Construction in Italy",
+   "title": "핀칸티에리 마르게라 조선소서 건조 중인 크루즈선 오셔니아 소나타 화재",
+   "summary": "28일 새벽 8만6,000GT급 신조선 3층 승무원 구역에서 불이 나 약 3시간 반 만에 진화됐고 경비원 2명이 연기를 흡입했다. 전기 합선 가능성을 조사 중이며 이 배는 2027년 8월 취항 예정이다.",
+   "id": "9fd2235edea0242c"
+  },
+  {
+   "cat": "intl",
+   "date": "2026-12-28",
+   "source": "Maritime Executive",
+   "url": "https://maritime-executive.com/article/royal-navy-investigates-water-ingress-on-under-construction-frigate",
+   "orig": "Royal Navy Investigates Water Ingress on Under Construction Frigate",
+   "title": "BAE 스코츠타운서 의장 중인 英 26형 호위함 1번함 글래스고 침수…조사 착수",
+   "summary": "26일 소방당국이 펌프 2대를 지원해 물을 빼냈고 인명 피해는 없었다. 2023년 케이블 절단에 이은 두 번째 건조 중 사고로, 사업 지연으로 2028년 호위함 공백 우려가 나온다.",
+   "id": "2c4ba0ee7199738c"
+  },
+  {
+   "cat": "corp",
+   "tag": "krco",
+   "date": "2026-12-28",
+   "source": "파이낸셜포스트",
+   "url": "https://kr.investing.com/news/stock-market-news/article-2219317",
+   "title": "HD한국조선해양, 인도 투투쿠디 40억달러 조선소에 초기 물량 보장 등 4개 조건 제시…FID 내년 1분기",
+   "summary": "초기 발주 보장, 건조 보조금 요건 완화, 정부 금융, 수입 기자재 관세 면제를 요구했다. 미국 키윗 합작 조선소는 내년 착공·2029년 가동이 목표이며, 업계는 내년 해외 잠수함 발주를 30조원 이상으로 본다.",
+   "id": "5a0f510d74497277"
+  },
+  {
+   "cat": "kr",
+   "date": "2026-12-28",
+   "source": "Splash247",
+   "url": "https://splash247.com/south-korea-sweetens-newbuild-financing-for-smaller-shipowners/",
+   "orig": "South Korea sweetens newbuild financing for smaller shipowners",
+   "title": "해양진흥공사, 국내 중소조선 발주 중소선사에 LTV 최대 80%·금리 20bp 인하 지원",
+   "summary": "무역보험공사는 중소조선 특례 선수금환급보증을 올해 7,356억원에서 2027년 1조원 이상으로 늘린다. 한국야나세의 베트남 선주 탱커 4번선에는 신용보증기금 보증을 낀 기업은행 RG가 처음 발급됐다.",
+   "id": "530b06a131e5e35c"
   }
  ],
  "fin": {
