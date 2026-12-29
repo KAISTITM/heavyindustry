@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T06:53+09:00",
+ "updatedAt": "2026-12-30T06:56+09:00",
  "items": [
   {
    "cat": "kr",
@@ -3285,6 +3285,11 @@
      "title": "해병대에 K2 전차 들어간다… 방사청, 현대로템과 양산 계약",
      "source": "뉴스핌",
      "url": "https://www.newspim.com/news/view/20261228000241"
+    },
+    {
+     "title": "해병대 첫 K2 전차 도입…현대로템 2030년까지 공급",
+     "source": "뉴스핌",
+     "url": "https://www.newspim.com/news/view/20261229000129"
     }
    ],
    "id": "d333d9aec3fff15b"
@@ -3296,8 +3301,15 @@
    "source": "서울경제",
    "url": "https://en.sedaily.com/business/2026/12/28/hanwha-ocean-halts-geoje-shipyard-for-a-day-after-christmas",
    "title": "한화오션, 거제사업장 사망사고 후 28일 하루 생산 중단 공시",
-   "summary": "25일 블록 운반차가 고소작업차와 부딪혀 40대 직영 작업자가 약 10m 아래로 떨어져 숨졌다. 회사는 28일 오전 8시~오후 5시 생산을 멈추고 특별안전교육을 했으며, 노동부가 산안법·중대재해법 위반 여부를 조사 중이다.",
-   "id": "18fd31733e1f62ba"
+   "summary": "25일 블록 운반차가 고소작업차와 부딪혀 40대 직영 작업자가 약 10m 아래로 떨어져 숨졌다. 회사는 28일 오전 8시~오후 5시 생산을 멈추고 특별안전교육을 했으며, 노동부가 산안법·중대재해법 위반 여부를 조사 중이다. 29일 정정공시로 생산 중단 종료 시점을 없애고 재개일을 미정으로 바꿨다(특별안전교육·위험성 평가 후 재개).",
+   "id": "18fd31733e1f62ba",
+   "related": [
+    {
+     "title": "한화오션, 거제사업장 생산중단 12월28일부터로 정정…재개일 미정",
+     "source": "파이낸스투데이",
+     "url": "https://www.fntoday.co.kr/news/articleView.html?idxno=412782"
+    }
+   ]
   },
   {
    "cat": "corp",
@@ -3362,7 +3374,14 @@
    "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/28/2026122850256.html",
    "title": "정부, 원자력 진흥의 날 맞아 i-SMR 개발 가속·차세대 원자로 사업화 지원 계획",
    "summary": "i-SMR 개발을 앞당기고 차세대 원자로 연구개발·사업화 대형 사업에 착수하며, 원안위는 SMR 상용화 일정에 맞춘 규제체계를 정비한다. 구체 예산과 상용화 시점은 제시되지 않았다.",
-   "id": "a96eaa6243fb8035"
+   "id": "a96eaa6243fb8035",
+   "related": [
+    {
+     "title": "'원자력 안전·진흥의 날'…정부 \"혁신형 SMR 개발 속도\"",
+     "source": "뉴스1",
+     "url": "https://www.news1.kr/it-science/general-science/6400174"
+    }
+   ]
   },
   {
    "cat": "kr",
@@ -3420,7 +3439,160 @@
    "orig": "South Korea sweetens newbuild financing for smaller shipowners",
    "title": "해양진흥공사, 국내 중소조선 발주 중소선사에 LTV 최대 80%·금리 20bp 인하 지원",
    "summary": "무역보험공사는 중소조선 특례 선수금환급보증을 올해 7,356억원에서 2027년 1조원 이상으로 늘린다. 한국야나세의 베트남 선주 탱커 4번선에는 신용보증기금 보증을 낀 기업은행 RG가 처음 발급됐다.",
-   "id": "530b06a131e5e35c"
+   "id": "530b06a131e5e35c",
+   "related": [
+    {
+     "title": "일감 늘리고, 정책자금 1조원 투입…중소조선·연안해운 상생 협력 강화",
+     "source": "네이트 뉴스",
+     "url": "https://m.news.nate.com/view/20261228n26529"
+    }
+   ]
+  },
+  {
+   "cat": "kr",
+   "date": "2026-12-29",
+   "source": "The Korea Times",
+   "orig": "Korea to fast-track nuclear sub design, construction, pick Hanwha Ocean or HD Hyundai",
+   "title": "정부, 핵잠 2027년 상세설계·건조 직행…한화오션·HD현대중공업 경쟁입찰로 건조사 선정",
+   "url": "https://www.koreatimes.co.kr/southkorea/defense/20261229/korea-to-fast-track-nuclear-sub-design-construction-pick-hanwha-ocean-or-hd-hyundai",
+   "summary": "2027년 3분기 협상을 시작해 연말 계약을 목표로 하며, 원자로·전투체계는 정부가 개발해 공급한다. 장보고-N 총사업비 28조9천억원은 초기 추정치로 예산당국과 협의하고, 2027년 착수 예산은 966억원이다.",
+   "id": "00c58a748aa5b7c7",
+   "related": [
+    {
+     "title": "South Korea Seeks Separate US Deal on Nuclear Submarine Fuel",
+     "source": "The Defense Post",
+     "url": "https://thedefensepost.com/2026/12/29/south-korea-nuclear-submarine-fuel/"
+    },
+    {
+     "title": "Korea to Build Nuclear Submarine Reactors, Fuel Rods at Home",
+     "source": "Seoul Economic Daily",
+     "url": "https://en.sedaily.com/politics/2026/12/29/korea-to-build-nuclear-submarine-reactors-fuel-rods-at-home"
+    }
+   ]
+  },
+  {
+   "cat": "kr",
+   "date": "2026-12-30",
+   "source": "서울신문",
+   "title": "조선 3사 올해 수주 HD현대 242억·삼성 131억·한화 115억달러…中, LNG선 76척 중 32척 가져가",
+   "url": "https://www.seoul.co.kr/news/economy/industry/2026/12/30/20261230030002",
+   "summary": "클락슨 기준 1~11월 세계 발주 9,122만CGT 중 중국 78%, 한국 14%였다. 중국은 고부가선 대응 크레인·도크 신설 101건을 진행 중이며 LNG선 건조 가능 조선소가 2021년 1곳에서 6곳으로 늘었다.",
+   "id": "59de7123c341018e"
+  },
+  {
+   "cat": "kr",
+   "date": "2026-12-30",
+   "source": "CBC뉴스",
+   "title": "조선주 29일 일제 상승…삼성중공업 4.6%·한화오션 4.6%·HD현대중공업 4.2%",
+   "url": "https://www.cbci.co.kr/news/articleView.html?idxno=639950",
+   "summary": "폐장 하루 전 29일 삼성중공업 1만5,870원, 한화오션 5만2,600원, HD현대중공업 28만3,000원, HD한국조선해양 27만3,000원(2.3%)으로 마감했다. 코스피는 1.93% 오른 5,238.44였다.",
+   "id": "6c2353e5ce9b47d0"
+  },
+  {
+   "cat": "corp",
+   "tag": "krco",
+   "date": "2026-12-29",
+   "source": "Baird Maritime",
+   "orig": "Security Vessel News Roundup (December 29)",
+   "title": "HJ중공업, 해군 검독수리-B 배치II 고속정 4척 동시 진수…2027년 7~10월 인도",
+   "url": "https://www.bairdmaritime.com/security/security-vessel-news-roundup-december-29-us-patrol-boat-orders-for-denmark-taiwanese-submarine-trials-and-south-koreas-continued-naval-expansion",
+   "summary": "28일 부산 영도조선소에서 참수리-236~239함을 진수했다. HJ중공업은 14일 방사청과 17·18번함 1,708억원 계약(2030년 12월까지)을 맺어 배치II 18척을 모두 수주했다.",
+   "id": "126fac41dfce0f8e"
+  },
+  {
+   "cat": "kr",
+   "date": "2026-12-29",
+   "source": "시사저널e",
+   "title": "전력기기·전선 5사 3분기 말 수주잔고 약 52조원…효성중공업 18.9조원으로 71% 증가",
+   "url": "https://www.sisajournal-e.com/news/articleView.html?idxno=426080",
+   "summary": "LS ELECTRIC 7.0조원(+73%), HD현대일렉트릭 88.4억달러(약 12조원), LS전선 10.0조원, 대한전선 4.3조원이다. 효성은 멤피스 변압기 공장 능력을 2028년까지 50% 이상, LS ELECTRIC은 유타 공장을 2027년 초 가동 목표로 증설한다.",
+   "id": "0030134199ae30d8"
+  },
+  {
+   "cat": "corp",
+   "tag": "krco",
+   "date": "2026-12-28",
+   "source": "디지털투데이",
+   "title": "HD현대일렉트릭, 美 애틀랜타 법인에 934억원 채무보증…2027년 12월까지",
+   "url": "https://www.digitaltoday.co.kr/disclosure/articleView.html?idxno=725793",
+   "summary": "채권자는 Liberty Mutual Insurance로 자기자본의 4.6% 규모다. 보증 기간은 2026년 12월 29일~2027년 12월 28일이며 채무보증 잔액은 약 5,795억원이다.",
+   "id": "93260c6f8c1f3357"
+  },
+  {
+   "cat": "corp",
+   "tag": "krco",
+   "date": "2026-12-28",
+   "source": "파이낸셜뉴스",
+   "title": "LIG D&A, 5,000억원 신종자본증권 발행…단기차입금 상환, 유상증자는 2027년 6월로 연기",
+   "url": "https://www.fnnews.com/news/202612281733179511",
+   "summary": "만기 30년(5년 후 콜옵션), 초기 5년 금리 5.36%다. 수주 이행으로 늘어난 단기차입금 상환·연구개발·설비 확충에 쓰며, 5,000억원 유상증자는 증시 변동성으로 2027년 6월 30일로 미뤘다.",
+   "id": "2495ff0f2a9821ed",
+   "related": [
+    {
+     "title": "LIG D&A, 보유 현금 '95% 급감'…5천억 영구채로 차입금 상환",
+     "source": "EBN",
+     "url": "https://www.ebn.co.kr/news/articleView.html?idxno=1735378"
+    }
+   ]
+  },
+  {
+   "cat": "corp",
+   "tag": "krco",
+   "date": "2026-12-29",
+   "source": "세이프머니",
+   "title": "KAI, 보잉 B737 꼬리날개 구조물 공급계약 5,256억원→2,878억원 감액 정정",
+   "url": "https://www.safemoney.co.kr/news/articleView.html?idxno=31939",
+   "summary": "29일 보잉과의 B737 미익 구조물 계약 금액을 줄이는 정정공시를 냈다. 같은 날 나라스페이스는 한화시스템과 우주감시위성·우주상황인식체계 개발 100억원 계약을 공시했다.",
+   "id": "f82809afb293744a"
+  },
+  {
+   "cat": "corp",
+   "tag": "krco",
+   "date": "2026-12-28",
+   "source": "서플",
+   "title": "두산에너빌리티, 가스터빈 2031년 납품분까지 수주…3분기 누적 원자력 수주는 목표 4.9조원 중 0.4조원",
+   "url": "https://supple.kr/news/cmy6tvvh3cs2az2y9yt9l94d7",
+   "summary": "3분기 누적 에너지부문 수주는 9.999조원(+85.5%)으로 가스·수소 3.8조원, 복합 3.4조원이 연간 목표를 넘었다. 대형 가스터빈 생산능력을 2028년까지 연 8기에서 12기로 늘리며, 에너지부문 수주잔고는 26.8조원이다.",
+   "id": "f41ffbf2b707a725"
+  },
+  {
+   "cat": "kr",
+   "date": "2026-12-27",
+   "source": "세계일보",
+   "title": "대한전선·LS, 1만톤급 해저케이블 포설선 확보 경쟁…서해안 에너지고속도로 겨냥",
+   "url": "https://www.segye.com/newsView/20261227501666",
+   "summary": "대한전선은 7월 인도된 1만1,000톤급 포설선 대한커넥터를 18일 공개해 포설선 2척을 갖췄다. LS마린솔루션은 내년 8,000톤급을 투입하고 튀르키예에서 1만3,000톤급을 2028년 상반기 인도 목표로 건조 중이다.",
+   "id": "c749e6e3e81b90c7"
+  },
+  {
+   "cat": "intl",
+   "date": "2026-12-29",
+   "source": "iMarine",
+   "orig": "Damen Shipyards Sues German Government for $2.453 Billion Over Cancelled F126 Frigate Project",
+   "title": "다멘, F126 호위함 계약 해지로 독일 정부에 약 23억유로 소송",
+   "url": "https://www.imarinenews.com/42381.html",
+   "summary": "다멘 셸데는 코블렌츠 지방법원에 하청 채무 약 19억유로 인수와 미지급 대금 3억8,500만유로를 청구했다. 독일은 6척 약 100억유로 계약을 6월 해지하고 TKMS MEKO A-200 8척(약 116억유로)으로 대체했다.",
+   "id": "afd135e2eab04a0a"
+  },
+  {
+   "cat": "intl",
+   "date": "2026-12-29",
+   "source": "iMarine",
+   "orig": "CSSC Approves COMEC's Plan to Raise Up to $330 Million",
+   "title": "CSSC, 자회사 COMEC의 22억위안 유상증자 승인…황푸원충조선 스마트화에 투입",
+   "url": "https://www.imarinenews.com/42365.html",
+   "summary": "조달액 중 15억9천만위안은 황푸원충조선 디지털·스마트 조선 1단계에, 나머지는 운영자금·차입 상환에 쓴다. COMEC의 1~3분기 신규 수주는 357억9,900만위안이다.",
+   "id": "7c2ec37a58e78b40"
+  },
+  {
+   "cat": "intl",
+   "date": "2026-12-29",
+   "source": "iMarine",
+   "orig": "COSCO Shipping Heavy Industry (Yangzhou) Delivers 18 Vessels in 2026",
+   "title": "中 COSCO해운중공업 양저우, 올해 18척 인도…수주잔량 56척·887만dwt",
+   "url": "https://www.imarinenews.com/42362.html",
+   "summary": "인도 선박 18척 중 17척이 수출선이며 수주잔량 중 친환경 선박 비중이 60%를 넘는다. 1만3,700TEU 메탄올 이중연료 컨테이너선을 2027년 3월 인도할 예정이다.",
+   "id": "618b676114e0913f"
   }
  ],
  "fin": {
