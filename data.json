@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30T06:56+09:00",
+ "updatedAt": "2026-12-31T06:51+09:00",
  "items": [
   {
    "cat": "kr",
@@ -3290,6 +3290,11 @@
      "title": "해병대 첫 K2 전차 도입…현대로템 2030년까지 공급",
      "source": "뉴스핌",
      "url": "https://www.newspim.com/news/view/20261229000129"
+    },
+    {
+     "title": "현대로템, 해병대에도 K-2 전차 공급",
+     "source": "한국경제",
+     "url": "https://www.hankyung.com/article/2026122867681"
     }
    ],
    "id": "d333d9aec3fff15b"
@@ -3300,14 +3305,19 @@
    "date": "2026-12-28",
    "source": "서울경제",
    "url": "https://en.sedaily.com/business/2026/12/28/hanwha-ocean-halts-geoje-shipyard-for-a-day-after-christmas",
-   "title": "한화오션, 거제사업장 사망사고 후 28일 하루 생산 중단 공시",
-   "summary": "25일 블록 운반차가 고소작업차와 부딪혀 40대 직영 작업자가 약 10m 아래로 떨어져 숨졌다. 회사는 28일 오전 8시~오후 5시 생산을 멈추고 특별안전교육을 했으며, 노동부가 산안법·중대재해법 위반 여부를 조사 중이다. 29일 정정공시로 생산 중단 종료 시점을 없애고 재개일을 미정으로 바꿨다(특별안전교육·위험성 평가 후 재개).",
+   "title": "한화오션, 거제사업장 사망사고 후 28~29일 생산 중단…30일 재개",
+   "summary": "12월 25일 중대재해 이후 특별안전교육·위험성평가를 위해 거제사업장 생산을 멈췄고, 정정 공시로 중단 기간을 28~29일, 재개일을 30일로 확정했다. 중단 분야 매출은 최근 매출의 약 94.5%다.",
    "id": "18fd31733e1f62ba",
    "related": [
     {
      "title": "한화오션, 거제사업장 생산중단 12월28일부터로 정정…재개일 미정",
      "source": "파이낸스투데이",
      "url": "https://www.fntoday.co.kr/news/articleView.html?idxno=412782"
+    },
+    {
+     "title": "한화오션, 생산중단일 12월 28~29일로 정정…재개 예정일 12월 30일",
+     "source": "파이낸스투데이",
+     "url": "https://www.fntoday.co.kr/news/articleView.html?idxno=412998"
     }
    ]
   },
@@ -3477,7 +3487,14 @@
    "title": "조선 3사 올해 수주 HD현대 242억·삼성 131억·한화 115억달러…中, LNG선 76척 중 32척 가져가",
    "url": "https://www.seoul.co.kr/news/economy/industry/2026/12/30/20261230030002",
    "summary": "클락슨 기준 1~11월 세계 발주 9,122만CGT 중 중국 78%, 한국 14%였다. 중국은 고부가선 대응 크레인·도크 신설 101건을 진행 중이며 LNG선 건조 가능 조선소가 2021년 1곳에서 6곳으로 늘었다.",
-   "id": "59de7123c341018e"
+   "id": "59de7123c341018e",
+   "related": [
+    {
+     "title": "수주 만선 K조선… 中 추격에 바짝 긴장",
+     "source": "머니투데이",
+     "url": "https://www.mt.co.kr/industry/2026/12/28/2026122719411731321"
+    }
+   ]
   },
   {
    "cat": "kr",
@@ -3553,7 +3570,14 @@
    "title": "두산에너빌리티, 가스터빈 2031년 납품분까지 수주…3분기 누적 원자력 수주는 목표 4.9조원 중 0.4조원",
    "url": "https://supple.kr/news/cmy6tvvh3cs2az2y9yt9l94d7",
    "summary": "3분기 누적 에너지부문 수주는 9.999조원(+85.5%)으로 가스·수소 3.8조원, 복합 3.4조원이 연간 목표를 넘었다. 대형 가스터빈 생산능력을 2028년까지 연 8기에서 12기로 늘리며, 에너지부문 수주잔고는 26.8조원이다.",
-   "id": "f41ffbf2b707a725"
+   "id": "f41ffbf2b707a725",
+   "related": [
+    {
+     "title": "[2026 키워드-원전] 본계약 문턱 못 넘은 르네상스, LNG·복합화력이 수주 보완",
+     "source": "FETV",
+     "url": "https://www.fetv.co.kr/news/articleView.html?idxno=315918"
+    }
+   ]
   },
   {
    "cat": "kr",
@@ -3593,6 +3617,127 @@
    "url": "https://www.imarinenews.com/42362.html",
    "summary": "인도 선박 18척 중 17척이 수출선이며 수주잔량 중 친환경 선박 비중이 60%를 넘는다. 1만3,700TEU 메탄올 이중연료 컨테이너선을 2027년 3월 인도할 예정이다.",
    "id": "618b676114e0913f"
+  },
+  {
+   "cat": "kr",
+   "date": "2026-12-28",
+   "source": "인사이트",
+   "title": "방산 4사, 12월 국내 사업 10건·약 2조8,400억원 수주…LIG D&A 8,928억원 최다",
+   "url": "https://www.insight.co.kr/news/587667",
+   "summary": "LIG D&A 8,928억원, 한화에어로스페이스 8,612억원, 현대로템 5,866억원, 한화시스템 5,003억원 순이다. 2027년 국방예산은 72조6,559억원(7.3%↑), 방위력개선비는 22조2,864억원(11.7%↑)이다.",
+   "id": "7b64745e6d747654",
+   "related": []
+  },
+  {
+   "cat": "kr",
+   "date": "2026-12-30",
+   "source": "The Defense Post",
+   "title": "방사청, 무기 입찰 기술평가 80→90점 상향…최저 낙찰률 82.995%→89.995%",
+   "url": "https://thedefensepost.com/2026/12/30/south-korea-arms-bid-rules/",
+   "orig": "South Korea Rewrites Arms Bid Rules to Reward Technology Over Low Prices",
+   "summary": "협상형 연구개발 계약의 기술능력 배점을 90점으로 올리고, 복수 지정업체 방산물자 낙찰 하한율을 7%p 높였다. 안전인증 업체에 0.1~0.5점 가점, 공표된 중대재해 사업장은 1점 감점한다.",
+   "id": "506066b838ca348b",
+   "related": []
+  },
+  {
+   "cat": "kr",
+   "date": "2026-12-30",
+   "source": "The Defense Post",
+   "title": "울산급 배치-Ⅲ 3번함 전남함 해군 인도…해병대 첫 고속상륙정 청새치도 인도",
+   "url": "https://thedefensepost.com/2026/12/30/south-korea-delivers-new-frigate-to-navy-first-ever-vessel-to-marine-corps/",
+   "orig": "South Korea Delivers New Frigate to Navy, First-Ever Vessel to Marine Corps",
+   "summary": "전남함(3,600t·129m)은 SK오션플랜트가 건조했고 약 6개월 전력화 훈련 후 배치된다. 청새치 후속정 예산 약 143억원이 내년 예산에 반영됐다.",
+   "id": "9d2d594996163a88",
+   "related": []
+  },
+  {
+   "cat": "kr",
+   "date": "2026-12-30",
+   "source": "데일리한국",
+   "title": "정부, 2030년까지 154kV 변전소 113곳 신설…내년부터 계통 접속권 경쟁입찰",
+   "url": "https://daily.hankooki.com/news/articleView.html?idxno=1440225",
+   "summary": "재생에너지 100GW 이상 연계를 위한 계획으로 154kV 변압기·GIS·차단기 수요 증가가 예상된다. 국내 마진이 해외보다 낮고 생산능력이 제약이라 HD현대일렉트릭·효성중공업·LS ELECTRIC의 단기 수혜는 제한적일 수 있다고 기사는 봤다.",
+   "id": "b28a9bbaf61db252",
+   "related": []
+  },
+  {
+   "cat": "intl",
+   "date": "2026-12-30",
+   "source": "Splash247",
+   "title": "PIL, 후둥중화조선에 1만3,000TEU급 LNG 이중연료 컨테이너선 2척 추가 발주",
+   "url": "https://splash247.com/pil-adds-to-hudong-zhonghua-newbuild-series/",
+   "orig": "PIL adds to Hudong-Zhonghua newbuild series",
+   "summary": "CSSC 계열 후둥중화가 짓는 335m 네오파나막스급으로, PIL의 1만3,000TEU 시리즈는 15척이 됐고 이 중 11척이 후둥중화 몫이다. 선가와 인도 시기는 공개되지 않았다.",
+   "id": "f1dd1327c460e64a",
+   "related": []
+  },
+  {
+   "cat": "intl",
+   "date": "2026-12-30",
+   "source": "World Nuclear News",
+   "title": "중국 쉬웨이 원전 2호기 착공…화룽1호 2기·고온가스로 1기 모두 건설 단계",
+   "url": "https://world-nuclear-news.org/articles/construction-of-innovative-chinese-nuclear-project-fully-under-way",
+   "orig": "Construction of innovative Chinese nuclear project fully under way",
+   "summary": "장쑤성 롄윈강 쉬웨이 1단계는 화룽1호(1,208MWe) 2기와 660MWe 고온가스로 1기로 구성되며, 2호기가 12월 27일 첫 콘크리트를 타설했다. CNNC의 건설 중 원전은 15기·16,980MW다.",
+   "id": "e484e668850a5ce1",
+   "related": []
+  },
+  {
+   "cat": "corp",
+   "tag": "hanwha",
+   "date": "2026-12-30",
+   "source": "The Defense Post",
+   "title": "한화시스템, 방사청과 K1E2 전차 포수조준경 양산 1,491억원 계약…2029년 말까지",
+   "url": "https://thedefensepost.com/2026/12/30/hanwha-systems-k1e2-tank-sights/",
+   "orig": "Hanwha Systems Wins $112M Order for South Korean K1E2 Tank Sights",
+   "summary": "12월 29일 체결한 계약으로 2025년 연결 매출의 약 4.07%다. 열상 모듈·주간 카메라·LCD를 더한 K1E2 주조준경을 2029년 12월 31일까지 납품한다.",
+   "related": [
+    {
+     "title": "[공시] 한화시스템 단일판매ㆍ공급계약체결",
+     "source": "스페셜타임스",
+     "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=503845"
+    }
+   ],
+   "id": "42e4b14fcc05c9d9"
+  },
+  {
+   "cat": "corp",
+   "tag": "hanwha",
+   "date": "2026-12-29",
+   "source": "톱스타뉴스",
+   "title": "한화시스템, 필리조선소 지분 60% 매각가 2,221억원으로 낮추고 12월 31일 종결 예정",
+   "url": "https://www.topstarnews.net/news/articleView.html?idxno=16312775",
+   "summary": "HS USA홀딩스 보유 지분의 처분금액이 3,251억원에서 1,030억원 줄었고 매수인은 한화디펜스USA 쉽빌딩이다. 건조원가 상승과 환율 변동을 반영했으며, 29일 한화시스템 주가는 장중 14% 넘게 올랐다.",
+   "related": [
+    {
+     "title": "한화시스템, 필리조선소 매각가 1030억 낮추고 연내 종결",
+     "source": "뉴데일리",
+     "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/23/2026122350364.html"
+    }
+   ],
+   "id": "12aceb84b22ff5e5"
+  },
+  {
+   "cat": "corp",
+   "tag": "krco",
+   "date": "2026-12-30",
+   "source": "디지털데일리",
+   "title": "HD현대중공업, 미포 통합 1년 차 비연봉제 성과급 763% 지급",
+   "url": "https://www.ddaily.co.kr/page/view/2026123015594780071",
+   "summary": "지난해 HD현대중공업 638%, HD현대미포 559%에서 올랐고 12월 31일 지급한다. 1~3분기 누적 매출 18조200억원, 영업이익 2조8,445억원으로 각각 45.3%, 94.5% 늘었다.",
+   "id": "5b5cc0173166d9e3",
+   "related": []
+  },
+  {
+   "cat": "corp",
+   "tag": "krco",
+   "date": "2026-12-30",
+   "source": "이투데이",
+   "title": "LIG D&A, ADD와 KF-21 장거리 공대공유도탄 개발 1,163억원 계약…2033년 11월까지",
+   "url": "https://www.etoday.co.kr/news/view/2666977",
+   "summary": "KF-21에 탑재된 해외 유도탄을 대체할 국산 장거리 공대공유도탄 체계를 개발한다. 계약액은 지난해 연결 매출의 2.70%다.",
+   "id": "c7a2178d698ec507",
+   "related": []
   }
  ],
  "fin": {
@@ -4157,6 +4302,16 @@
      "tag": "",
      "src": "stockanalysis.com TTM(4Q25~3Q26)",
      "url": "https://stockanalysis.com/quote/krx/010140/financials/income-statement/?p=trailing"
+    },
+    "071970": {
+     "cur": "KRW",
+     "rev_ttm": 583973000000,
+     "opm_ttm": 26.02,
+     "sr_ratio": null,
+     "sr_note": "배당·자사주 TTM 자료 없음",
+     "tag": "",
+     "src": "stockanalysis.com TTM(4Q25~3Q26) 손익계산서",
+     "url": "https://stockanalysis.com/quote/krx/071970/financials/income-statement/?p=trailing"
     }
    }
   }
