@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T07:20+09:00",
+ "updatedAt": "2027-01-02T06:46+09:00",
  "items": [
   {
    "cat": "kr",
@@ -3847,6 +3847,139 @@
    "title": "유럽 방산 2026 결산: BAE 수주 약 330억파운드, 사브 수주잔고 80% 증가…FCAS 6월 무산",
    "summary": "TKMS는 독일 MEKO A-200 프리깃 8척 등 대형 함정 계약을 따냈고 사브는 폴란드 잠수함을 수주했다. 프랑스·독일 공동 전투기 FCAS와 전차 MGCS 사업은 사실상 중단됐다.",
    "id": "1a6d905a57bf02b5"
+  },
+  {
+   "cat": "corp",
+   "tag": "hanwha",
+   "date": "2027-01-01",
+   "source": "비즈니스포스트",
+   "url": "https://www.businesspost.co.kr/BP?command=article_view&num=425560",
+   "title": "김승연 한화 회장 2027 신년사…필리조선소 중심 마스가 \"온전히 책임\", AI·방산 원천기술 확보 주문",
+   "summary": "한미 조선협력은 필리조선소를 축으로 한화가 책임지고 추진하고 군함·핵추진잠수함 건조로 협력 범위를 넓히라고 했다. 현장 안전 체계 재점검도 당부했다.",
+   "related": [
+    {
+     "title": "[신년사]한화 김승연 \"책임감 갖고 글로벌 시장 선도\"",
+     "source": "이데일리",
+     "url": "https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=01853206642033784"
+    }
+   ],
+   "id": "efd24b7faba43ca2"
+  },
+  {
+   "cat": "corp",
+   "tag": "krco",
+   "date": "2026-12-31",
+   "source": "파이낸셜뉴스",
+   "url": "https://www.fnnews.com/news/202612311457415807",
+   "title": "KAI, KF-21 양산 8호기 30일 인도…양산 첫해 계획 8대 채워",
+   "summary": "9월 22일 1호기 인도 후 99일 만에 연간 계획 물량을 납품했고, 2024·2025년 양산계약 물량은 2028년까지 공군에 공급한다. 2027년부터 공대지 무장 능력을 단계적으로 붙인다.",
+   "related": [
+    {
+     "title": "KF-21 양산 8호기 인도, 첫해 목표 8대 채웠다",
+     "source": "데일리방산",
+     "url": "https://www.dailydefense.co.kr/news/articleView.html?idxno=3718"
+    },
+    {
+     "title": "KAI, KF-21 연내 8대 인도 완료…2028년까지 순차 공급",
+     "source": "한국아이닷컴",
+     "url": "https://www.hankooki.com/news/articleView.html?idxno=351904"
+    }
+   ],
+   "id": "73e8e5cb6ff9fabc"
+  },
+  {
+   "cat": "corp",
+   "tag": "krco",
+   "date": "2027-01-01",
+   "source": "신아일보",
+   "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5101517",
+   "title": "박정원 두산 회장 2027 신년사…가스터빈 생산능력 안정 확보, 원전·SMR은 시장 맞춰 투자",
+   "summary": "지난해 성과로 두산에너빌리티의 미국 가스터빈 첫 출하와 추가 공급계약을 꼽았다. 클린에너지·스마트머신·반도체/첨단소재를 3대 축으로 제시하고 전자소재에는 역대 최대 설비투자를 예고했다.",
+   "related": [
+    {
+     "title": "박정원 두산그룹 회장 \"적기 투자·차질 없는 실행⋯AI시대 성장 기반 공고히\"",
+     "source": "이투데이",
+     "url": "https://www.etoday.co.kr/news/view/2667550"
+    },
+    {
+     "title": "[2027 신년사] 박정원 두산 회장 \"중요한 기회의 시기\"…반도체·원전 적기 투자",
+     "source": "이코노믹리뷰",
+     "url": "https://www.econovill.com/news/articleView.html?idxno=763136"
+    }
+   ],
+   "id": "810b6faabf270686"
+  },
+  {
+   "cat": "kr",
+   "date": "2027-01-01",
+   "source": "FAM타임스",
+   "url": "https://www.famtimes.co.kr/news/articleView.html?idxno=708149",
+   "title": "12월 선박 수출 39.6억달러로 30.6% 증가…일반기계 47.1억달러(+11.2%)",
+   "summary": "산업통상부 12월 수출입동향에서 선박과 일반기계 수출이 함께 늘었다. 2026년 연간 총수출은 1조1,931억달러, 무역흑자는 4,048억달러로 모두 역대 최대다.",
+   "related": [
+    {
+     "title": "2026년 연간 수출 '1조 1931억 달러'…역대 최대",
+     "source": "뉴스1",
+     "url": "https://www.news1.kr/economy/trend/6405192"
+    }
+   ],
+   "id": "f14fff55c746f0ce"
+  },
+  {
+   "cat": "kr",
+   "date": "2026-12-31",
+   "source": "신아일보",
+   "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5100644",
+   "title": "방산 수출 수주 85억달러로 전년(154.4억달러)의 55%…빅4 수주잔고 95.3조원으로 6조원 감소",
+   "summary": "방산 4사 1~3분기 합산 매출은 32조4,561억원(+17.5%), 영업이익 3조6,994억원(+7.5%)으로 실적은 늘었다. 현대로템 페루 K2·K808 이행계약은 미체결, LIG D&A 입찰자격 제한은 법원 집행정지로 보류 상태다.",
+   "related": [
+    {
+     "title": "대형 계약 끊긴 K방산… 신규 수주 39조→6조원 급감",
+     "source": "천지일보",
+     "url": "https://www.newscj.com/news/articleView.html?idxno=3455072"
+    }
+   ],
+   "id": "e0c75bd4053fab9a"
+  },
+  {
+   "cat": "corp",
+   "tag": "krco",
+   "date": "2027-01-01",
+   "source": "더구루",
+   "url": "https://www.theguru.co.kr/news/article.html?no=111769",
+   "title": "LIG D&A 자회사 고스트로보틱스 4족 로봇 비전60, 日 후지소프트·익시스 설비점검 AI 플랫폼으로 채택",
+   "summary": "두 회사는 비전60에 로봇팔·센서를 달아 밸브·스위치 조작까지 자동화하는 기술을 개발한 뒤 고객 현장 PoC를 진행한다. 고스트로보틱스는 국방·산업용 매출 비중을 5:5로 맞추는 것이 목표다.",
+   "id": "68b5f44ea9fa9162"
+  },
+  {
+   "cat": "corp",
+   "tag": "krco",
+   "date": "2026-12-29",
+   "source": "더구루",
+   "url": "https://www.theguru.co.kr/news/article.html?no=111612",
+   "title": "HD현대·룩셈부르크 CLdN, 로로선 2척 배터리 하이브리드·전기추진 개조 9개월 실증",
+   "summary": "HD현대가 2025년 인도한 8,000레인미터급 로로선 2척(6MW 추진모터 2기 장착)이 대상이다. HD유럽연구센터가 총괄하고 HD한국조선해양이 배터리·전기 시스템 통합, HD현대마린솔루션이 개조 설계를 맡는다.",
+   "id": "18b492d0f687ffa2"
+  },
+  {
+   "cat": "intl",
+   "date": "2026-12-29",
+   "source": "GlobeNewswire",
+   "url": "https://globenewswire.com/news-release/2026/12/29/3428253/1087/en/pomerantz-law-firm-announces-the-filing-of-a-class-action-against-caterpillar-inc-and-certain-officers-cat.html",
+   "orig": "Pomerantz Law Firm Announces the Filing of a Class Action Against Caterpillar Inc. and Certain Officers",
+   "title": "캐터필러 상대 증권 집단소송 제기…AI 데이터센터 수요·딜러 재고 감축 규모 축소 설명 주장",
+   "summary": "텍사스 북부연방지법에 낸 소송으로 대상 기간은 2026년 1월 29일~12월 9일이다. 원고 측은 10월 29일(-9.25%)과 12월 10일(-7.77%) 주가 급락을 근거로 들었으며 법원 판단은 아직 없다.",
+   "id": "68b7be299851ecb7"
+  },
+  {
+   "cat": "intl",
+   "date": "2026-12-30",
+   "source": "上观新闻",
+   "url": "https://newsghexport.shobserver.cn/html/baijiahao/2026/12/30/4121743.html",
+   "orig": "全年交付22艘新船，外高桥造船收官2026年生产任务",
+   "title": "CSSC 외고교조선, 2026년 22척 인도로 연간 생산 마감…대형 크루즈 2번선 건조기간 8개월 단축",
+   "summary": "12월 28일 시스팬 발주 10,800대급 LNG 이중연료 자동차운반선 인도로 한 해를 마쳤다. 중국여행그룹·노르웨이 Nor Cruises와 크루즈 신조 협력 MOU를 맺었다.",
+   "id": "7782693469607a48"
   }
  ],
  "fin": {
